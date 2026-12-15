@@ -3,7 +3,7 @@ title: "Experience Everyday Luxury with Coco de Mer’s Arella Open Knicker"
 description: "The Divine Feminine in Navy Lace; Every Angle, Every Detail: Why the Arella Knicker Stands Out; Sensuality Meets Comfort: Everyday Luxury"
 url: "https://fashion.allwomenstalk.com/arella-high-waisted-open-knicker-coco-de-mer/"
 category: "fashion"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Experience Everyday Luxury with Coco de Mer’s Arella Open Knicker

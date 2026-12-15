@@ -3,7 +3,7 @@ title: "10 Great Gatsby Inspired Dresses ..."
 description: "Cream Drop Waist Dress; Lace Maxi Dress; Embellished Flapper Dress; Metallic Maxi Dress; Art Deco Printed Dress"
 url: "https://fashion.allwomenstalk.com/great-gatsby-inspired-dresses/"
 category: "fashion"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 10 Great Gatsby Inspired Dresses ...
@@ -74,16 +74,16 @@ For the full Great Gatsby effect, be sure to team your dresses with bejewelled e
 
 ## Related Posts
 
-- [monique lhuillier blush rosette backpacks](https://wedding.allwomenstalk.com/beautiful-blush-wedding-dresses/)
-- [festival dresses for girl](https://fashion.allwomenstalk.com/fun-festival-dresses/)
-- [city hall wedding dress nordstrom](https://wedding.allwomenstalk.com/wedding-dresses-to-wear-your-second-time-around/)
-- [maxi dresses spring](https://fashion.allwomenstalk.com/must-have-spring-maxi-dresses/)
-- [what types of dresses are there](https://fashion.allwomenstalk.com/types-of-dresses-every-woman-should-have-in-her-wardrobe/)
-- [wedding dress ideas for plus size](https://wedding.allwomenstalk.com/tips-for-plus-size-wedding-dress-shopping/)
-- [yellow summer dress womens](https://fashion.allwomenstalk.com/yellow-dresses-thatll-make-you-irresistible/)
 - [affordably fabulous](https://fashion.allwomenstalk.com/affordable-online-stores-packed-with-fabulous-dresses/)
+- [yellow summer dress womens](https://fashion.allwomenstalk.com/yellow-dresses-thatll-make-you-irresistible/)
+- [city hall wedding dress nordstrom](https://wedding.allwomenstalk.com/wedding-dresses-to-wear-your-second-time-around/)
 - [cute summer dresses for teens](https://fashion.allwomenstalk.com/summer-dresses-for-girls-with-long-legs/)
+- [maxi dresses spring](https://fashion.allwomenstalk.com/must-have-spring-maxi-dresses/)
+- [monique lhuillier blush rosette backpacks](https://wedding.allwomenstalk.com/beautiful-blush-wedding-dresses/)
+- [what types of dresses are there](https://fashion.allwomenstalk.com/types-of-dresses-every-woman-should-have-in-her-wardrobe/)
 - [lilly pulitzer labels through the years](https://fashion.allwomenstalk.com/lilly-pulitzer-dresses-you-need-in-your-closet/)
+- [wedding dress ideas for plus size](https://wedding.allwomenstalk.com/tips-for-plus-size-wedding-dress-shopping/)
+- [festival dresses for girl](https://fashion.allwomenstalk.com/fun-festival-dresses/)
 - [9 Amazing Celebrity Wedding Dresses ...](https://celebs.allwomenstalk.com/amazing-celebrity-wedding-dresses/)
 - [10 Fabulous Designer Dresses on Sale ...](https://fashion.allwomenstalk.com/fabulous-designer-dresses-on-sale/)
 

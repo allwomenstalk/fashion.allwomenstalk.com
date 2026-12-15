@@ -3,7 +3,7 @@ title: "Maya Hawke Steals the Spotlight at Prada’s Spring Summer 2026 Milan Sh
 description: "When Milan Meets Prada: The Ultimate Spring/Summer 2026 Moment; Maya Hawke: Prada’s Muse in Motion; The Power of Color: Orange You Glad It’s Prada?"
 url: "https://fashion.allwomenstalk.com/prada-maya-hawke-spring-summer-2026/"
 category: "bags"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Maya Hawke Steals the Spotlight at Prada’s Spring Summer 2026 Milan Show

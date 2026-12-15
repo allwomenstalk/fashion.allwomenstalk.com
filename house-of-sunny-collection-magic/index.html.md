@@ -3,7 +3,7 @@ title: "The Whimsical World of House of Sunny's Newest..."
 description: "The Cherry Tripper Cardigan: A Charming Delight; Picnic Hockney: A Walk by the Water; The Cherry Set: A Summery Symphony"
 url: "https://fashion.allwomenstalk.com/house-of-sunny-collection-magic/"
 category: "fashion"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # The Whimsical World of House of Sunny's Newest...

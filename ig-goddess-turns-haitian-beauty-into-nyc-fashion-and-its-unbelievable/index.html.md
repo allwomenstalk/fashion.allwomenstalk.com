@@ -3,7 +3,7 @@ title: "IG Goddess Turns Haitian Beauty into NYC Fashion and It's Unbelievable! 
 description: "#1; #2; #3; #4; #5"
 url: "https://fashion.allwomenstalk.com/ig-goddess-turns-haitian-beauty-into-nyc-fashion-and-its-unbelievable/"
 category: "fashion"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # IG Goddess Turns Haitian Beauty into NYC Fashion and It's Unbelievable! ...
@@ -63,15 +63,15 @@ Paola "Pao Pao" Mathé has transferred her own Haitian style to NYC and the city
 ## Related Posts
 
 - [minna fashion fotos](https://allwomenstalk.com/haute-couture-minna-fashion/)
-- [aoc suits](https://allwomenstalk.com/future-of-power-dressing-how-aoc-uses-fashion-to-empower-generation/)
-- [winter street style new york](https://streetstyle.allwomenstalk.com/the-latest-nyc-street-style/)
-- [why is karl lagerfeld famous](https://fashion.allwomenstalk.com/remembering-karl-lagerfeld-a-true-fashion-icon-in-every-sense/)
-- [clothing inventions](https://fashion.allwomenstalk.com/fashion-inventions-that-changed-the-world/)
 - [Colorforms for Fashionistas ...](https://allwomenstalk.com/colorforms-for-fashionistas/)
-- [shay mitchell look alike](https://fashion.allwomenstalk.com/shay-mitchells-style-inspiration/)
+- [aoc suits](https://allwomenstalk.com/future-of-power-dressing-how-aoc-uses-fashion-to-empower-generation/)
+- [clothing inventions](https://fashion.allwomenstalk.com/fashion-inventions-that-changed-the-world/)
 - [pictures of audrey hepburn](https://fashion.allwomenstalk.com/50-pictures-of-audrey-hepburn/)
+- [shay mitchell look alike](https://fashion.allwomenstalk.com/shay-mitchells-style-inspiration/)
+- [winter street style new york](https://streetstyle.allwomenstalk.com/the-latest-nyc-street-style/)
 - [riche stylo timeless](https://fashion.allwomenstalk.com/secrets-to-timeless-style-revealed-by-los-angeles-tailor-and-designer-saverio-pisano/)
 - [models size 8](https://fashion.allwomenstalk.com/truths-about-plus-size-modeling-revealed/)
+- [why is karl lagerfeld famous](https://fashion.allwomenstalk.com/remembering-karl-lagerfeld-a-true-fashion-icon-in-every-sense/)
 - [Another Photo Shoot in NY ...](https://allwomenstalk.com/another-photo-shoot-in-ny/)
 - [Beauty News ...](https://allwomenstalk.com/beauty-news/)
 

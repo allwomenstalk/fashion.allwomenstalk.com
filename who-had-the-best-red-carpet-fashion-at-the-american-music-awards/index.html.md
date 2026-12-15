@@ -3,7 +3,7 @@ title: "Who Had the Best Red Carpet Fashion at the American Music Awards?"
 description: "Mary J. Blige; Selena Gomez; Charli Xcx; Fergie; Jordin Sparks"
 url: "https://fashion.allwomenstalk.com/who-had-the-best-red-carpet-fashion-at-the-american-music-awards/"
 category: "fashion"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Who Had the Best Red Carpet Fashion at the American Music Awards?
@@ -104,16 +104,16 @@ Who do you think had the best red carpet look?
 
 ## Related Posts
 
-- [2015 oscar best movie nominees](https://movies.allwomenstalk.com/whos-your-money-on-of-the-top-oscar-nominees/)
-- [alfonso ribeiro dwts winner](https://movies.allwomenstalk.com/dancing-with-the-stars-crowns-their-season-champs/)
-- [kate hudson white dress](https://celebs.allwomenstalk.com/of-kate-hudsons-most-killer-red-carpet-looks/)
-- [araya couture studio photos](https://celebs.allwomenstalk.com/and-the-best-dressed-celebrities-at-the-cannes-film-festival-were/)
 - [saffron vera wang dress of michelle williams](https://fashion.allwomenstalk.com/oscar-fashions-weve-absolutely-loved-over-the-years/)
-- [bafta 2015 nominations](https://movies.allwomenstalk.com/of-the-top-bafta-nominees-for/)
-- [oscars after party outfits](https://fashion.allwomenstalk.com/oscars-after-party-dresses-you-have-to-see/)
-- [kroes rocks](https://beauty.allwomenstalk.com/these-were-the-best-hair-and-makeup-looks-from-cannes-film-festival/)
+- [kate hudson white dress](https://celebs.allwomenstalk.com/of-kate-hudsons-most-killer-red-carpet-looks/)
 - [emma watson white jumpsuit](https://fashion.allwomenstalk.com/red-carpet-looks-from-the-british-fashion-awards-whos-your-favorite/)
+- [2015 oscar best movie nominees](https://movies.allwomenstalk.com/whos-your-money-on-of-the-top-oscar-nominees/)
+- [oscars after party outfits](https://fashion.allwomenstalk.com/oscars-after-party-dresses-you-have-to-see/)
+- [araya couture studio photos](https://celebs.allwomenstalk.com/and-the-best-dressed-celebrities-at-the-cannes-film-festival-were/)
+- [alfonso ribeiro dwts winner](https://movies.allwomenstalk.com/dancing-with-the-stars-crowns-their-season-champs/)
 - [fashion dresses 2014](https://fashion.allwomenstalk.com/ooh-la-la-here-are-the-best-red-carpet-dresses-of/)
+- [bafta 2015 nominations](https://movies.allwomenstalk.com/of-the-top-bafta-nominees-for/)
+- [kroes rocks](https://beauty.allwomenstalk.com/these-were-the-best-hair-and-makeup-looks-from-cannes-film-festival/)
 - [Who Was Best Dressed at the "Sex and the City 2" i...](https://celebs.allwomenstalk.com/sex-and-the-city-2-in-london/)
 - [MTV Video Music Awards - Best Dressed](https://allwomenstalk.com/mtv-video-music-awards-best-dressed/)
 

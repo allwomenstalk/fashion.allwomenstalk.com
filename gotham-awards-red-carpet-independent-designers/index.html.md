@@ -3,7 +3,7 @@ title: "At the Gotham Awards, the Best Fashion Story Was Who Wore Independent De
 description: "Julianne Moore shared the lead acting prize, but on the carpet the most interesting credits belonged to names you might not know yet."
 url: "https://fashion.allwomenstalk.com/gotham-awards-red-carpet-independent-designers/"
 category: "fashion"
-last_updated: "2026-12-03"
+last_updated: "2026-12-15"
 ---
 
 # At the Gotham Awards, the Best Fashion Story Was Who Wore Independent Designers
