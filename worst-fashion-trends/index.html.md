@@ -1,12 +1,12 @@
 ---
-title: "8 Worst 🤢 Fashion Trends That Need to Go in 2017 ..."
+title: "8 Worst Fashion Trends That Need to Go in 2017 ..."
 description: "OVERALLS; SCRUNCHIES; JESUS SANDaLS; BODYSUITS; NON PreSCRIPTION GLASSES"
 url: "https://fashion.allwomenstalk.com/worst-fashion-trends/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# 8 Worst 🤢 Fashion Trends That Need to Go in 2017 ...
+# 8 Worst Fashion Trends That Need to Go in 2017 ...
 
 These are the trends that I personally have never liked and they shouldn't be in existence anymore. It's time to move forward and maybe then we can come up with trends for 2017 that actually work and that deserve to stick around.
 

@@ -1,5 +1,5 @@
 ---
-title: "24 of Today's beyond Gorgeous #OOTD Inspo for Girls Looking to Become a Fashion Genius 🤓 ..."
+title: "24 of Today's beyond Gorgeous #OOTD Inspo for Girls Looking to Become a Fashion Genius ..."
 description: "@micahgianneli; @wendyslookbook; @kenzas; @happilygrey; @christinabiluca"
 url: "https://fashion.allwomenstalk.com/of-todays-beyond-gorgeous-ootd-inspo-for-girls-looking-to-become-a-fashion-genius/"
 category: "fashion"

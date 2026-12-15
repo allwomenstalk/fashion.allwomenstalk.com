@@ -1,5 +1,5 @@
 ---
-title: "33 Stunning ⭐️ Two-Piece Prom Dresses You Must See Now ..."
+title: "33 Stunning Two-Piece Prom Dresses You Must See Now ..."
 description: "La Femme Cutout Two-Piece Gown; Xscape Embellished Two-Piece Gown; Sequin Hearts Two-Piece Gown; La Femme Embellished Lace Two-Piece Gown"
 url: "https://fashion.allwomenstalk.com/stunning-two-piece-prom-dresses-you-must-see-now/"
 category: "fashion"

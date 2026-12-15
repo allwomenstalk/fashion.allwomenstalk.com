@@ -1,12 +1,12 @@
 ---
-title: "How to Be Cozy 🤗 but Still Chic ..."
+title: "How to Be Cozy but Still Chic ..."
 description: "Fleece Lined Leggings; Blanket Scarves; Robe Coats; Chic Snow Boots; Snuggly Socks"
 url: "https://fashion.allwomenstalk.com/how-to-be-cozy-but-still-chic/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# How to Be Cozy 🤗 but Still Chic ...
+# How to Be Cozy but Still Chic ...
 
 With autumn in full flow and winter just around the corner, the word of the day for most people when it comes to fashion is definitely cosy! As the weather gets colder, we start to turn to more layered and padded looks, looks that incorporate clothing that is going to make us feel warm and toasty and in the mood for imminent festive fun! Of course, just because you want to feel comfortable at this time of the year, it doesn’t mean that you have to sacrifice any of your style! Here is **how to be cosy but still chic**!
 

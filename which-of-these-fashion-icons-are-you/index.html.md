@@ -1,12 +1,12 @@
 ---
-title: "Which of These Fashion Icons Are You 🤔?"
+title: "Which of These Fashion Icons Are You?"
 description: "Marilyn Monroe; Grace Kelly; Audrey Hepburn; Kate Moss; Taylor Swift"
 url: "https://fashion.allwomenstalk.com/which-of-these-fashion-icons-are-you/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# Which of These Fashion Icons Are You 🤔?
+# Which of These Fashion Icons Are You?
 
 Don’t you just love fashion icons? I love looking back on their style and looking at the pieces and looks they have worn that just inspire me in my own personal style. If you often wondering just which fashion icon most relates to you, this list is sure to help. I’ve created a list of completely different women with completely different styles who are all fashion icons in their own right, and I’m sure that at least one will be your new favorite style icon!
 

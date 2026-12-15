@@ -1,12 +1,12 @@
 ---
-title: "12 Alternative Fashion Blogs for Girls with an Edge ‍ ..."
+title: "12 Alternative Fashion Blogs for Girls with an Edge ..."
 description: "Olivia Emily; Alicia Hannah Naomi; Trashtastika; Poison Apple Print Shop; Dirty Flaws"
 url: "https://fashion.allwomenstalk.com/alternative-fashion-blogs/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# 12 Alternative Fashion Blogs for Girls with an Edge ‍ ...
+# 12 Alternative Fashion Blogs for Girls with an Edge ...
 
 Looking for some **alternative fashion blogs**? The world of fashion is an ever expanding and evolving one. The minute you think you might have found a signature style, another trend comes rolling along that you need to get involved with instead! It would be fair to say, however, that mainstream fashion isn’t always for everyone, and if you are somebody who seeks something a little more edgy in your personal style, then the internet is usually the place to turn to rather than print magazines. Here are fifteen fabulous **alternative fashion blogs** for girls with a bit of an edge!
 

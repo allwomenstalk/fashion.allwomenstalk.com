@@ -1,5 +1,5 @@
 ---
-title: "18 of Today's Sensational #OOTD Inspo for Girls Really Wanting to Look Fab 🤗 ..."
+title: "18 of Today's Sensational #OOTD Inspo for Girls Really Wanting to Look Fab ..."
 description: "@musingsofacurvylady; @thriftsandthreads; @thebeautybeau; @emily_luciano; @fashion_jackson"
 url: "https://fashion.allwomenstalk.com/best-ootd-on-instagram/"
 category: "fashion"

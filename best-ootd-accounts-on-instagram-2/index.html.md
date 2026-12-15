@@ -1,5 +1,5 @@
 ---
-title: "28 of Today's to Die for #OOTD Photos for Girls Who Really Love 🤗 Style ..."
+title: "28 of Today's to Die for #OOTD Photos for Girls Who Really Love Style ..."
 description: "@yaelsteren; @micahgianneli; @jenniferlake; @thriftsandthreads; @tatjanamariposa"
 url: "https://fashion.allwomenstalk.com/best-ootd-accounts-on-instagram-2/"
 category: "fashion"

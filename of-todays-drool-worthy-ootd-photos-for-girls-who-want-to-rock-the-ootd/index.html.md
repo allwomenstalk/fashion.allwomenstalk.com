@@ -1,5 +1,5 @@
 ---
-title: "30 of Today's Drool Worthy 🤤 #OOTD Photos for Girls Who Want to Rock 🤘 the OOTD ..."
+title: "30 of Today's Drool Worthy #OOTD Photos for Girls Who Want to Rock the OOTD ..."
 description: "@christinabiluca; @pamhetlinger; @xenia; @miss_gunner; @jolielot"
 url: "https://fashion.allwomenstalk.com/of-todays-drool-worthy-ootd-photos-for-girls-who-want-to-rock-the-ootd/"
 category: "fashion"

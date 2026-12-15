@@ -1,5 +1,5 @@
 ---
-title: "26 of Today's Life Changing #OOTD Inspo for Girls Who Want to Rock 🤘 the OOTD ..."
+title: "26 of Today's Life Changing #OOTD Inspo for Girls Who Want to Rock the OOTD ..."
 description: "@thriftsandthreads; @sincerelyjules; @styleontherise; @juliahengel; @pamhetlinger"
 url: "https://fashion.allwomenstalk.com/best-ootd-accounts-on-instagram/"
 category: "fashion"

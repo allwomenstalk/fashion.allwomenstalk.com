@@ -1,5 +1,5 @@
 ---
-title: "19 of Today's Crave Worthy 🤗 #OOTD Inspo for Girls Looking to up ⏫ Their Fashion Game ..."
+title: "19 of Today's Crave Worthy #OOTD Inspo for Girls Looking to up Their Fashion Game ..."
 description: "@jenniferlake; @frankvinyl; @christinabiluca; @juliahengel; @hellofashionblog"
 url: "https://fashion.allwomenstalk.com/of-todays-crave-worthy-ootd-inspo-for-girls-looking-to-up-their-fashion-game/"
 category: "fashion"

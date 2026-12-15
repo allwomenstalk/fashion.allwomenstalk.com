@@ -1,5 +1,5 @@
 ---
-title: "31 of Today's Bomb #OOTD Photos for Girls Who Want to Rock 🤘 the OOTD ..."
+title: "31 of Today's Bomb #OOTD Photos for Girls Who Want to Rock the OOTD ..."
 description: "@hayet.rida; @wendyslookbook; @halliedaily; @xenia; @stylemba"
 url: "https://fashion.allwomenstalk.com/of-todays-bomb-ootd-photos-for-girls-who-want-to-rock-the-ootd/"
 category: "fashion"

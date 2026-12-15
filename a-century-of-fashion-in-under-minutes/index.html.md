@@ -1,12 +1,12 @@
 ---
-title: "A Century of Fashion in under 3 Minutes ⏱ ..."
+title: "A Century of Fashion in under 3 Minutes ..."
 description: "It seems almost impossible to portray 100 years of fashion in under 3 minutes but this video by Mode does a pretty good job! Check it out for yourself.... My…"
 url: "https://fashion.allwomenstalk.com/a-century-of-fashion-in-under-minutes/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# A Century of Fashion in under 3 Minutes ⏱ ...
+# A Century of Fashion in under 3 Minutes ...
 
 It seems almost impossible to portray 100 years of fashion in under 3 minutes but this video by Mode does a pretty good job! Check it out for yourself....
 

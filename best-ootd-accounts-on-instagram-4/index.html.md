@@ -1,5 +1,5 @@
 ---
-title: "29 of Today's Brilliant #OOTD Photos for Girls Who Really Love 🤗 Style ..."
+title: "29 of Today's Brilliant #OOTD Photos for Girls Who Really Love Style ..."
 description: "@lovelypepa; @micahgianneli; @jolielot; @xenia; @galagonzalez"
 url: "https://fashion.allwomenstalk.com/best-ootd-accounts-on-instagram-4/"
 category: "fashion"

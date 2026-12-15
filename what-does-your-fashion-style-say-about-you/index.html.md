@@ -1,12 +1,12 @@
 ---
-title: "What Does Your Fashion Style Say about You 🤔?"
+title: "What Does Your Fashion Style Say about You?"
 description: "Preppy; Edgy; Classic; Fashionable; Girly"
 url: "https://fashion.allwomenstalk.com/what-does-your-fashion-style-say-about-you/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# What Does Your Fashion Style Say about You 🤔?
+# What Does Your Fashion Style Say about You?
 
 Each person has their own approach to fashion and their own taste when it comes to shopping! Your general sense of style can tell others a few things about who you are as a person and vice versa with the fashion style others have!
 

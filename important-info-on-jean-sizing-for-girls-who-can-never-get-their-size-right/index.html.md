@@ -1,12 +1,12 @@
 ---
-title: "Important Info on Jean Sizing for Girls Who Can Never Get Their Size Right 🤔 ..."
+title: "Important Info on Jean Sizing for Girls Who Can Never Get Their Size Right ..."
 description: "Old Navy; The Loft; Free People; J. Crew; The Gap"
 url: "https://fashion.allwomenstalk.com/important-info-on-jean-sizing-for-girls-who-can-never-get-their-size-right/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# Important Info on Jean Sizing for Girls Who Can Never Get Their Size Right 🤔 ...
+# Important Info on Jean Sizing for Girls Who Can Never Get Their Size Right ...
 
 Why am I a size 4 in some jeans, and a 6 in others? Why can't jeans sizing for women be the same across brands, like it is for men? It's probably because clothing brands for women do something horrible, called "vanity sizing," to make us feel better about ourselves while actually making our lives (esp. shopping for jeans) so much more difficult than it needs to be. So the Washington Post did us all a favor, and went to some of our fave retailers to see what a size 8 means to each brand. Here's what they found.
 

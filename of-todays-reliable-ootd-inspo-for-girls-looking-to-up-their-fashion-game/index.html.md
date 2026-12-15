@@ -1,5 +1,5 @@
 ---
-title: "23 of Today's Reliable #OOTD Inspo for Girls Looking to up ⏫ Their Fashion Game ..."
+title: "23 of Today's Reliable #OOTD Inspo for Girls Looking to up Their Fashion Game ..."
 description: "@halliedaily; @thriftsandthreads; @xeniaoverdose; @jolielot; @vivaluxuryblog"
 url: "https://fashion.allwomenstalk.com/of-todays-reliable-ootd-inspo-for-girls-looking-to-up-their-fashion-game/"
 category: "fashion"

@@ -1,12 +1,12 @@
 ---
-title: "What's 🤔 Wrong with a Thong ?"
+title: "What's Wrong with a Thong ?"
 description: "Chafing; Problematic Fabric; Bacteria; Not Guaranteed Infection; Not the Only Option"
 url: "https://fashion.allwomenstalk.com/whats-wrong-with-a-thong/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# What's 🤔 Wrong with a Thong ?
+# What's Wrong with a Thong ?
 
 Of all of the different kinds of underwear, the [thong](https://fashion.allwomenstalk.com/reasons-to-wear-a-thong-everyday/) is probably the most talked about and controversial. Sisqo sang an iconic song about them in the 90s and buying your first one always feels like a big life moment and a step into adulthood. However, thongs might look great and make you feel sexy, but they can also pose a few more problems than more accommodating and comfortable underwear out there. Here are some things you should know before committing to thongs!
 

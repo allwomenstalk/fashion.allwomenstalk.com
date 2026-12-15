@@ -1,5 +1,5 @@
 ---
-title: "27 of Today's Reliable #OOTD Photos for Girls Looking to Become a Fashion Genius 🤓 ..."
+title: "27 of Today's Reliable #OOTD Photos for Girls Looking to Become a Fashion Genius ..."
 description: "@chrisellelim; @fashion_jackson; @jannid; @galagonzalez; @frankvinyl"
 url: "https://fashion.allwomenstalk.com/of-todays-reliable-ootd-photos-for-girls-looking-to-become-a-fashion-genius/"
 category: "fashion"

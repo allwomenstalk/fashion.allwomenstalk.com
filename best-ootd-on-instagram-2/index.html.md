@@ -1,5 +1,5 @@
 ---
-title: "29 of Today's Delightful #OOTD Photos for Girls Looking to up ⏫ Their Fashion Game ..."
+title: "29 of Today's Delightful #OOTD Photos for Girls Looking to up Their Fashion Game ..."
 description: "@emily_luciano; @divanidosa; @xenia; @halliedaily; @shortstoriesandskirts"
 url: "https://fashion.allwomenstalk.com/best-ootd-on-instagram-2/"
 category: "fashion"

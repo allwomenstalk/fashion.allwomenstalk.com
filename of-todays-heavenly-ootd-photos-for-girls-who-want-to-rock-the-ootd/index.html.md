@@ -1,5 +1,5 @@
 ---
-title: "24 of Today's Heavenly #OOTD Photos for Girls Who Want to Rock 🤘 the OOTD ..."
+title: "24 of Today's Heavenly #OOTD Photos for Girls Who Want to Rock the OOTD ..."
 description: "@vivaluxuryblog; @divanidosa; @halliedaily; @galagonzalez; @cocoelif"
 url: "https://fashion.allwomenstalk.com/of-todays-heavenly-ootd-photos-for-girls-who-want-to-rock-the-ootd/"
 category: "fashion"

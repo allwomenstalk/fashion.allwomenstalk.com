@@ -1,12 +1,12 @@
 ---
-title: "PJs 101 : What do Your Pajamas Say about You 🤔?"
+title: "PJs 101 : What do Your Pajamas Say about You?"
 description: "Flannel; Boyfriend’s Shirt; Alma Mater Gear; Underwear; Tank and Shorts"
 url: "https://fashion.allwomenstalk.com/what-do-your-pajamas-say-about-you/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# PJs 101 : What do Your Pajamas Say about You 🤔?
+# PJs 101 : What do Your Pajamas Say about You?
 
 I could be a psychologist if all it involved was making observations of people, but turning those observations into theories that fit groups would drive me nuts. Theorizing about what people wear is a popular area so are you up for some sartorial psychology? Want to know what your choice of pajamas says about you? Let’s see if what you wear to sleep in gets to the essence of you.
 

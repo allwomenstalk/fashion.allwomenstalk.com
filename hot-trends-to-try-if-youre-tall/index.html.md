@@ -1,12 +1,12 @@
 ---
-title: "7 Fab 🤗 Trends to Try if You're Tall ..."
+title: "7 Fab Trends to Try if You're Tall ..."
 description: "Flare and Wide Leg Jeans; Over-the-Knee Boots; Maxi Dresses; Trench Coats; Tunics"
 url: "https://fashion.allwomenstalk.com/hot-trends-to-try-if-youre-tall/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# 7 Fab 🤗 Trends to Try if You're Tall ...
+# 7 Fab Trends to Try if You're Tall ...
 
 I know, if you’re a tall woman you’re probably constantly focused on the trends you can’t wear. However, there are so many trends that you can wear! Think about it-designers come up with trends so that they’ll look good on models, and to be a model you have to be tall. If you’re tall, you’re a lucky one, because that means a lot of the biggest trends are tailor-made for you! Still don’t believe me? Check out this list!
 

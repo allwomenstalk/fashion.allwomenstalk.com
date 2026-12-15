@@ -1,5 +1,5 @@
 ---
-title: "30 of Today's Mesmerizing #OOTD Inspo for Girls Looking to up ⏫ Their Fashion Game ..."
+title: "30 of Today's Mesmerizing #OOTD Inspo for Girls Looking to up Their Fashion Game ..."
 description: "@jenniferlake; @galagonzalez; @emily_luciano; @miss_gunner; @limaswardrobe"
 url: "https://fashion.allwomenstalk.com/best-ootd-from-instagram-3/"
 category: "fashion"

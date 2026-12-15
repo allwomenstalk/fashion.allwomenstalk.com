@@ -1,5 +1,5 @@
 ---
-title: "26 of Today's Brilliant #OOTD Photos for Girls Really Wanting to Look Fab 🤗 ..."
+title: "26 of Today's Brilliant #OOTD Photos for Girls Really Wanting to Look Fab ..."
 description: "@lolariostyle; @fermedina; @fashionedchicstyling; @musingsofacurvylady; @sincerelyjules"
 url: "https://fashion.allwomenstalk.com/of-todays-brilliant-ootd-photos-for-girls-really-wanting-to-look-fab/"
 category: "fashion"

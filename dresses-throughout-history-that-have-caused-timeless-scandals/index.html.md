@@ -1,12 +1,12 @@
 ---
-title: "42 Dresses Throughout History ⏳ That Have Caused Timeless Scandals ..."
+title: "42 Dresses Throughout History That Have Caused Timeless Scandals ..."
 description: "Theda Bara, 1917; Josephine Baker in the 1920s; Jean Harlow, 1932; Jean Harlow, 1933; Rita Hayworth, 1941"
 url: "https://fashion.allwomenstalk.com/dresses-throughout-history-that-have-caused-timeless-scandals/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# 42 Dresses Throughout History ⏳ That Have Caused Timeless Scandals ...
+# 42 Dresses Throughout History That Have Caused Timeless Scandals ...
 
 These 42 dresses throughout history have caused quite a scandal. According to MSN, these scandalous dresses have stood out in time and will forever be remembered. Oh, what a little skin can do! These dresses are just as famous as the women wearing them. Read on to see snapshots of these famous scandalous dresses.
 

@@ -1,5 +1,5 @@
 ---
-title: "Every Girl Can Rock 🤘 High-Waisted Shorts with These Foolproof Tips and Tricks ..."
+title: "Every Girl Can Rock High-Waisted Shorts with These Foolproof Tips and Tricks ..."
 description: "Wear the Right Size; Find a Flattering Pair; Feel Comfortable; Make Sure They Fit Your Style; Style Them with Something Long if You Don’t Feel Comfortable"
 url: "https://fashion.allwomenstalk.com/tips-for-rocking-high-waisted-shorts-no-matter-your-size/"
 category: "fashion"

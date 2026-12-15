@@ -1,5 +1,5 @@
 ---
-title: "24 of Today's Astounding #OOTD Photos for Girls Who Want to Rock 🤘 the OOTD ..."
+title: "24 of Today's Astounding #OOTD Photos for Girls Who Want to Rock the OOTD ..."
 description: "@galagonzalez; @carriec; @halliedaily; @sincerelyjules; @phiaka"
 url: "https://fashion.allwomenstalk.com/of-todays-astounding-ootd-photos-for-girls-who-want-to-rock-the-ootd/"
 category: "fashion"

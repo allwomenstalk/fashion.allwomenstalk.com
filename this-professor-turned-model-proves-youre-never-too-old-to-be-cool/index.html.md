@@ -1,12 +1,12 @@
 ---
-title: "This Professor ‍ Turned Model Proves You're Never Too Old to Be Cool ..."
+title: "This Professor Turned Model Proves You're Never Too Old to Be Cool ..."
 description: "Meet 63-year-old Lyn Slater, Who Has, until Recently, Been an Ordinary Professor at Fordham University"
 url: "https://fashion.allwomenstalk.com/this-professor-turned-model-proves-youre-never-too-old-to-be-cool/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# This Professor ‍ Turned Model Proves You're Never Too Old to Be Cool ...
+# This Professor Turned Model Proves You're Never Too Old to Be Cool ...
 
 We all know the story of how 14-year-old Kate Moss was discovered at JFK Airport by Sarah Doukas, founder of Storm Model Management - yes? Look how that turned out. Well, you don't have to be a fresh-faced teen to be recognized as model material. Lyn Slater was meeting a friend for lunch in New York during Fashion Week and the press mistook her for a fashion icon. She drew a crowd of admiring photographers and spectators and suddenly, in the flash of a camera bulb, everything changed. Lyn Slater was a 63-year-old professor at Fordham University professor but the world's premier modeling agency, Elite London, recognized her potential and now she is an haute couture model.
 

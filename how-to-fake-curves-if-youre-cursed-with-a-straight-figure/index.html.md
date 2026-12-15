@@ -1,12 +1,12 @@
 ---
-title: "Genius Tips to Fake Curves 〰 for Girls Stuck Stick Thin ..."
+title: "Genius Tips to Fake Curves for Girls Stuck Stick Thin ..."
 description: "Wear a Push up Bra; Look for Tops with Ruffles or Ruching; A Fit and Flare Dress is Your Best Friend; Wear Low Rise Jeans; Look for Halter Necklines"
 url: "https://fashion.allwomenstalk.com/how-to-fake-curves-if-youre-cursed-with-a-straight-figure/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# Genius Tips to Fake Curves 〰 for Girls Stuck Stick Thin ...
+# Genius Tips to Fake Curves for Girls Stuck Stick Thin ...
 
 It can be depressing to not have the curves you want. But don’t despair! There’s lots you can do to fake curves. In fact, no one but you will ever know the difference.
 

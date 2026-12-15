@@ -1,12 +1,12 @@
 ---
-title: "78 Fashion and Beauty Inspos All Edgy Girls Will Love ‍ ..."
+title: "78 Fashion and Beauty Inspos All Edgy Girls Will Love ..."
 description: "#1; #2; #3; #4; #5"
 url: "https://fashion.allwomenstalk.com/fashion-and-beauty-inspos-for-the-edgy-girl/"
 category: "fashion"
 last_updated: "2026-12-15"
 ---
 
-# 78 Fashion and Beauty Inspos All Edgy Girls Will Love ‍ ...
+# 78 Fashion and Beauty Inspos All Edgy Girls Will Love ...
 
 Can I let you in on a little secret? I'm OBSESSED with @giizeleoliveira! This Brazilian model/fashionista is so incredibly photogenic, it's unreal. But aside from her beauty, she's got great style and her Insta shows off her many, many incredible outfits and travels around the globe. We've gathered some of our favorite photos for you to see. Do you have a favorite model?
 
