@@ -3,7 +3,7 @@ title: "McBling Is Back: Five Ways to Wear Early-2000s Glam This Winter"
 description: "Velour, crystals and a very fancy bag are an easy way into fashion’s flashiest corner of Y2K."
 url: "https://fashion.allwomenstalk.com/mcbling/"
 category: "fashion"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # McBling Is Back: Five Ways to Wear Early\-2000s Glam This Winter

@@ -3,7 +3,7 @@ title: "8 Things Not to do at a Wedding ..."
 description: "Don’t Tell the Bride or Groom That They’re Making a Mistake; Don’t ‘object’ when the Preacher Asks for Any Objections"
 url: "https://fashion.allwomenstalk.com/8-things-not-to-do-at-a-wedding/"
 category: "fashion"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 8 Things Not to do at a Wedding ...
@@ -47,15 +47,15 @@ Attending a wedding as a guest means behaving in a manner you would expect your 
 ## Related Posts
 
 - [10 Things to Not do in Bed ...](https://allwomenstalk.com/10-things-to-not-do-in-bed/)
-- [dating game bloopers](https://allwomenstalk.com/10-dating-bloopers-you-just-have-to-avoid/)
-- [no-break ups](https://allwomenstalk.com/10-break-up-no-nos/)
 - [disadvantages of watching horror movies](https://allwomenstalk.com/9-dumb-things-to-say-and-do-in-a-horror-movie/)
-- [How Not to Bottle Feed](https://allwomenstalk.com/how-not-to-bottle-feed/)
 - [things we all do but never admit](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
-- [how do i shut the phone off](https://allwomenstalk.com/8-places-to-turn-off-your-cell-phone/)
-- [things not to tell your boyfriend](https://allwomenstalk.com/11-things-to-never-tell-your-man/)
 - [first date mistakes](https://allwomenstalk.com/common-first-date-mistakes-you-should-avoid/)
 - [things to do if you were president](https://allwomenstalk.com/10-things-id-ban-if-i-were-president/)
+- [how do i shut the phone off](https://allwomenstalk.com/8-places-to-turn-off-your-cell-phone/)
+- [things not to tell your boyfriend](https://allwomenstalk.com/11-things-to-never-tell-your-man/)
+- [no-break ups](https://allwomenstalk.com/10-break-up-no-nos/)
+- [dating game bloopers](https://allwomenstalk.com/10-dating-bloopers-you-just-have-to-avoid/)
+- [How Not to Bottle Feed](https://allwomenstalk.com/how-not-to-bottle-feed/)
 - [8 Things People Hate about Weddings ...](https://wedding.allwomenstalk.com/8-things-people-hate-about-weddings/)
 - [10 Wedding Etiquette Tips You Might Not Be Aware o...](https://wedding.allwomenstalk.com/wedding-etiquette-tips-you-might-not-be-aware-of/)
 

@@ -3,7 +3,7 @@ title: "Discover the Magic of Mini Fashion with Anthropologie's Latest Collectio
 description: "The Colette Shorts: Casual Elegance Reimagined; The Pleated Perfection: A Skirt for All Seasons"
 url: "https://fashion.allwomenstalk.com/mini-fashion-magic-with-anthropologie/"
 category: "fashion"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Discover the Magic of Mini Fashion with Anthropologie's Latest Collection...

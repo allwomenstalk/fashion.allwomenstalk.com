@@ -3,7 +3,7 @@ title: "What to Wear to Thanksgiving: Eight Comfortable Outfits"
 description: "Eight comfortable Thanksgiving outfit formulas, plus practical choices for hosting, casual dinners, and meeting a partner’s family."
 url: "https://fashion.allwomenstalk.com/what-to-wear-to-thanksgiving/"
 category: "fashion"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # What to Wear to Thanksgiving: Eight Comfortable Outfits

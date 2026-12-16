@@ -3,7 +3,7 @@ title: "Embellished Sweaters Are the Cozy Holiday Party Look: How to Wear Them"
 description: "Sequin, crystal, and pearl knits are the cozy holiday party look. How much sparkle to pick and five easy outfits, from jeans to the office party."
 url: "https://fashion.allwomenstalk.com/embellished-sweaters/"
 category: "fashion"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Embellished Sweaters Are the Cozy Holiday Party Look: How to Wear Them
