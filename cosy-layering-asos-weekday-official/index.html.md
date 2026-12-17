@@ -3,7 +3,7 @@ title: "Embrace Cosy Vibes With ASOS and Weekday Official’s Outerwear Edit ...
 description: "Shearling Drama: The Statement Collar; Trench Coat, Reimagined; Details, Details, Details; Puffer Jackets: The Cosy Cocoon"
 url: "https://fashion.allwomenstalk.com/cosy-layering-asos-weekday-official/"
 category: "fashion"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Embrace Cosy Vibes With ASOS and Weekday Official’s Outerwear Edit ...

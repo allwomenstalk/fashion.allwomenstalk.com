@@ -3,7 +3,7 @@ title: "Discover the Art of Pleats with Lacoste's Latest..."
 description: "The Timeless Pleat: From Skirts to Dresses; Every Detail Counts: The Craftsmanship Behind; The Subtle Art of Pairing"
 url: "https://fashion.allwomenstalk.com/lacoste-pleated-fashion/"
 category: "fashion"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Discover the Art of Pleats with Lacoste's Latest...

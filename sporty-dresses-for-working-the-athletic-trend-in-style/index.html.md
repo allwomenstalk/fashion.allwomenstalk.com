@@ -3,7 +3,7 @@ title: "7 Sporty Dresses for Working the Athletic Trend in Style ..."
 description: "T by Alexander Wang T-shirt Dress; Topshop Sports Trim Bodycon Dress; Rebecca Minkoff Striped Sweater Dress; Forever 21 Soft Knit Skater Dress"
 url: "https://fashion.allwomenstalk.com/sporty-dresses-for-working-the-athletic-trend-in-style/"
 category: "fashion"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Sporty Dresses for Working the Athletic Trend in Style ...
@@ -56,15 +56,15 @@ Add an athletic inspired twist to your outfits with these sporty dresses. Styles
 
 ## Related Posts
 
-- [tracy reese dresses nordstrom](https://fashion.allwomenstalk.com/great-wrap-dresses-you-can-find-at-nordstrom/)
-- [dress from indecent proposal](https://fashion.allwomenstalk.com/captivating-cut-out-dresses-you-can-pick-up-at-nordstrom/)
-- [she's all that laney outfits](https://movies.allwomenstalk.com/memorable-prom-dresses-in-the-movies/)
 - [stylish coat dress](https://fashion.allwomenstalk.com/beautiful-coat-dresses-that-will-make-you-feel-like-a-royal/)
 - [dress for wide hips](https://wedding.allwomenstalk.com/wedding-dress-styles-that-are-absolutely-beautiful/)
-- [night dress summer](https://fashion.allwomenstalk.com/pretty-night-dresses-for-hot-summer-nights/)
-- [soroity initiation](https://teen.allwomenstalk.com/dresses-that-are-perfect-for-sorority-initiation/)
-- [stunning wedding dresses](https://wedding.allwomenstalk.com/stunning-wedding-gowns-that-will-take-your-breath-away/)
 - [popular homecoming dresses](https://teen.allwomenstalk.com/stunning-homecoming-dresses/)
+- [soroity initiation](https://teen.allwomenstalk.com/dresses-that-are-perfect-for-sorority-initiation/)
+- [dress from indecent proposal](https://fashion.allwomenstalk.com/captivating-cut-out-dresses-you-can-pick-up-at-nordstrom/)
+- [tracy reese dresses nordstrom](https://fashion.allwomenstalk.com/great-wrap-dresses-you-can-find-at-nordstrom/)
+- [night dress summer](https://fashion.allwomenstalk.com/pretty-night-dresses-for-hot-summer-nights/)
+- [she's all that laney outfits](https://movies.allwomenstalk.com/memorable-prom-dresses-in-the-movies/)
+- [stunning wedding dresses](https://wedding.allwomenstalk.com/stunning-wedding-gowns-that-will-take-your-breath-away/)
 - [kimono lolita dress](https://fashion.allwomenstalk.com/adorable-lolita-dresses/)
 - [7 Stylish Items for the Office ...](https://fashion.allwomenstalk.com/stylish-items-for-the-office/)
 - [7 Stylish Spring Fashion Trends ...](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)

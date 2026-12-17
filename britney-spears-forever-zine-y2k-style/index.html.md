@@ -3,7 +3,7 @@ title: "Britney Spears Just Gave Fans a 100-Page Y2K Style Archive"
 description: "The free birthday zine has an unseen 2003 photo shoot, a love letter to the graphic tee and enough party-outfit ideas to take you through December."
 url: "https://fashion.allwomenstalk.com/britney-spears-forever-zine-y2k-style/"
 category: "fashion"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Britney Spears Just Gave Fans a 100\-Page Y2K Style Archive
