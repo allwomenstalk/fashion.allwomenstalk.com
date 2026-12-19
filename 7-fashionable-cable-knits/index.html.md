@@ -1,12 +1,12 @@
 ---
-title: "7 Fashionable Cable Knits ..."
-description: "Topshop Knitted Apricot Cotton Cable Jumper; Doo.Ri Exaggerated Cable Cardigan; Marc by Marc Jacobs Sinead Cable Knit Cotton Sweater"
+title: "7 Fashionable Cable Knits"
+description: "Cable knits are enjoying a modern revival."
 url: "https://fashion.allwomenstalk.com/7-fashionable-cable-knits/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 ---
 
-# 7 Fashionable Cable Knits ...
+# 7 Fashionable Cable Knits
 
 Cable knits are enjoying a modern revival. While they may be at the height of “granny chic” that doesn’t necessarily mean that you have to style them that way. Pair a slouchy knit jumper with distressed denim shorts for a casual looks, or wear them with slim-fitting tailored trousers and heels for something more sophisticated. Take a look at some very fashionable cable knits below.
 
@@ -62,17 +62,17 @@ Cable knits come in a range of designs and can be styled in a myriad of ways. Th
 ## Related Posts
 
 - [My Sweater Coat Obsession](https://allwomenstalk.com/my-sweater-coat-obsession/)
-- [kristen blake fur vest](https://fashion.allwomenstalk.com/super-stylish-faux-fur-vests/)
-- [cute tees](https://fashion.allwomenstalk.com/cute-tees-for-fall/)
 - [lightweight scarves](https://fashion.allwomenstalk.com/7-best-lightweight-scarves-for-spring/)
-- [8 Amazingly Chic and Fabulous Tips for a Great Win...](https://fashion.allwomenstalk.com/amazingly-chic-and-fabulous-tips-for-a-great-winter-style/)
-- [sweater hot](https://fashion.allwomenstalk.com/warm-but-seriously-sexy-sweaters/)
-- [8 Long Sleeved Dresses for Winter ...](https://fashion.allwomenstalk.com/long-sleeved-dresses-for-winter/)
 - [cute coats](https://fashion.allwomenstalk.com/7-cute-coats-by-knitted-dove/)
-- [7 Skirts for Fall ...](https://fashion.allwomenstalk.com/skirts-for-fall/)
+- [cute tees](https://fashion.allwomenstalk.com/cute-tees-for-fall/)
+- [kristen blake fur vest](https://fashion.allwomenstalk.com/super-stylish-faux-fur-vests/)
+- [7 Skirts for Fall](https://fashion.allwomenstalk.com/skirts-for-fall/)
 - [fashion fur vests](https://fashion.allwomenstalk.com/stylish-faux-fur-vests/)
-- [7 Cute Arm Warmers ...](https://allwomenstalk.com/7-cute-arm-warmers/)
-- [7 Funky Socks and Tights ...](https://allwomenstalk.com/7-funky-socks-and-tights/)
+- [8 Long Sleeved Dresses for Winter](https://fashion.allwomenstalk.com/long-sleeved-dresses-for-winter/)
+- [8 Amazingly Chic and Fabulous Tips for a Great Winter Style](https://fashion.allwomenstalk.com/amazingly-chic-and-fabulous-tips-for-a-great-winter-style/)
+- [sweater hot](https://fashion.allwomenstalk.com/warm-but-seriously-sexy-sweaters/)
+- [7 Cute Arm Warmers](https://allwomenstalk.com/7-cute-arm-warmers/)
+- [7 Funky Socks and Tights](https://allwomenstalk.com/7-funky-socks-and-tights/)
 
 ## Site Information
 
