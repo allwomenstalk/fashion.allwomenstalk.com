@@ -3,7 +3,7 @@ title: "Plazacore: How to Dress Like Eloise at the Plaza This Holiday Season"
 description: "Five adult Plazacore outfits with rounded collars, pleats, tweed and Mary Janes, plus what to know about The Plaza’s restoration."
 url: "https://fashion.allwomenstalk.com/plazacore/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Plazacore: How to Dress Like Eloise at the Plaza This Holiday Season

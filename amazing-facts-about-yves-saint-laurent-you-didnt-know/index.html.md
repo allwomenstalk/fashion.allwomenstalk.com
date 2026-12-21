@@ -3,7 +3,7 @@ title: "7 Amazing Facts about Yves Saint Laurent You Didn't Know ..."
 description: "He First Designed Dresses for His Sisters; He Was Bullied in School; He Worked for Christian Dior; Sadly the Army Got to Him; He Feminized the Male Wardrobe"
 url: "https://fashion.allwomenstalk.com/amazing-facts-about-yves-saint-laurent-you-didnt-know/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Amazing Facts about Yves Saint Laurent You Didn't Know ...
@@ -45,14 +45,14 @@ He really was an inspiration for every fashion designer and his work had such a 
 
 ## Related Posts
 
-- [what is the weirdest national holiday](https://lifestyle.allwomenstalk.com/strange-national-holidays-you-never-knew-existed/)
-- [best looking minerals](https://lifestyle.allwomenstalk.com/most-beautiful-minerals-and-unique-facts-related-to-them/)
-- [how long does flaxseed meal last](https://food.allwomenstalk.com/fast-facts-about-flax-you-should-know/)
-- [victoria beckham never smile](https://celebs.allwomenstalk.com/less-known-facts-about-victoria-beckham/)
-- [what are considered green leafy vegetables](https://food.allwomenstalk.com/awesome-facts-about-leafy-greens-that-you-should-know/)
-- [the river amazon facts](https://travel.allwomenstalk.com/awesome-facts-about-the-amazon-river-and-basin/)
-- [how much is a white truffle](https://food.allwomenstalk.com/white-truffle-facts-that-you-should-know/)
 - [why can't you split the pole](https://lifestyle.allwomenstalk.com/of-the-most-interesting-and-common-superstitions/)
+- [victoria beckham never smile](https://celebs.allwomenstalk.com/less-known-facts-about-victoria-beckham/)
+- [the river amazon facts](https://travel.allwomenstalk.com/awesome-facts-about-the-amazon-river-and-basin/)
+- [what is the weirdest national holiday](https://lifestyle.allwomenstalk.com/strange-national-holidays-you-never-knew-existed/)
+- [what are considered green leafy vegetables](https://food.allwomenstalk.com/awesome-facts-about-leafy-greens-that-you-should-know/)
+- [best looking minerals](https://lifestyle.allwomenstalk.com/most-beautiful-minerals-and-unique-facts-related-to-them/)
+- [how much is a white truffle](https://food.allwomenstalk.com/white-truffle-facts-that-you-should-know/)
+- [how long does flaxseed meal last](https://food.allwomenstalk.com/fast-facts-about-flax-you-should-know/)
 - [harry potter cast facts](https://movies.allwomenstalk.com/fun-facts-about-the-harry-potter-movies/)
 - [fun facts about fashion designers](https://fashion.allwomenstalk.com/fun-facts-about-jean-paul-gaultier-i-bet-you-didnt-know/)
 - [7 Interesting Facts about Perfumes ...](https://perfumes.allwomenstalk.com/interesting-facts-about-perfumes/)

@@ -3,7 +3,7 @@ title: "Tailoring Takes a Turn at Dior's Latest Show..."
 description: "Vibrant Colors and Bold Statements; Artistic Collaboration with Ed Ruscha; The Iconic Accacias Jacket Revamp; Hats Off to Philip Treacy"
 url: "https://fashion.allwomenstalk.com/dior-cruise-2027-fashion-extravaganza/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Tailoring Takes a Turn at Dior's Latest Show...

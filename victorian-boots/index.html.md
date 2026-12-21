@@ -3,7 +3,7 @@ title: "Victorian Lace-Up Boots Are Back: Five Ways to Wear Them This Winter"
 description: "How to style the tall, laced boot with trousers, denim, skirts and party clothes."
 url: "https://fashion.allwomenstalk.com/victorian-boots/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Victorian Lace\-Up Boots Are Back: Five Ways to Wear Them This Winter

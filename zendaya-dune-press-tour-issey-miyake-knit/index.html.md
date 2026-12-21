@@ -3,7 +3,7 @@ title: "Zendaya’s Draped Knit Set the Tone for the Dune Press Tour"
 description: "The Los Angeles premiere moved to Dec. 2 after severe weather warnings, while Zendaya’s SiriusXM look offered an early lesson in holiday makeup."
 url: "https://fashion.allwomenstalk.com/zendaya-dune-press-tour-issey-miyake-knit/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Zendaya’s Draped Knit Set the Tone for the Dune Press Tour

@@ -3,7 +3,7 @@ title: "16 Fantastic Flapper Fashion DIY Projects ..."
 description: "Bralette; Fleece Headband; Party Dress; Daisy Headband; Woven Headband"
 url: "https://fashion.allwomenstalk.com/fantastic-flapper-fashion-diy-projects/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 16 Fantastic Flapper Fashion DIY Projects ...
@@ -132,15 +132,15 @@ Before you head out to dazzle a Jay Gatsby type, you might want to do some of th
 
 ## Related Posts
 
-- [how to make a bird cage with cardboard](https://lifestyle.allwomenstalk.com/beautiful-birdcage-craft-projects/)
-- [wood diy charging station](https://lifestyle.allwomenstalk.com/nifty-diy-charging-stations/)
-- [driftwood crafts](https://lifestyle.allwomenstalk.com/darling-diy-driftwood-crafts/)
-- [flower vase diy](https://lifestyle.allwomenstalk.com/gorgeous-and-creative-diy-flower-vases/)
-- [old coffee sacks for sale](https://lifestyle.allwomenstalk.com/creative-ways-to-repurpose-coffee-sacks/)
 - [sconce shelf decorating ideas](https://lifestyle.allwomenstalk.com/amazing-diy-sconces/)
 - [how to make belts](https://fashion.allwomenstalk.com/more-diy-belts-to-make/)
 - [wind chimes to make](https://lifestyle.allwomenstalk.com/creative-diy-wind-chimes/)
+- [old coffee sacks for sale](https://lifestyle.allwomenstalk.com/creative-ways-to-repurpose-coffee-sacks/)
+- [driftwood crafts](https://lifestyle.allwomenstalk.com/darling-diy-driftwood-crafts/)
+- [wood diy charging station](https://lifestyle.allwomenstalk.com/nifty-diy-charging-stations/)
 - [diy mcm wall unit](https://lifestyle.allwomenstalk.com/marvelous-diy-mid-century-modern-home-projects/)
+- [how to make a bird cage with cardboard](https://lifestyle.allwomenstalk.com/beautiful-birdcage-craft-projects/)
+- [flower vase diy](https://lifestyle.allwomenstalk.com/gorgeous-and-creative-diy-flower-vases/)
 - [camera bag diy](https://lifestyle.allwomenstalk.com/creative-diy-camera-cases/)
 - [7 Outrageously Beautiful DIY Fashion Videos You Mu...](https://fashion.allwomenstalk.com/outrageously-beautiful-diy-fashion-videos-you-must-see/)
 - [10 Fabulous DIY Fashion Ideas ...](https://fashion.allwomenstalk.com/fabulous-diy-fashion-ideas/)

@@ -3,7 +3,7 @@ title: "The Swan Motif Is Everywhere This Winter. Here’s How to Wear It."
 description: "An embroidered jean, a satin flat or a single brooch gives winter clothes a little story without requiring a themed outfit."
 url: "https://fashion.allwomenstalk.com/swan-motif/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # The Swan Motif Is Everywhere This Winter. Here’s How to Wear It.

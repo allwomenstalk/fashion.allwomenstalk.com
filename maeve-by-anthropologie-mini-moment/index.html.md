@@ -3,7 +3,7 @@ title: "Maeve by Anthropologie Delivers the Cutest Mini Moment Ever..."
 description: "Plush, Pink, and Perfect: The Cozy Side of Mini; Flirty in Satin: The Party Dress You Didn’t Know You Needed; Satin & Lace: A Nod to ’90s Girlhood Dreams"
 url: "https://fashion.allwomenstalk.com/maeve-by-anthropologie-mini-moment/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Maeve by Anthropologie Delivers the Cutest Mini Moment Ever...

@@ -3,7 +3,7 @@ title: "Taylor Swift’s Black Alaïa Dress Is a Holiday Party Lesson in Velvet"
 description: "The Toy Story 5 songwriter wore sculptural black velvet to talk about Jessie. The look deserves better than a round of speculation about her body."
 url: "https://fashion.allwomenstalk.com/taylor-swift-alaia-toy-story-dress/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Taylor Swift’s Black Alaïa Dress Is a Holiday Party Lesson in Velvet

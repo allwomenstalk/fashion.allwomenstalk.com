@@ -3,7 +3,7 @@ title: "Discover the Secret Garden in UGG®'s New Spring Collection..."
 description: "A Symphony of Colors: Embrace the Rainbow; Elevated Comfort: Platforms Reimagined; Style Pairing: From Sun Dresses to Denim"
 url: "https://fashion.allwomenstalk.com/ugg-floral-platform-sandals/"
 category: "fashion"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Discover the Secret Garden in UGG®'s New Spring Collection...
