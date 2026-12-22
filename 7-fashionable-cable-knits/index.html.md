@@ -3,7 +3,7 @@ title: "7 Fashionable Cable Knits"
 description: "Cable knits have a lovely way of feeling classic without being boring."
 url: "https://fashion.allwomenstalk.com/7-fashionable-cable-knits/"
 category: "fashion"
-last_updated: "2026-12-19"
+last_updated: "2026-12-22"
 ---
 
 # 7 Fashionable Cable Knits
