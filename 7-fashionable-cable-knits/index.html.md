@@ -1,12 +1,12 @@
 ---
-title: "7 Fashionable Cable Knits ..."
-description: "Topshop Knitted Apricot Cotton Cable Jumper; Doo.Ri Exaggerated Cable Cardigan; Marc by Marc Jacobs Sinead Cable Knit Cotton Sweater"
+title: "7 Fashionable Cable Knits"
+description: "Cable knits have a lovely way of feeling classic without being boring."
 url: "https://fashion.allwomenstalk.com/7-fashionable-cable-knits/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-19"
 ---
 
-# 7 Fashionable Cable Knits ...
+# 7 Fashionable Cable Knits
 
 Cable knits have a lovely way of feeling classic without being boring. They can look sweet and nostalgic, yes, but they can also feel polished, sporty, romantic, or a little bit unexpected depending on how you style them. I love that one cable knit can be softened with a flowing skirt one day and made sharper with tailored trousers the next. The trick is to play with proportion, colour, and texture so the knit feels intentional rather than bulky or old-fashioned. Take a look at some very fashionable cable knits below.
 
@@ -60,8 +60,7 @@ A neck warmer like this is perfect when you want the cosiness of a scarf without
 
 ## 7. Alexander Wang Burnout Cable Knit Tank
 
-**Seen at:** [theoutnet.com](http://www.theoutnet.com?ref=allwomenstalk.com)
-This burnout cable knit lace tank is a great option for warmer weather. I like that it is a more directional take on a classic. It features a scoop neck, racer back, and raw hems, so it feels more relaxed and modern than the cable knits most of us picture first.
+**Seen at:** [theoutnet.com](http://www.theoutnet.com?ref=allwomenstalk.com) This burnout cable knit lace tank is a great option for warmer weather. I like that it is a more directional take on a classic. It features a scoop neck, racer back, and raw hems, so it feels more relaxed and modern than the cable knits most of us picture first.
 
 Because it is quite sheer, wear a slip, camisole, or bandeau underneath for modesty. I’d tuck this singlet into a full skirt and pair it with a bright coloured blazer for a playful contrast. It would also work with high-waisted linen trousers, denim cutoffs, or a soft maxi skirt. The key is to let the texture show while keeping the underlayer neat. If you choose a contrasting camisole, it can become part of the look; if you want something subtler, go for a shade close to your skin tone or the tank itself.
 
@@ -69,18 +68,18 @@ Cable knits come in a range of designs and can be styled in so many different wa
 
 ## Related Posts
 
-- [sweater hot](https://fashion.allwomenstalk.com/warm-but-seriously-sexy-sweaters/)
-- [8 Amazingly Chic and Fabulous Tips for a Great Win...](https://fashion.allwomenstalk.com/amazingly-chic-and-fabulous-tips-for-a-great-winter-style/)
-- [8 Long Sleeved Dresses for Winter ...](https://fashion.allwomenstalk.com/long-sleeved-dresses-for-winter/)
-- [fashion fur vests](https://fashion.allwomenstalk.com/stylish-faux-fur-vests/)
-- [7 Skirts for Fall ...](https://fashion.allwomenstalk.com/skirts-for-fall/)
-- [kristen blake fur vest](https://fashion.allwomenstalk.com/super-stylish-faux-fur-vests/)
-- [cute tees](https://fashion.allwomenstalk.com/cute-tees-for-fall/)
-- [cute coats](https://fashion.allwomenstalk.com/7-cute-coats-by-knitted-dove/)
-- [lightweight scarves](https://fashion.allwomenstalk.com/7-best-lightweight-scarves-for-spring/)
 - [My Sweater Coat Obsession](https://allwomenstalk.com/my-sweater-coat-obsession/)
-- [7 Cute Arm Warmers ...](https://allwomenstalk.com/7-cute-arm-warmers/)
-- [7 Funky Socks and Tights ...](https://allwomenstalk.com/7-funky-socks-and-tights/)
+- [lightweight scarves](https://fashion.allwomenstalk.com/7-best-lightweight-scarves-for-spring/)
+- [cute coats](https://fashion.allwomenstalk.com/7-cute-coats-by-knitted-dove/)
+- [cute tees](https://fashion.allwomenstalk.com/cute-tees-for-fall/)
+- [kristen blake fur vest](https://fashion.allwomenstalk.com/super-stylish-faux-fur-vests/)
+- [7 Skirts for Fall](https://fashion.allwomenstalk.com/skirts-for-fall/)
+- [fashion fur vests](https://fashion.allwomenstalk.com/stylish-faux-fur-vests/)
+- [8 Long Sleeved Dresses for Winter](https://fashion.allwomenstalk.com/long-sleeved-dresses-for-winter/)
+- [8 Amazingly Chic and Fabulous Tips for a Great Winter Style](https://fashion.allwomenstalk.com/amazingly-chic-and-fabulous-tips-for-a-great-winter-style/)
+- [sweater hot](https://fashion.allwomenstalk.com/warm-but-seriously-sexy-sweaters/)
+- [7 Cute Arm Warmers](https://allwomenstalk.com/7-cute-arm-warmers/)
+- [7 Funky Socks and Tights](https://allwomenstalk.com/7-funky-socks-and-tights/)
 
 ## Site Information
 
