@@ -3,7 +3,7 @@ title: "7 Cute Coats by Knitted Dove"
 description: "On the ground right now, there are more than 9 inches of snow, all fallen within the past 24 hours."
 url: "https://fashion.allwomenstalk.com/7-cute-coats-by-knitted-dove/"
 category: "fashion"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 7 Cute Coats by Knitted Dove
