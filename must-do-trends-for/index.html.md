@@ -1,12 +1,12 @@
 ---
-title: "7 Must- do Trends for 2012 ..."
-description: "Flower Print; Pastel Color Block; Birds, Bees, Trees; Chic Shine; Citrus Shades"
+title: "7 Must- do Trends for 2012"
+description: "Trends 2012 are fresh, interesting, bold and ladylike, colorful and low key!"
 url: "https://fashion.allwomenstalk.com/must-do-trends-for/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Must\- do Trends for 2012 ...
+# 7 Must\- do Trends for 2012
 
 **Trends 2012** are fresh, interesting, bold and ladylike, colorful and low key! They are the weather forecast millions of women all across the globe are dying to hear and a very specific both shopping and savings guide they can’t wait to get their hands on. Luckily, the designers never let us wait for too long which means the **2012 trends** are already out there! So are they predicting showers of bold new colors and shapes, sunshine with a lot of fresh flowers, thunderstorms of new ideas or a calm breeze of last year’s favorites? Well, check out these **2012 trends** and see for yourself:
 
@@ -28,7 +28,7 @@ Big fashion names such as Lanvin and Miu Miu agree on at least one thing – sat
 
 ## 5. Citrus Shades
 
-Hope you’ve invested in some good quality yellow and orange clothes and accessories last year because you’ll need them again soon! Yup, you heard well, citrus shades are still smoking hot which means they weren’t just a 2011 must-do but one of the **2012 trends** you’ll be glad to rock again and again and again!
+Hope you’ve invested in some good quality yellow and orange clothes and accessories last year because you’ll need them again soon! Yup, you heard well, citrus shades are still smoking hot which means they weren��t just a 2011 must-do but one of the **2012 trends** you’ll be glad to rock again and again and again!
 
 ## 6. Peplum
 
@@ -40,22 +40,20 @@ Good taste never goes out of style so let this be the year in which you’ll fin
 
 But the list of **2012 trends** is still in the making and I’m positively sure there will be a lot of nice surprises along the way! After all, as the year rolls on, we're certain to see even more **2012 trends** -- the question is just whether or not we'll love them or hate them. What do you think and which **2012 trends** are you going to rock?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/8170982)
-
 ## Related Posts
 
-- [8 Essential Jewelry Fashions for 2012 ...](https://jewelry.allwomenstalk.com/essential-jewelry-fashions-for/)
-- [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
-- [5 Flowers for 2011 ...](https://gardening.allwomenstalk.com/flowers-for/)
-- [food trends 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
-- [Beach Trends- Nautical ...](https://allwomenstalk.com/beach-trends-nautical/)
-- [fashion of 2007](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/affordable-spring-trends/)
-- [2006 trends](https://allwomenstalk.com/trendy-year-wrap-up/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [5 Flowers for 2011](https://gardening.allwomenstalk.com/flowers-for/)
+- [food trends 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
 - [hair trends 2011](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
-- [7 Fashionable Celebrities to Watch in 2012 ...](https://celebs.allwomenstalk.com/fashionable-celebrities-to-watch-in/)
-- [17 Top Spring-Summer Fashion Trends for 2012 ...](https://fashion.allwomenstalk.com/top-spring-summer-fashion-trends-for/)
+- [8 Essential Jewelry Fashions for 2012](https://jewelry.allwomenstalk.com/essential-jewelry-fashions-for/)
+- [Fall Fashion Trends](https://allwomenstalk.com/fall-fashion-trends/)
+- [fashion of 2007](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
+- [2006 trends](https://allwomenstalk.com/trendy-year-wrap-up/)
+- [Beach Trends- Nautical](https://allwomenstalk.com/beach-trends-nautical/)
+- [7 Fashionable Celebrities to Watch in 2012](https://celebs.allwomenstalk.com/fashionable-celebrities-to-watch-in/)
+- [17 Top Spring-Summer Fashion Trends for 2012](https://fashion.allwomenstalk.com/top-spring-summer-fashion-trends-for/)
 
 ## Site Information
 
