@@ -1,12 +1,12 @@
 ---
-title: "13 Fashion Resolutions for the New Year ..."
-description: "Shop Local; Edit Your Wardrobe; Spend Wisely; Try Something New; Say Hello to Colour"
+title: "13 Fashion Resolutions for the New Year"
+description: "Fashion Resolutions are a great way to improve our fashion habits in the New Year."
 url: "https://fashion.allwomenstalk.com/fashion-resolutions-for-the-new-year/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-25"
 ---
 
-# 13 Fashion Resolutions for the New Year ...
+# 13 Fashion Resolutions for the New Year
 
 Fashion Resolutions are a great way to improve our fashion habits in the New Year. Making style resolutions is a smart way to edit down and reassess our wardrobes. Whether it’s spending less or buying locally more, making fashion resolutions is a habit we should get ourselves into. Take a look at some possible fashion resolutions to take on this year.
 
@@ -16,7 +16,7 @@ There’s been a focus on shopping local recently. This may have something to do
 
 ## 2. Edit Your Wardrobe
 
-No matter how many clothes you have, if you’re wardrobe isn’t functional, then getting dressed will often prove tiresome. Go through your wardrobe and look at the pieces on high rotation. Then workshop the rest of your wardrobe around these pieces.
+No matter how many clothes you have, if you��re wardrobe isn’t functional, then getting dressed will often prove tiresome. Go through your wardrobe and look at the pieces on high rotation. Then workshop the rest of your wardrobe around these pieces.
 
 ## 3. Spend Wisely
 
@@ -64,22 +64,20 @@ Which celebrity’s closet would you love to raid? Take a look at their outfits 
 
 Making fashion resolutions is just one way to define your New Year’s look and to take stock of your current wardrobe. A well thought out wardrobe is the key to always having something to wear. Do you have any style resolutions for the New Year?
 
-**Top Image Source:** [weheartit.com](https://weheartit.com/entry/21758227)
-
 ## Related Posts
 
-- [alexandra neel shoes](https://allwomenstalk.com/summer-fashion-trends-shoes-fetish/)
-- [dior runway makeup](https://allwomenstalk.com/best-beauty-trends-for-this-fallwinter-right-from-runaway-christian-dior/)
+- [9 Fashion Trends That Only Women ‘Get'](https://fashion.allwomenstalk.com/fashion-trends-that-only-women-get/)
+- [17 Top Spring-Summer Fashion Trends for 2012](https://fashion.allwomenstalk.com/top-spring-summer-fashion-trends-for/)
 - [fashion trends for 2011](https://fashion.allwomenstalk.com/fashion-trends-for-winter/)
-- [site:allwomenstalk.com](https://allwomenstalk.com/top-fashion-must-haves-of/)
-- [the hottest accessory](https://allwomenstalk.com/summer-fashion-trends-hottest-accessories-to-blow-you-away/)
 - [trends 2012](https://fashion.allwomenstalk.com/of-the-biggest-fashion-trends-of/)
-- [9 Fashion Trends That Only Women ‘Get' ...](https://fashion.allwomenstalk.com/fashion-trends-that-only-women-get/)
+- [site:allwomenstalk.com](https://allwomenstalk.com/top-fashion-must-haves-of/)
 - [2007 fashion trends](https://allwomenstalk.com/top-trends/)
-- [17 Top Spring-Summer Fashion Trends for 2012 ...](https://fashion.allwomenstalk.com/top-spring-summer-fashion-trends-for/)
 - [fashion trends in 2008](https://allwomenstalk.com/spring-summer-fashion-alert-most-fabulous-trends-of/)
-- [9 Classic New Years Resolutions You Should Conside...](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
-- [13 Best Ways to Start a New Year ...](https://lifestyle.allwomenstalk.com/best-ways-to-start-a-new-year/)
+- [alexandra neel shoes](https://allwomenstalk.com/summer-fashion-trends-shoes-fetish/)
+- [the hottest accessory](https://allwomenstalk.com/summer-fashion-trends-hottest-accessories-to-blow-you-away/)
+- [dior runway makeup](https://allwomenstalk.com/best-beauty-trends-for-this-fallwinter-right-from-runaway-christian-dior/)
+- [9 Classic New Years Resolutions You Should Consider](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
+- [13 Best Ways to Start a New Year](https://lifestyle.allwomenstalk.com/best-ways-to-start-a-new-year/)
 
 ## Site Information
 
