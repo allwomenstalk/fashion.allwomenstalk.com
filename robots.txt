@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fashion.allwomenstalk.com/sitemap.xml
