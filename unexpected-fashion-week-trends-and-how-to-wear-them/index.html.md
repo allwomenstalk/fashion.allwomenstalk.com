@@ -1,12 +1,12 @@
 ---
-title: "7 Unexpected Fashion Week Trends and How to Wear Them ..."
-description: "Dresses over Pants; Blanket Coats; Exaggerated Head Gear; Star Wars; Puffer Jackets"
+title: "7 Unexpected Fashion Week Trends and How to Wear Them"
+description: "Unexpected fashion week trends are usually the ones that have us questioning our commitment to fashion."
 url: "https://fashion.allwomenstalk.com/unexpected-fashion-week-trends-and-how-to-wear-them/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Unexpected Fashion Week Trends and How to Wear Them ...
+# 7 Unexpected Fashion Week Trends and How to Wear Them
 
 Unexpected fashion week trends are usually the ones that have us questioning our commitment to fashion. While some fashion week trends are predictable – dark colours in winter, pastels in spring, wacky and impractical shoes 99% of the time – designers have a tendency to always throw something unexpected into the mix. It could be something completely zany or a trend that we never would have thought would make it onto the runway. Take a look at these unexpected fashion week trends.
 
@@ -52,18 +52,18 @@ These are some of the more unexpected trends we’ve noticed popping up at vario
 
 ## Related Posts
 
-- [timeless styles](https://fashion.allwomenstalk.com/timeless-fashion-trends-that-will-never-go-out-of-style/)
-- [practical and fashionable](https://fashion.allwomenstalk.com/of-the-least-practical-fashion-trends-that-ever-existed/)
-- [riche le stylo eye primped and previous](https://hair.allwomenstalk.com/of-2014s-most-popular-hair-trends-for-the-fall/)
-- [2014 hair trends](https://beauty.allwomenstalk.com/hot-hair-and-beauty-trends-for-spring-to-look-forward-to/)
-- [2014 style trends](https://fashion.allwomenstalk.com/fun-s-fashion-trends-that-are-back-for/)
 - [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/spring-makeup-trends-that-every-woman-can-follow/)
 - [the workout digest](https://fitness.allwomenstalk.com/fitness-trends-for/)
-- [fashion trends that should never come back](https://fashion.allwomenstalk.com/fashion-trends-we-hope-will-never-come-back/)
-- [tacky wear](https://fashion.allwomenstalk.com/extremely-tacky-fashion-trends-that-need-to-end/)
+- [2014 hair trends](https://beauty.allwomenstalk.com/hot-hair-and-beauty-trends-for-spring-to-look-forward-to/)
+- [practical and fashionable](https://fashion.allwomenstalk.com/of-the-least-practical-fashion-trends-that-ever-existed/)
 - [new black colour](https://fashion.allwomenstalk.com/reasons-the-color-nude-is-the-new-black-this-year/)
-- [9 New Fashion Trends to Try ...](https://fashion.allwomenstalk.com/new-fashion-trends-to-try/)
-- [7 Latest Fashion Trends to Try out ...](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
+- [timeless styles](https://fashion.allwomenstalk.com/timeless-fashion-trends-that-will-never-go-out-of-style/)
+- [2014 style trends](https://fashion.allwomenstalk.com/fun-s-fashion-trends-that-are-back-for/)
+- [tacky wear](https://fashion.allwomenstalk.com/extremely-tacky-fashion-trends-that-need-to-end/)
+- [fashion trends that should never come back](https://fashion.allwomenstalk.com/fashion-trends-we-hope-will-never-come-back/)
+- [riche le stylo eye primped and previous](https://hair.allwomenstalk.com/of-2014s-most-popular-hair-trends-for-the-fall/)
+- [9 New Fashion Trends to Try](https://fashion.allwomenstalk.com/new-fashion-trends-to-try/)
+- [7 Latest Fashion Trends to Try out](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
 
 ## Site Information
 

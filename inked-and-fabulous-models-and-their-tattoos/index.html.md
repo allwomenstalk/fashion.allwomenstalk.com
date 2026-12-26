@@ -1,12 +1,12 @@
 ---
-title: "Inked and Fabulous: 24 Models and Their Tattoos ..."
-description: "Erin Wasson; Melodie Monrose; Anja Konstantinova; Pilar Moraga; Cara Delevingne"
+title: "Inked and Fabulous: 24 Models and Their Tattoos"
+description: "There was a time when tattoos were frowned upon but boy has that changed!"
 url: "https://fashion.allwomenstalk.com/inked-and-fabulous-models-and-their-tattoos/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2015-04-07"
 ---
 
-# Inked and Fabulous: 24 Models and Their Tattoos ...
+# Inked and Fabulous: 24 Models and Their Tattoos
 
 There was a time when tattoos were frowned upon but boy has that changed! Tons of models are now sporting tattoos that are both beautiful and meaningful (well, mostly). Here are 24 fabulous models with their tattoos.
 
@@ -108,18 +108,18 @@ There was a time when tattoos were frowned upon but boy has that changed! Tons o
 
 ## Related Posts
 
-- [riche stylo eye neon skirt](https://fashion.allwomenstalk.com/these-curvy-girls-have-fashion-sense-to-spare-and-share/)
-- [kim kardashian best looks ever](https://celebs.allwomenstalk.com/of-kim-kardashians-best-outfits-since-kanye/)
-- [audrey hepburn styles](https://fashion.allwomenstalk.com/look-like-a-lady-styles-to-steal-from-the-flawless-audrey-hepburn/)
-- [grey haired male model](https://fashion.allwomenstalk.com/wait-till-you-see-these-hot-male-models/)
-- [bella weems business](https://fashion.allwomenstalk.com/young-entrepreneurs-that-are-making-fashion-waves/)
-- [rain street style](https://fashion.allwomenstalk.com/its-pouring-style-rainy-day-street-style-photos/)
-- [when fashion meets art](https://fashion.allwomenstalk.com/fashion-meets-art-are-you-ready-to-be-blown-away/)
-- [olivia palermo summer style](https://celebs.allwomenstalk.com/times-we-wanted-to-copy-olivia-palermos-street-style/)
-- [style monochrome](https://streetstyle.allwomenstalk.com/black-is-back-street-style-monochrome-looks-youll-long-to-own/)
 - [shoes for college girls](https://fashion.allwomenstalk.com/college-girls-show-their-fashion-class/)
-- [40 and Fabulous: 7 Female Celebrities That Look Be...](https://celebs.allwomenstalk.com/and-fabulous-7-female-celebrities-that-look-better-than-ever/)
-- [28 Sexiest Boudoir Inpsired Looks ...](https://allwomenstalk.com/28-sexiest-boudoir-inpsired-looks/)
+- [olivia palermo summer style](https://celebs.allwomenstalk.com/times-we-wanted-to-copy-olivia-palermos-street-style/)
+- [rain street style](https://fashion.allwomenstalk.com/its-pouring-style-rainy-day-street-style-photos/)
+- [grey haired male model](https://fashion.allwomenstalk.com/wait-till-you-see-these-hot-male-models/)
+- [audrey hepburn styles](https://fashion.allwomenstalk.com/look-like-a-lady-styles-to-steal-from-the-flawless-audrey-hepburn/)
+- [kim kardashian best looks ever](https://celebs.allwomenstalk.com/of-kim-kardashians-best-outfits-since-kanye/)
+- [riche stylo eye neon skirt](https://fashion.allwomenstalk.com/these-curvy-girls-have-fashion-sense-to-spare-and-share/)
+- [when fashion meets art](https://fashion.allwomenstalk.com/fashion-meets-art-are-you-ready-to-be-blown-away/)
+- [style monochrome](https://streetstyle.allwomenstalk.com/black-is-back-street-style-monochrome-looks-youll-long-to-own/)
+- [bella weems business](https://fashion.allwomenstalk.com/young-entrepreneurs-that-are-making-fashion-waves/)
+- [40 and Fabulous: 7 Female Celebrities That Look Better than Ever](https://celebs.allwomenstalk.com/and-fabulous-7-female-celebrities-that-look-better-than-ever/)
+- [28 Sexiest Boudoir Inpsired Looks](https://allwomenstalk.com/28-sexiest-boudoir-inpsired-looks/)
 
 ## Site Information
 

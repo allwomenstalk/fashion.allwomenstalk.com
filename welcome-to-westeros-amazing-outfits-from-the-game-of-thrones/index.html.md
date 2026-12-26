@@ -1,12 +1,12 @@
 ---
-title: "Welcome to Westeros: Amazing Outfits from the Game of Thrones ..."
-description: "Cersei's Bird Embroidered Dress and Tyrion, Season 1; A Young Cersei, Season 5; Daenerys Targaryen in White, Season 5"
+title: "Welcome to Westeros: Amazing Outfits from the Game of Thrones"
+description: "If you're a loyal fan of Game of Thrones, one thing that you probably love as much as the show itself, are the opulent outfits donned by our favorite…"
 url: "https://fashion.allwomenstalk.com/welcome-to-westeros-amazing-outfits-from-the-game-of-thrones/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2015-05-30"
 ---
 
-# Welcome to Westeros: Amazing Outfits from the Game of Thrones ...
+# Welcome to Westeros: Amazing Outfits from the Game of Thrones
 
 If you're a loyal fan of Game of Thrones, one thing that you probably love as much as the show itself, are the opulent outfits donned by our favorite (and not so favorite) characters. Check out these amazing outfits that will make you go Wow!
 
@@ -105,15 +105,15 @@ If you're a loyal fan of Game of Thrones, one thing that you probably love as mu
 - [bellas costume pitch perfect](https://fashion.allwomenstalk.com/style-inspiration-to-pull-from-pitch-perfect/)
 - [kendall jenner 15 years old height](https://fashion.allwomenstalk.com/style-inspiration-to-steal-from-kendall-jenner/)
 - [feminine menswear](https://streetstyle.allwomenstalk.com/menswear-inspired-street-style-looks-to-lust-after/)
-- [female hispanic celebrities](https://celebs.allwomenstalk.com/amazing-latina-celebrities-thatll-be-your-fashion-inspiration/)
-- [tattoos that look like bracelets](https://beauty.allwomenstalk.com/fashion-tattoos-even-vogue-editors-would-love/)
 - [bad blood costumes](https://celebs.allwomenstalk.com/these-style-stars-killed-it-in-the-bad-blood-music-video/)
-- [erika linder age](https://fashion.allwomenstalk.com/models-who-are-redefining-the-fashion-industry/)
 - [scarlett johansson fringe](https://celebs.allwomenstalk.com/get-a-little-edgy-or-glam-by-borrowing-some-of-scarlett-johanssons-style/)
 - [nina dobrev eye surgery](https://fashion.allwomenstalk.com/steal-nina-dobrevs-stunning-style/)
+- [female hispanic celebrities](https://celebs.allwomenstalk.com/amazing-latina-celebrities-thatll-be-your-fashion-inspiration/)
+- [erika linder age](https://fashion.allwomenstalk.com/models-who-are-redefining-the-fashion-industry/)
+- [tattoos that look like bracelets](https://beauty.allwomenstalk.com/fashion-tattoos-even-vogue-editors-would-love/)
 - [fashion designers in africa](https://fashion.allwomenstalk.com/african-fashion-designers-making-waves/)
-- [Fashion Week Outfit Challenge ...](https://allwomenstalk.com/fashion-week-outfit-challenge/)
-- [Get the Look: Gossip Girl Fashion, Blair Waldorf ....](https://allwomenstalk.com/get-the-look-gossip-girl-fashion-blair-waldorf/)
+- [Fashion Week Outfit Challenge](https://allwomenstalk.com/fashion-week-outfit-challenge/)
+- [Get the Look: Gossip Girl Fashion, Blair Waldorf](https://allwomenstalk.com/get-the-look-gossip-girl-fashion-blair-waldorf/)
 
 ## Site Information
 

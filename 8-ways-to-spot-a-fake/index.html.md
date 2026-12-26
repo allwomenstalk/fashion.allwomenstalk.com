@@ -1,12 +1,12 @@
 ---
-title: "8 Ways to Spot a Fake ..."
-description: "Shoddy Craftsmanship; No Gold/sterling Mark; Where Did You Buy It?; Check the Site; “Unusual” Piece"
+title: "8 Ways to Spot a Fake"
+description: "I spend a lot of time on eBay on at the thrift store, looking for vintage clothes and accessories to add a little retro flair to my closet, and for my…"
 url: "https://fashion.allwomenstalk.com/8-ways-to-spot-a-fake/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 8 Ways to Spot a Fake ...
+# 8 Ways to Spot a Fake
 
 I spend a lot of time on eBay on at the thrift store, looking for vintage clothes and accessories to add a little retro flair to my closet, and for my family and friends. It’s a jungle out there, though - I can’t tell you how many phony handbags, shoes and jewelry I’ve run across, and I’ve become something of an expert on telling the real deal from the fake junk. Here are 8 ways to spot a fake.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [laurenlemon](https://www.flickr.com/photos/renolauren/3594036
 
 ## Related Posts
 
-- [how to begin jogging](https://allwomenstalk.com/practical-tips-on-how-to-start-jogging/)
-- [How to Sell on Ebay](https://allwomenstalk.com/how-to-sell-on-ebay/)
-- [Increasing Your Scrapbooking Speed - Part 2](https://allwomenstalk.com/increasing-your-scrapbooking-speed-part-2/)
-- [Quick Tip: Check for Messages](https://allwomenstalk.com/quick-tip-check-for-messages/)
-- [How to Sell on EBayIII- Step by Step Guide through](https://allwomenstalk.com/how-to-sell-on-ebayiii-step-by-step-guide-through/)
-- [my first tampon](https://allwomenstalk.com/10-tips-on-using-tampons-for-the-first-time/)
+- [9 Tips for a Successful Home Wax](https://fashion.allwomenstalk.com/tips-for-a-successful-home-wax/)
 - [awesome eyeglasses](https://fashion.allwomenstalk.com/tips-on-how-to-choose-awesome-eyeglasses/)
-- [9 Tips for a Successful Home Wax ...](https://fashion.allwomenstalk.com/tips-for-a-successful-home-wax/)
+- [Quick Tip: Check for Messages](https://allwomenstalk.com/quick-tip-check-for-messages/)
+- [How to Sell on Ebay](https://allwomenstalk.com/how-to-sell-on-ebay/)
+- [How to Sell on EBayIII- Step by Step Guide through](https://allwomenstalk.com/how-to-sell-on-ebayiii-step-by-step-guide-through/)
 - [Increasing Your Scrapbooking Speed](https://allwomenstalk.com/increasing-your-scrapbooking-speed/)
+- [Increasing Your Scrapbooking Speed - Part 2](https://allwomenstalk.com/increasing-your-scrapbooking-speed-part-2/)
+- [how to begin jogging](https://allwomenstalk.com/practical-tips-on-how-to-start-jogging/)
+- [my first tampon](https://allwomenstalk.com/10-tips-on-using-tampons-for-the-first-time/)
 - [tips for hostess](https://allwomenstalk.com/10-tips-to-help-you-be-a-great-hostess/)
-- [8 Ways to Avoid Financial Scams and Fraud ...](https://money.allwomenstalk.com/ways-to-avoid-financial-scams-and-fraud/)
-- [8 Ways to Spot a New BFF ...](https://allwomenstalk.com/8-ways-to-spot-a-new-bff/)
+- [8 Ways to Avoid Financial Scams and Fraud](https://money.allwomenstalk.com/ways-to-avoid-financial-scams-and-fraud/)
+- [8 Ways to Spot a New BFF](https://allwomenstalk.com/8-ways-to-spot-a-new-bff/)
 
 ## Site Information
 

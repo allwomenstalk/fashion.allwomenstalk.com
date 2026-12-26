@@ -1,12 +1,12 @@
 ---
-title: "SKIMS Fleece Sets Are the Cozy-Chic Fall Statement You Can’t Miss ..."
-description: "SKIMS Fleece: Cloud-Soft Comfort, Elevated Silhouettes; Teddy Textures and Brushed Fleece: The Details That Matter"
+title: "SKIMS Fleece Sets Are the Cozy-Chic Fall Statement You Can’t Miss"
+description: "There’s something about the first chill in the air that makes me crave a wardrobe refresh."
 url: "https://fashion.allwomenstalk.com/skims-fleece-sets-are-the-cozy-chic-fall-statement-you-can-t-miss/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2025-10-06"
 ---
 
-# SKIMS Fleece Sets Are the Cozy\-Chic Fall Statement You Can’t Miss ...
+# SKIMS Fleece Sets Are the Cozy\-Chic Fall Statement You Can’t Miss
 
 There’s something about the first chill in the air that makes me crave a wardrobe refresh. This year, my eyes (and honestly, my heart) landed on the latest [SKIMS](https://www.instagram.com/skims/) Fleece collection. You know that dreamy, cloud-like softness you wish you could just wear all day–turns out, it’s real, and it’s arriving in the form of plush teddy and soft brushed fleece pieces.
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Truths about plus Sized Modeling Revealed ..."
-description: "“Fat Suits”; Larger but Unusually Proportional Bodies; Size 8 is plus Size?; Photoshop; Token plus-size Models"
+title: "5 Truths about plus Sized Modeling Revealed"
+description: "I'm here with truths about plus-size modeling revealed . First, let me be clear."
 url: "https://fashion.allwomenstalk.com/truths-about-plus-size-modeling-revealed/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-12-29"
 ---
 
-# 5 Truths about plus Sized Modeling Revealed ...
+# 5 Truths about plus Sized Modeling Revealed
 
 I'm here with **truths about plus-size modeling revealed**. First, let me be clear. I am pointing out that there is a reason to distrust plus-size MODELING, not the models themselves. First, like everyone, models may gain and lose weight. Second, plus-sized models have little control over the fashion industry’s conception of what a plus-sized model is. Industry observers have noted that the term “plus-sized model” has been used to apply to models of sizes ranging anywhere from size 8 (gasp) to size 14 (believed to be the average American women’s size) to sizes above.
 
@@ -52,18 +52,18 @@ So come on, plus-sized industry! Get on board!
 
 ## Related Posts
 
-- [his/hers boutique](https://allwomenstalk.com/standard-style-his-and-hers-fashion-forward-boutique-couture-in-the-city-fashion-blog/)
 - [why is karl lagerfeld famous](https://fashion.allwomenstalk.com/remembering-karl-lagerfeld-a-true-fashion-icon-in-every-sense/)
-- [minna fashion fotos](https://allwomenstalk.com/haute-couture-minna-fashion/)
-- [Colorforms for Fashionistas ...](https://allwomenstalk.com/colorforms-for-fashionistas/)
 - [riche stylo timeless](https://fashion.allwomenstalk.com/secrets-to-timeless-style-revealed-by-los-angeles-tailor-and-designer-saverio-pisano/)
-- [From Trampy to Trendy](https://allwomenstalk.com/from-trampy-to-trendy/)
-- [Fashion Misfit](https://allwomenstalk.com/fashion-misfit-catwalk-queen/)
-- [Get 'in' with Tube Fashion](https://allwomenstalk.com/get-in-with-tube-fashion/)
 - [aoc suits](https://allwomenstalk.com/future-of-power-dressing-how-aoc-uses-fashion-to-empower-generation/)
+- [minna fashion fotos](https://allwomenstalk.com/haute-couture-minna-fashion/)
+- [Colorforms for Fashionistas](https://allwomenstalk.com/colorforms-for-fashionistas/)
+- [From Trampy to Trendy](https://allwomenstalk.com/from-trampy-to-trendy/)
+- [his/hers boutique](https://allwomenstalk.com/standard-style-his-and-hers-fashion-forward-boutique-couture-in-the-city-fashion-blog/)
+- [Fashion Misfit](https://allwomenstalk.com/fashion-misfit-catwalk-queen/)
 - [gold by giles](https://allwomenstalk.com/going-for-gold-cq-checks-out-the-giles-deacon-for-new-look-collection/)
-- [7 Great Tips on How to Look Good in Pictures ...](https://beauty.allwomenstalk.com/great-tips-on-how-to-look-good-in-pictures/)
-- [7 Tips on How to Be the Perfect Model for Your Pho...](https://lifestyle.allwomenstalk.com/tips-on-how-to-be-the-perfect-model-for-your-photographer/)
+- [Get 'in' with Tube Fashion](https://allwomenstalk.com/get-in-with-tube-fashion/)
+- [7 Great Tips on How to Look Good in Pictures](https://beauty.allwomenstalk.com/great-tips-on-how-to-look-good-in-pictures/)
+- [7 Tips on How to Be the Perfect Model for Your Photographer](https://lifestyle.allwomenstalk.com/tips-on-how-to-be-the-perfect-model-for-your-photographer/)
 
 ## Site Information
 

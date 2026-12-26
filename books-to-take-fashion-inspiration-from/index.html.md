@@ -1,12 +1,12 @@
 ---
-title: "7 Books to Take Fashion Inspiration from ..."
-description: "The Scarlet Letter; 50 Shades of Grey; Alice in Wonderland; The Devil Wears Prada; Anna Karenina"
+title: "7 Books to Take Fashion Inspiration from"
+description: "By far, my favorite subject in high school was English. Books can take you to another place; real or fake."
 url: "https://fashion.allwomenstalk.com/books-to-take-fashion-inspiration-from/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Books to Take Fashion Inspiration from ...
+# 7 Books to Take Fashion Inspiration from
 
 By far, my favorite subject in high school was English. Books can take you to another place; real or fake. They transport you away from reality and give you a mini vacation in your imagination. But best of all, they can change the way you view fashion. With so many books in the world, reading can be the best fashion inspiration of all. A glamorous Russian aristocrat, a young girl lost in a wondrous land, a smitten college grad in a tumultuous relationship with a wealthy businessman. You can take their stories and channel them into you everyday wardrobe.
 
@@ -40,22 +40,20 @@ I was forced to read this book middle school and to be honest, it scared the cra
 
 What do you think of these outfits? What are your favorite books to channel inspiration from? What would you wear to channel these books?
 
-Top Image Source: [Frikaphotography.com](http://www.google.co.in?ref=allwomenstalk.com)
-
 ## Related Posts
 
-- [7 Statement Looks from the New Kate Middleton Coll...](https://fashion.allwomenstalk.com/statement-looks-from-the-new-kate-middleton-collection/)
-- [7 of Kate Middleton's Best Looks as the Royal Baby...](https://fashion.allwomenstalk.com/of-kate-middletons-best-looks-as-the-royal-baby-is-on-its-way/)
-- [7 Pointers to Act as Your Guide to African Fashion...](https://fashion.allwomenstalk.com/pointers-to-act-as-your-guide-to-african-fashion/)
-- [7 Life Lessons We Learnt from Project Runway ...](https://lifestyle.allwomenstalk.com/life-lessons-we-learnt-from-project-runway/)
+- [7 Fashion Week Looks You'll Love](https://fashion.allwomenstalk.com/fashion-week-looks-youll-love/)
+- [7 Celebrities with a Questionable Yet Cool Fashion Sense](https://fashion.allwomenstalk.com/celebrities-with-a-questionable-yet-cool-fashion-sense/)
+- [7 Things to Love about Fashion Today](https://fashion.allwomenstalk.com/things-to-love-about-fashion-today/)
+- [7 Life Lessons We Learnt from Project Runway](https://lifestyle.allwomenstalk.com/life-lessons-we-learnt-from-project-runway/)
+- [7 Fab Trendsetting Television Shows Every Fashionista Will Love](https://fashion.allwomenstalk.com/fab-trendsetting-television-shows-every-fashionista-will-love/)
+- [7 of Kate Middleton's Best Looks as the Royal Baby is on Its Way](https://fashion.allwomenstalk.com/of-kate-middletons-best-looks-as-the-royal-baby-is-on-its-way/)
+- [7 Statement Looks from the New Kate Middleton Collection](https://fashion.allwomenstalk.com/statement-looks-from-the-new-kate-middleton-collection/)
+- [7 Fashion Designers Who Have a Great Fall 2013 Collection](https://fashion.allwomenstalk.com/fashion-designers-who-have-a-great-fall-collection/)
 - [New York Fashion Week Day 4 round up](https://allwomenstalk.com/new-york-fashion-week-day-4-round-up/)
-- [7 Things to Love about Fashion Today ...](https://fashion.allwomenstalk.com/things-to-love-about-fashion-today/)
-- [7 Fab Trendsetting Television Shows Every Fashioni...](https://fashion.allwomenstalk.com/fab-trendsetting-television-shows-every-fashionista-will-love/)
-- [7 Celebrities with a Questionable Yet Cool Fashion...](https://fashion.allwomenstalk.com/celebrities-with-a-questionable-yet-cool-fashion-sense/)
-- [7 Fashion Week Looks You'll Love ...](https://fashion.allwomenstalk.com/fashion-week-looks-youll-love/)
-- [7 Fashion Designers Who Have a Great Fall 2013 Col...](https://fashion.allwomenstalk.com/fashion-designers-who-have-a-great-fall-collection/)
-- [7 Latest Fashion Trends to Try out ...](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
-- [7 Stylish Spring Fashion Trends ...](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
+- [7 Pointers to Act as Your Guide to African Fashion](https://fashion.allwomenstalk.com/pointers-to-act-as-your-guide-to-african-fashion/)
+- [7 Latest Fashion Trends to Try out](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
+- [7 Stylish Spring Fashion Trends](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
 
 ## Site Information
 

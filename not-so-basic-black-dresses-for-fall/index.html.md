@@ -1,12 +1,12 @@
 ---
-title: "9 Not-so-Basic Black Dresses for Fall ..."
-description: "Dot a Hold on Me Dress; Bold Geo Print Shift Dress; 50s Crochet Skater Dress; Black Vintage Lace Dress; Black/Ivory Peplum Dress"
+title: "9 Not-so-Basic Black Dresses for Fall"
+description: "Black dresses are pretty much a wardrobe staple. We’ve all been told how the little black dress (LBD) is a must-have for all seasons."
 url: "https://fashion.allwomenstalk.com/not-so-basic-black-dresses-for-fall/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Not\-so\-Basic Black Dresses for Fall ...
+# 9 Not\-so\-Basic Black Dresses for Fall
 
 Black dresses are pretty much a wardrobe staple. We’ve all been told how the little black dress (LBD) is a must-have for all seasons. But what if you want your black dress to have a bit more of a ‘wow’ factor to it? Sure, it might not be the most versatile, but it’ll be much more memorable than your usual plain black dress. If the idea of the not-so-basic black dress has taken your fancy, be sure to check out the following stylish black dresses.
 
@@ -68,27 +68,27 @@ If you’re a fan of glitz and glamour, then have I got the dress for you! This 
 
 ## 9. Hound Sleuth Dress
 
-_ **Price:** $79.99 at [modcloth.com](http://www.modcloth.com?ref=allwomenstalk.com)
+![Hound Sleuth Dress](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/fashion/2012/08/9_hound-sleuth-dress_350x500.jpg)
+
+**Price:** $79.99 at [modcloth.com](http://www.modcloth.com?ref=allwomenstalk.com)
 This isn’t your typical houndstooth print! Look closely and you’ll notice that this black dress features an all-over dachshund dog print. Team it with ballet flats and a coloured cardigan for an easy everyday look.
 
 As far as black dresses go, these are anything but plain. Whether you prefer prints or sequins, there are plenty of ways to go when it comes to choosing a not-so-basic black dress. Which of these dresses do you like best?
 
-Top Image Source: zimbio.com_
-
 ## Related Posts
 
-- [red dress names](https://fashion.allwomenstalk.com/stunning-red-dresses-that-make-a-statement/)
-- [dressing art deco](https://fashion.allwomenstalk.com/art-deco-dresses-to-wear/)
-- [what to wear at bar](https://fashion.allwomenstalk.com/things-to-wear-for-a-bat-mitzvah/)
-- [modern lace wedding dress](https://wedding.allwomenstalk.com/gorgeous-lace-wedding-gowns/)
-- [eloping dresses](https://wedding.allwomenstalk.com/adorable-dresses-perfect-for-eloping/)
-- [cute holiday dresses](https://fashion.allwomenstalk.com/cute-holiday-dresses/)
 - [nicole aniston all about the lace](https://wedding.allwomenstalk.com/wedding-dress-ideas-for-jennifer-aniston-2/)
+- [what to wear at bar](https://fashion.allwomenstalk.com/things-to-wear-for-a-bat-mitzvah/)
+- [eloping dresses](https://wedding.allwomenstalk.com/adorable-dresses-perfect-for-eloping/)
 - [1920 wedding dress](https://wedding.allwomenstalk.com/gorgeous-glitter-wedding-dresses/)
-- [halloween wedding](https://wedding.allwomenstalk.com/unusual-wedding-gowns/)
+- [dressing art deco](https://fashion.allwomenstalk.com/art-deco-dresses-to-wear/)
+- [modern lace wedding dress](https://wedding.allwomenstalk.com/gorgeous-lace-wedding-gowns/)
 - [vivienne westwood pink wedding dress](https://wedding.allwomenstalk.com/beautiful-movie-wedding-dresses/)
-- [8 Pretty Fall Dresses ...](https://fashion.allwomenstalk.com/pretty-fall-dresses/)
-- [9 Knit Clothes for Fall ...](https://fashion.allwomenstalk.com/knit-clothes-for-fall/)
+- [red dress names](https://fashion.allwomenstalk.com/stunning-red-dresses-that-make-a-statement/)
+- [cute holiday dresses](https://fashion.allwomenstalk.com/cute-holiday-dresses/)
+- [halloween wedding](https://wedding.allwomenstalk.com/unusual-wedding-gowns/)
+- [8 Pretty Fall Dresses](https://fashion.allwomenstalk.com/pretty-fall-dresses/)
+- [9 Knit Clothes for Fall](https://fashion.allwomenstalk.com/knit-clothes-for-fall/)
 
 ## Site Information
 

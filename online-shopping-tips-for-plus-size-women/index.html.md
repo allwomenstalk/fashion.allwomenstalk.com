@@ -1,12 +1,12 @@
 ---
-title: "Online Shopping Tips for plus Size Women ..."
-description: "Measure Yourself; Find Inspiration; Return Policy; Brand Loyalty"
+title: "Online Shopping Tips for plus Size Women"
+description: "Here’s the thing that makes me angry about the fashion industry and mainstream retail."
 url: "https://fashion.allwomenstalk.com/online-shopping-tips-for-plus-size-women/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Online Shopping Tips for plus Size Women ...
+# Online Shopping Tips for plus Size Women
 
 Here’s the thing that makes me angry about the fashion industry and mainstream retail. A size 14 is a perfectly normal and acceptable size to be, in fact, it is often the annual average for women, but for some reason, plenty of high street and popular brands like to think that women of that size and more don’t really exist. If you are in the club, you will know just how demoralising it can be to walk into a store and not even have your size hung on the racks. And let’s not even get started on online shopping! That can be even worse. To make your life easier, here are some **online shopping tips for women of size 14+**.
 
@@ -28,18 +28,18 @@ You will find that once you find a brand that is true to your measurements and s
 
 ## Related Posts
 
-- [wear liners](https://health.allwomenstalk.com/ways-to-use-a-panty-liner/)
-- [How to Pick the Best Swimsuit for Your Body Type ....](https://fashion.allwomenstalk.com/how-to-pick-the-best-swimsuit-for-your-body-type/)
-- [Find the Right Bra ...](https://allwomenstalk.com/find-the-right-bra-2/)
-- [4 Good Reasons to Treat Yourself 🤗 to Some Gorgeo...](https://fashion.allwomenstalk.com/good-reasons-to-treat-yourself-to-some-gorgeous-lingerie/)
-- [Things to Consider when Choosing a Period Underwea...](https://health.allwomenstalk.com/things-to-consider-when-choosing-a-period-underwear/)
-- [The Unsung Hero - A Guide to Panties for Every Occ...](https://allwomenstalk.com/panties-guide-any-occasion/)
+- [4 Good Reasons to Treat Yourself 🤗 to Some Gorgeous Lingerie](https://fashion.allwomenstalk.com/good-reasons-to-treat-yourself-to-some-gorgeous-lingerie/)
+- [How to Pick the Best Swimsuit for Your Body Type](https://fashion.allwomenstalk.com/how-to-pick-the-best-swimsuit-for-your-body-type/)
+- [Useful Tips for Buying Sleep Bras That Are Just Perfect for You](https://health.allwomenstalk.com/useful-tips-for-buying-sleep-bras-that-are-just-perfect-for-you/)
+- [Things to Consider when Choosing a Period Underwear](https://health.allwomenstalk.com/things-to-consider-when-choosing-a-period-underwear/)
+- [Motherhood's Best Friend - Momcozy Bras Prioritize Comfort and Style](https://allwomenstalk.com/motherhood-best-friend-momcozy-bras-comfort-style/)
+- [The Unsung Hero - A Guide to Panties for Every Occasion](https://allwomenstalk.com/panties-guide-any-occasion/)
 - [hot honeymoon bikini](https://wedding.allwomenstalk.com/6-sexy-swimsuits-to-heat-up-your-honeymoon/)
-- [Motherhood's Best Friend - Momcozy Bras Prioritize...](https://allwomenstalk.com/motherhood-best-friend-momcozy-bras-comfort-style/)
-- [Useful Tips for Buying Sleep Bras That Are Just Pe...](https://health.allwomenstalk.com/useful-tips-for-buying-sleep-bras-that-are-just-perfect-for-you/)
 - [camila alves victoria's secret model](https://celebs.allwomenstalk.com/victorias-secret-what-is-sexy/)
-- [10 Staple Fashion Tips Every Woman Must Know ...](https://fashion.allwomenstalk.com/staple-fashion-tips-every-woman-must-know/)
-- [Advice for Buying Clothes Online That Actually Fit...](https://fashion.allwomenstalk.com/advice-for-buying-clothes-online-that-actually-fit/)
+- [wear liners](https://health.allwomenstalk.com/ways-to-use-a-panty-liner/)
+- [Find the Right Bra](https://allwomenstalk.com/find-the-right-bra-2/)
+- [10 Staple Fashion Tips Every Woman Must Know](https://fashion.allwomenstalk.com/staple-fashion-tips-every-woman-must-know/)
+- [Advice for Buying Clothes Online That Actually Fit](https://fashion.allwomenstalk.com/advice-for-buying-clothes-online-that-actually-fit/)
 
 ## Site Information
 

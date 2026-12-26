@@ -1,9 +1,9 @@
 ---
 title: "Upgrade Your Basics with Intimissimi’s Ultralight Cotton Lingerie Line"
-description: "The Ultralight Cotton Marica Triangle Bra: Understated Chic; The Ultralight Cotton String Thong: Freedom Without Compromise; The Bodysuit That Moves With You"
+description: "Picture this: sunlight filters softly through your bedroom window."
 url: "https://fashion.allwomenstalk.com/upgrade-your-basics-with-intimissimi-s-ultralight-cotton-lingerie-line/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-08-31"
 ---
 
 # Upgrade Your Basics with Intimissimi’s Ultralight Cotton Lingerie Line

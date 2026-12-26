@@ -1,12 +1,12 @@
 ---
-title: "How to Deal with Same Dress Syndrome ..."
-description: "Stay Clear of the High Street; Keep It Simple and Dress It up; Buy Early"
+title: "How to Deal with Same Dress Syndrome"
+description: "For women everywhere, a deep anxiety haunts us at every event we attend."
 url: "https://fashion.allwomenstalk.com/how-to-deal-with-same-dress-syndrome/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-08-17"
 ---
 
-# How to Deal with Same Dress Syndrome ...
+# How to Deal with Same Dress Syndrome
 
 For women everywhere, a deep anxiety haunts us at every event we attend. It threatens embarrassment, social shame and the potential for ruining a perfectly good night out. Same Dress Syndrome is the horror of arriving at an event and realising that someone else has turned up in the exact same outfit as you. It can happen to anyone and symptoms may include shame, anger, despair and in some cases, excessive drinking.
 
@@ -38,18 +38,18 @@ If you do end up falling victim to SDS, simply remember three things: grace, hum
 
 ## Related Posts
 
-- [12 Tips for Dressing to Look Slimmer ...](https://fashion.allwomenstalk.com/tips-for-dressing-to-look-slimmer/)
-- [Fabulous Ways to Style Your Skirt This Spring ...](https://fashion.allwomenstalk.com/fabulous-ways-to-style-your-skirt-this-spring/)
-- [Accessorizing Your Look the Cheap Way ...](https://fashion.allwomenstalk.com/accessorizing-your-look-the-cheap-way/)
-- [What You Need to Know about Building a Capsule War...](https://fashion.allwomenstalk.com/what-you-need-to-know-about-building-a-capsule-wardrobe/)
-- [Accessorizing Your Look on the Cheap ...](https://fashion.allwomenstalk.com/accessorizing-your-look-on-the-cheap/)
+- [How to Look Stylish Even when You're Not Feeling It](https://fashion.allwomenstalk.com/how-to-look-stylish-even-when-youre-not-feeling-it/)
+- [12 Tips for Dressing to Look Slimmer](https://fashion.allwomenstalk.com/tips-for-dressing-to-look-slimmer/)
+- [How to Be Cozy 🤗 but Still Chic](https://fashion.allwomenstalk.com/how-to-be-cozy-but-still-chic/)
+- [Girl's Guide to Finding Your Own Personal Fashion Style](https://fashion.allwomenstalk.com/girls-guide-to-finding-your-own-personal-fashion-style/)
+- [Accessorizing Your Look the Cheap Way](https://fashion.allwomenstalk.com/accessorizing-your-look-the-cheap-way/)
+- [Accessorizing Your Look on the Cheap](https://fashion.allwomenstalk.com/accessorizing-your-look-on-the-cheap/)
 - [how to dress for the snow](https://fashion.allwomenstalk.com/how-to-dress-fashionable-even-in-the-snow/)
-- [How to Be Cozy 🤗 but Still Chic ...](https://fashion.allwomenstalk.com/how-to-be-cozy-but-still-chic/)
 - [fashion footprint](https://fashion.allwomenstalk.com/how-to-reduce-your-eco-footprint-in-your-fashion-choices/)
-- [Girl's Guide to Finding Your Own Personal Fashion ...](https://fashion.allwomenstalk.com/girls-guide-to-finding-your-own-personal-fashion-style/)
-- [How to Look Stylish Even when You're Not Feeling I...](https://fashion.allwomenstalk.com/how-to-look-stylish-even-when-youre-not-feeling-it/)
-- [How to Style Your Clothes Based on Color Theory .....](https://allwomenstalk.com/style-your-clothes-based-on-color-theory/)
-- [How to Dress to Look Slimmer than You Are ...](https://fashion.allwomenstalk.com/dressing-tips-to-look-slimmer-than-you-are/)
+- [What You Need to Know about Building a Capsule Wardrobe](https://fashion.allwomenstalk.com/what-you-need-to-know-about-building-a-capsule-wardrobe/)
+- [Fabulous Ways to Style Your Skirt This Spring](https://fashion.allwomenstalk.com/fabulous-ways-to-style-your-skirt-this-spring/)
+- [How to Style Your Clothes Based on Color Theory](https://allwomenstalk.com/style-your-clothes-based-on-color-theory/)
+- [How to Dress to Look Slimmer than You Are](https://fashion.allwomenstalk.com/dressing-tips-to-look-slimmer-than-you-are/)
 
 ## Site Information
 

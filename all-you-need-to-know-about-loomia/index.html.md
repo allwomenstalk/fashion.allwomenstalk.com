@@ -1,12 +1,12 @@
 ---
-title: "All You Need to Know about Loomia ..."
-description: "The LOOMIA Electronic Layer; The LOOMIA TILE; Blockchain Technology; Heated Shoe"
+title: "All You Need to Know about Loomia"
+description: "LOOMIA is a New York-based smart clothing startup."
 url: "https://fashion.allwomenstalk.com/all-you-need-to-know-about-loomia/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# All You Need to Know about Loomia ...
+# All You Need to Know about Loomia
 
 **LOOMIA** is a New York-based smart clothing startup. This three-year old company makes an almost weightless fabric that utilizes built-in electrical components. The staff collaborates with other companies to add their tech-enabled textile to clothes and shoes. According to company CEO Janett Liriano, their objective is to create a bridge between digital intelligence and the physical materials people interact with daily. Read more about what the exciting startup, **Loomia**, has to offer:
 
@@ -34,16 +34,16 @@ Learn more about Loomia here _loomia.com_
 
 - [is etsy eco friendly](https://lifestyle.allwomenstalk.com/eco-friendly-etsy-shops/)
 - [vegan subscription box us](https://lifestyle.allwomenstalk.com/vegan-subscription-boxes-that-are-worth-trying/)
-- [subscription boxes 2019](https://lifestyle.allwomenstalk.com/the-best-subscription-boxes-for/)
-- [are watches investments](https://allwomenstalk.com/invest-in-valuable-watches-today/)
-- [contactless car](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-contactless-car-buying/)
+- [little luxuries](https://lifestyle.allwomenstalk.com/top-favorite-little-luxuries-enjoyed-by-women/)
 - [wishlist app iphone](https://gadgets.allwomenstalk.com/the-iphone-wishlist-part-1-iphone-or-8/)
 - [clipping coupons](https://money.allwomenstalk.com/clipping-coupons-for-military-overseas/)
-- [little luxuries](https://lifestyle.allwomenstalk.com/top-favorite-little-luxuries-enjoyed-by-women/)
-- [who shouldn't use a weighted blanket](https://health.allwomenstalk.com/an-introduction-to-weighted-blankets/)
+- [subscription boxes 2019](https://lifestyle.allwomenstalk.com/the-best-subscription-boxes-for/)
 - [playboy magazine collectors](https://lifestyle.allwomenstalk.com/vintage-playboy-collectors-items-plus-buying-into-the-trend/)
-- [What You Should Know about Breast Enhancement ...](https://allwomenstalk.com/what-you-should-know-about-breast-enhancement/)
-- [3 Things to Know about the Art of Intimate Apparel...](https://fashion.allwomenstalk.com/things-to-know-about-the-art-of-intimate-apparel/)
+- [are watches investments](https://allwomenstalk.com/invest-in-valuable-watches-today/)
+- [contactless car](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-contactless-car-buying/)
+- [who shouldn't use a weighted blanket](https://health.allwomenstalk.com/an-introduction-to-weighted-blankets/)
+- [What You Should Know about Breast Enhancement](https://allwomenstalk.com/what-you-should-know-about-breast-enhancement/)
+- [3 Things to Know about the Art of Intimate Apparel](https://fashion.allwomenstalk.com/things-to-know-about-the-art-of-intimate-apparel/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Pretty Pastel Coats to Wear in Winter ..."
-description: "Light Blue Boyfriend Coat; Retro Mint Coat; Pastel Pink Coat; Lemon Yellow Coat; Pastel Purple Coat"
+title: "7 Pretty Pastel Coats to Wear in Winter"
+description: "Pastel coats are one of winter’s top trends."
 url: "https://fashion.allwomenstalk.com/pretty-pastel-coats-to-wear-in-winter/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Pretty Pastel Coats to Wear in Winter ...
+# 7 Pretty Pastel Coats to Wear in Winter
 
 Pastel coats are one of winter’s top trends. Pastels aren’t just for spring and summer anymore, with pastel coats and knits proving to be the perfect remedy for dreary winter weather. Work a full ladylike look in subtle pastel shades or wear a pastel coat to offset a grungy outfit. If you’re a fan of sorbet shades this season, then take a look at these pretty pastel coats.
 
@@ -56,18 +56,18 @@ These are just a few coats that embrace the trend for all things pastel. What do
 
 ## Related Posts
 
-- [looks to recreate](https://streetstyle.allwomenstalk.com/layered-street-style-looks-to-recreate-in-winter/)
-- [wide brim floppy sun hat](https://fashion.allwomenstalk.com/stylish-wide-brim-hats-youll-want-to-wear-right-now/)
-- [umbrellas cute](https://fashion.allwomenstalk.com/cute-umbrellas-that-will-make-you-wish-for-spring-showers/)
-- [cute ways to tie scarves](https://fashion.allwomenstalk.com/cute-ways-to-tie-scarves-this-winter/)
 - [draped look](https://fashion.allwomenstalk.com/draped-clothes-to-soften-your-look-this-season/)
-- [different types of buns](https://hair.allwomenstalk.com/different-buns-to-rock-in-the-warmer-months/)
-- [louche cardigan](https://fashion.allwomenstalk.com/of-the-cutest-jumpers-to-cosy-up-in-this-season/)
-- [raincoats lightweight](https://fashion.allwomenstalk.com/adorable-lightweight-raincoats-that-youll-love/)
-- [scarves target](https://fashion.allwomenstalk.com/unique-scarves-that-you-must-have-in-your-wardrobe/)
 - [winter street outfits](https://streetstyle.allwomenstalk.com/colourful-winter-street-style-looks-to-brighten-up-your-day/)
-- [7 Exceptionally Chic and Colourful Statement Coats...](https://fashion.allwomenstalk.com/exceptionally-chic-and-colourful-statement-coats-to-wear-this-winter/)
-- [7 Perfect and Fashionable Winter Coats for the Col...](https://fashion.allwomenstalk.com/perfect-and-fashionable-winter-coats-for-the-coldest-weather/)
+- [looks to recreate](https://streetstyle.allwomenstalk.com/layered-street-style-looks-to-recreate-in-winter/)
+- [cute ways to tie scarves](https://fashion.allwomenstalk.com/cute-ways-to-tie-scarves-this-winter/)
+- [umbrellas cute](https://fashion.allwomenstalk.com/cute-umbrellas-that-will-make-you-wish-for-spring-showers/)
+- [scarves target](https://fashion.allwomenstalk.com/unique-scarves-that-you-must-have-in-your-wardrobe/)
+- [louche cardigan](https://fashion.allwomenstalk.com/of-the-cutest-jumpers-to-cosy-up-in-this-season/)
+- [wide brim floppy sun hat](https://fashion.allwomenstalk.com/stylish-wide-brim-hats-youll-want-to-wear-right-now/)
+- [different types of buns](https://hair.allwomenstalk.com/different-buns-to-rock-in-the-warmer-months/)
+- [raincoats lightweight](https://fashion.allwomenstalk.com/adorable-lightweight-raincoats-that-youll-love/)
+- [7 Exceptionally Chic and Colourful Statement Coats to Wear This Winter](https://fashion.allwomenstalk.com/exceptionally-chic-and-colourful-statement-coats-to-wear-this-winter/)
+- [7 Perfect and Fashionable Winter Coats for the Coldest Weather](https://fashion.allwomenstalk.com/perfect-and-fashionable-winter-coats-for-the-coldest-weather/)
 
 ## Site Information
 

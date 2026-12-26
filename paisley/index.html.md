@@ -3,7 +3,7 @@ title: "Paisley Is Back: How to Wear the Print This Winter"
 description: "From a silk scarf to dressy trousers, here are five ways to use the swirling motif and its rich winter palette."
 url: "https://fashion.allwomenstalk.com/paisley/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-08"
 ---
 
 # Paisley Is Back: How to Wear the Print This Winter

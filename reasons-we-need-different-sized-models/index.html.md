@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons We Need Different Sized Models ..."
-description: "Reflect Real Life; Promote Healthy Images; Plus Sized Isn't plus Sized; Adult Women; All Women Are Beautiful"
+title: "7 Reasons We Need Different Sized Models"
+description: "The issue of models' weight and size is often discussed in the media, yet things change very little."
 url: "https://fashion.allwomenstalk.com/reasons-we-need-different-sized-models/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons We Need Different Sized Models ...
+# 7 Reasons We Need Different Sized Models
 
 The issue of models' weight and size is often discussed in the media, yet things change very little. Designers are still using typically tall and thin models, because they are supposed to make the clothes 'hang better'. Yet it would be much better if designers made clothes to fit actual women, rather than to fit their image of how women should be. So here are some reasons why we need models of different sizes, and not just the 5'11 size 2 girls …
 
@@ -42,18 +42,18 @@ What steps do you think the fashion and media could take to improve?
 
 ## Related Posts
 
-- [oldest object ever found](https://lifestyle.allwomenstalk.com/oldest-everyday-objects-ever-found/)
 - [polaroid camera 7](https://lifestyle.allwomenstalk.com/instant-cameras-that-youll-want-to-swap-your-digital-cameras-for/)
-- [inventions never thought of](https://lifestyle.allwomenstalk.com/fascinating-inventions-that-never-caught-on/)
+- [gadgets you never knew existed](https://food.allwomenstalk.com/kitchen-gadgets-you-didnt-know-existed/)
+- [oldest object ever found](https://lifestyle.allwomenstalk.com/oldest-everyday-objects-ever-found/)
 - [game like scattergories](https://lifestyle.allwomenstalk.com/unique-board-and-card-games/)
-- [tricks with rubber band](https://diy.allwomenstalk.com/amazing-rubber-band-tricks-you-must-must-know/)
+- [wearable technology 2015](https://lifestyle.allwomenstalk.com/pieces-of-wearable-technology-for/)
+- [inventions never thought of](https://lifestyle.allwomenstalk.com/fascinating-inventions-that-never-caught-on/)
+- [tiffany & co passport cover](https://travel.allwomenstalk.com/passport-covers-that-are-just-the-ticket/)
 - [innovative machines](https://lifestyle.allwomenstalk.com/innovative-machines-that-have-shaped-our-history/)
 - [teach gif](https://lifestyle.allwomenstalk.com/educational-gifs-thatll-teach-you-how-things-work/)
-- [gadgets you never knew existed](https://food.allwomenstalk.com/kitchen-gadgets-you-didnt-know-existed/)
-- [tiffany & co passport cover](https://travel.allwomenstalk.com/passport-covers-that-are-just-the-ticket/)
-- [wearable technology 2015](https://lifestyle.allwomenstalk.com/pieces-of-wearable-technology-for/)
-- [7 Things to Consider when Choosing Shoes ...](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
-- [7 Helpful Tips for Choosing a New Gadget ...](https://lifestyle.allwomenstalk.com/helpful-tips-for-choosing-a-new-gadget/)
+- [tricks with rubber band](https://diy.allwomenstalk.com/amazing-rubber-band-tricks-you-must-must-know/)
+- [7 Things to Consider when Choosing Shoes](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
+- [7 Helpful Tips for Choosing a New Gadget](https://lifestyle.allwomenstalk.com/helpful-tips-for-choosing-a-new-gadget/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "3 Must Have Jackets of the Season ..."
-description: "The Quilted Coat; The Leather Bomber Jacket; The Belted, Doubled-breasted Coat"
+title: "3 Must Have Jackets of the Season"
+description: "As September gets under way, the temperature begins to fall almost as fast as the leaves in the soon-to-arrive autumnal winds."
 url: "https://fashion.allwomenstalk.com/must-have-jackets-of-the-season/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 3 Must Have Jackets of the Season ...
+# 3 Must Have Jackets of the Season
 
 As September gets under way, the temperature begins to fall almost as fast as the leaves in the soon-to-arrive autumnal winds. Along with a new season comes a new wave of fashion trends, exciting fashion lovers from London to New York. But fall/autumn is notoriously hard to dress for. One minute the sun is shining and there’s a definite hint of warmth on your back as the sun beats down incessantly. The next minute though, your skirt is being blown around your waist, your hair is drowning in a sudden, torrential down pour and your neck and chest feel cold and exposed. Thankfully this fall fashion has taken advice from the Scandinavians and matches style with practicality. Not in a boring sense mind you; we are talking instead about thick, fleece-lined aviator jackets, real leather bomber jackets, chunky parker coats, heavy fleece ponchos, down-lined macs and double-breasted wool riding and military jackets. Seasons greetings to winter jackets! Here are three must have styles for the season.
 
@@ -33,17 +33,17 @@ Whether its military or utility, mac or parker inspired, the doubled-breasted co
 ## Related Posts
 
 - [elegant winter style](https://fashion.allwomenstalk.com/astonishingly-elegant-winter-fashion-items/)
-- [7 Gorgeously Lovely Grey Cardigans for Fall ...](https://fashion.allwomenstalk.com/gorgeously-lovely-grey-cardigans-for-fall/)
-- [8 Super Classy and Stylish Knits to Keep You Warm ...](https://fashion.allwomenstalk.com/super-classy-and-stylish-knits-to-keep-you-warm-in-the-office/)
-- [chic winter hat](https://fashion.allwomenstalk.com/adorable-chic-winter-hats/)
+- [8 Super Classy and Stylish Knits to Keep You Warm in the Office](https://fashion.allwomenstalk.com/super-classy-and-stylish-knits-to-keep-you-warm-in-the-office/)
 - [cashmere pashmina nordstrom](https://fashion.allwomenstalk.com/pretty-pashminas-to-keep-you-warm-this-winter/)
 - [marcs speckled away knit](https://fashion.allwomenstalk.com/hottest-new-season-hats/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/cool-winter-accessories/)
 - [best leggings for fall](https://fashion.allwomenstalk.com/great-leggings-for-fall/)
-- [paris riche blinged brilliant](https://fashion.allwomenstalk.com/knit-clothes-for-fall/)
 - [winter dress tops](https://fashion.allwomenstalk.com/incredibly-awesome-ways-to-style-your-lovely-sheer-tops-for-winter/)
-- [10 Most Fashionable Winter Coats ...](https://allwomenstalk.com/most-fashionable-winter-coats/)
-- [5 Military-Inspired Jackets for Fall...](https://allwomenstalk.com/5-military-inspired-jackets-for-fall/)
+- [7 Gorgeously Lovely Grey Cardigans for Fall](https://fashion.allwomenstalk.com/gorgeously-lovely-grey-cardigans-for-fall/)
+- [paris riche blinged brilliant](https://fashion.allwomenstalk.com/knit-clothes-for-fall/)
+- [chic winter hat](https://fashion.allwomenstalk.com/adorable-chic-winter-hats/)
+- [10 Most Fashionable Winter Coats](https://allwomenstalk.com/most-fashionable-winter-coats/)
+- [5 Military-Inspired Jackets for Fall](https://allwomenstalk.com/5-military-inspired-jackets-for-fall/)
 
 ## Site Information
 

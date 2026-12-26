@@ -1,12 +1,12 @@
 ---
-title: "The Hunger Games: Mockingjay Premiere - What the Stars Wore in London ..."
-description: "Jennifer Lawrence; ELIZABETH BANKS; Liam Hemsworth; Josh Hutcherson; Julianne Moore"
+title: "The Hunger Games: Mockingjay Premiere - What the Stars Wore in London"
+description: "Mockingjay's world premiere took place in London this week! The entire cast was there to celebrate and the red carpet fashion was, as always, flawless."
 url: "https://fashion.allwomenstalk.com/the-hunger-games-mockingjay-premiere-what-the-stars-wore-in-london/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# The Hunger Games: Mockingjay Premiere \- What the Stars Wore in London ...
+# The Hunger Games: Mockingjay Premiere \- What the Stars Wore in London
 
 Mockingjay's world premiere took place in London this week! The entire cast was there to celebrate and the red carpet fashion was, as always, flawless. Check out what the cast wore at the London premiere:
 
@@ -68,18 +68,18 @@ These photos have only made me MORE excited for the movie's release. Who do you 
 
 ## Related Posts
 
-- [Here Are the Best Dressed Celebrities at the 2015 ...](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
-- [Relive the Best Red Carpet Fashion from the Hollyw...](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-hollywood-film-awards/)
-- [Critics' Choice Nominations Announced for 2015 Awa...](https://movies.allwomenstalk.com/critics-choice-nominations-announced-for-award-show/)
-- [MTV EMAs Recap: List of Winners & Red Carpet Fashi...](https://fashion.allwomenstalk.com/mtv-emas-recap-list-of-winners-red-carpet-fashion/)
-- [Who is 2014's Sexiest Man Alive? Find out Who Peop...](https://celebs.allwomenstalk.com/who-is-2014s-sexiest-man-alive-find-out-who-people-magazine-chose/)
-- [Relive the Best Red Carpet Fashion from the Latin ...](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-latin-grammys/)
-- [Beyonce, Sam Smith & Pharrell Lead in Grammy Nods ...](https://music.allwomenstalk.com/beyonce-sam-smith-pharrell-lead-in-grammy-nods-see-all-nominees-here/)
-- [Who Was Nominated for the 2015 Golden Globes? Full...](https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/)
-- [The Best-Dressed Men at the 2015 OScars ...](https://fashion.allwomenstalk.com/the-best-dressed-men-at-the-oscars/)
-- [7 Best Looks from the 2015 Grammy Awards ...](https://fashion.allwomenstalk.com/best-looks-from-the-grammy-awards/)
-- [10 Amazing British Movie Stars ...](https://movies.allwomenstalk.com/amazing-british-movie-stars/)
-- [9 Photos of Kristen Stewart at "the Runaways" Prem...](https://celebs.allwomenstalk.com/9-photos-of-kristen-arrives/)
+- [Relive the Best Red Carpet Fashion from the Hollywood Film Awards](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-hollywood-film-awards/)
+- [MTV EMAs Recap: List of Winners & Red Carpet Fashion](https://fashion.allwomenstalk.com/mtv-emas-recap-list-of-winners-red-carpet-fashion/)
+- [Who is 2014's Sexiest Man Alive? Find out Who People Magazine Chose!](https://celebs.allwomenstalk.com/who-is-2014s-sexiest-man-alive-find-out-who-people-magazine-chose/)
+- [Relive the Best Red Carpet Fashion from the Latin Grammys 2014](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-latin-grammys/)
+- [Beyonce, Sam Smith & Pharrell Lead in Grammy Nods - See All Nominees Here](https://music.allwomenstalk.com/beyonce-sam-smith-pharrell-lead-in-grammy-nods-see-all-nominees-here/)
+- [Who Was Nominated for the 2015 Golden Globes? Full List Here!](https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/)
+- [Critics' Choice Nominations Announced for 2015 Award Show](https://movies.allwomenstalk.com/critics-choice-nominations-announced-for-award-show/)
+- [Here Are the Best Dressed Celebrities at the 2015 Golden Globes](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
+- [The Best-Dressed Men at the 2015 OScars](https://fashion.allwomenstalk.com/the-best-dressed-men-at-the-oscars/)
+- [7 Best Looks from the 2015 Grammy Awards](https://fashion.allwomenstalk.com/best-looks-from-the-grammy-awards/)
+- [10 Amazing British Movie Stars](https://movies.allwomenstalk.com/amazing-british-movie-stars/)
+- [9 Photos of Kristen Stewart at "the Runaways" Premiere](https://celebs.allwomenstalk.com/9-photos-of-kristen-arrives/)
 
 ## Site Information
 

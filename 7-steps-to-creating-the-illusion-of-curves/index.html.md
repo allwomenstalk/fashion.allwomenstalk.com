@@ -1,12 +1,12 @@
 ---
-title: "7 Steps to Creating the Illusion of Curves ..."
-description: "Don’t Be Afraid of the Higher Waist; Skirts That Turn up the Volume; Breast Dressed; Belt It; Embellish"
+title: "7 Steps to Creating the Illusion of Curves"
+description: "If you’ve got a boyish figure, chances are you’re constantly being told that you’re lucky."
 url: "https://fashion.allwomenstalk.com/7-steps-to-creating-the-illusion-of-curves/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Steps to Creating the Illusion of Curves ...
+# 7 Steps to Creating the Illusion of Curves
 
 If you’ve got a boyish figure, chances are you’re constantly being told that you’re lucky. It’s true, a long, lean frame is something of a blessing, but you might occasionally find yourself looking enviously at your more hourglass-ey friends. While most of the time I’m pretty sure this is just one of those ‘grass is greener’ scenarios, it is sometimes fun to experiment with different silhouettes. To help you add a little voluptuousness to your athletic figure, I’ve put together a list of 7 steps to creating the illusion of curves.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [kevindooley](https://www.flickr.com/photos/pagedooley/5402398
 
 ## Related Posts
 
+- [glamour type](https://fashion.allwomenstalk.com/types-of-glamour/)
+- [+swimsuit +skinnier](https://fashion.allwomenstalk.com/tips-to-looking-skinnier-in-a-bathing-suit/)
+- [how to look good in a bikini](https://fashion.allwomenstalk.com/ways-to-look-good-in-a-bikini/)
+- [how to look polished](https://fashion.allwomenstalk.com/ways-to-look-polished-instantly/)
+- [For a Sexy Smile, Read the Instructions!](https://allwomenstalk.com/for-a-sexy-smile-read-the-instructions/)
 - [how to stand out in a party](https://allwomenstalk.com/little-known-ways-to-stand-out-at-a-party/)
 - [pretty faces only](https://allwomenstalk.com/models-not-just-a-pretty-face/)
-- [how to look good in a bikini](https://fashion.allwomenstalk.com/ways-to-look-good-in-a-bikini/)
-- [glamour type](https://fashion.allwomenstalk.com/types-of-glamour/)
 - [melanie kressley](https://allwomenstalk.com/how-to-look-good-naked-with-carson-kressley-and-maidenform/)
-- [+swimsuit +skinnier](https://fashion.allwomenstalk.com/tips-to-looking-skinnier-in-a-bathing-suit/)
-- [For a Sexy Smile, Read the Instructions!](https://allwomenstalk.com/for-a-sexy-smile-read-the-instructions/)
-- [woman](https://allwomenstalk.com/how-to-be-a-super-hot-woman/)
 - [italy outfit inspo](https://allwomenstalk.com/top-tips-on-looking-sexy-sans-the-sleazy/)
-- [how to look polished](https://fashion.allwomenstalk.com/ways-to-look-polished-instantly/)
-- [10 Steps to an Hour Glass Figure ...](https://weightloss.allwomenstalk.com/10-steps-to-an-hour-glass-figure/)
-- [7 Ways to Show Your Creativity ...](https://allwomenstalk.com/7-ways-to-show-your-creativity/)
+- [woman](https://allwomenstalk.com/how-to-be-a-super-hot-woman/)
+- [10 Steps to an Hour Glass Figure](https://weightloss.allwomenstalk.com/10-steps-to-an-hour-glass-figure/)
+- [7 Ways to Show Your Creativity](https://allwomenstalk.com/7-ways-to-show-your-creativity/)
 
 ## Site Information
 

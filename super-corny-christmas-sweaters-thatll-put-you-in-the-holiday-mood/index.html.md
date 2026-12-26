@@ -1,12 +1,12 @@
 ---
-title: "21 Super Corny Christmas Sweaters That'll Put You in the Holiday Mood ..."
-description: "Happy Birthday Jesus; Romantic Sasquatch; Meowy Christmas Sweater Dress; Lazer Cat Eyes; Puffball Sweater"
+title: "21 Super Corny Christmas Sweaters That'll Put You in the Holiday Mood"
+description: "Whether you're trying to win your office party's ugly sweater contest, or you're looking for a unique gift for the white elephant exchange, you've got to…"
 url: "https://fashion.allwomenstalk.com/super-corny-christmas-sweaters-thatll-put-you-in-the-holiday-mood/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 21 Super Corny Christmas Sweaters That'll Put You in the Holiday Mood ...
+# 21 Super Corny Christmas Sweaters That'll Put You in the Holiday Mood
 
 Whether you're trying to win your office party's ugly sweater contest, or you're looking for a unique gift for the white elephant exchange, you've got to check out these awesome (and awesomely bad) holiday-themed sweaters. Now. RIGHT NOW.
 
@@ -127,18 +127,18 @@ You might not have noticed, but this sweater has a very subtle gold bow on the f
 
 ## Related Posts
 
-- [What to do 🤔 with Unwanted Christmas Gifts ...](https://lifestyle.allwomenstalk.com/what-to-do-with-your-unwanted-christmas-gifts/)
-- [tj maxx desk organizer](https://lifestyle.allwomenstalk.com/spring-decor-youll-adore-especially-if-you-win-this-50-gift-card/)
-- [solo christmas dinner](https://lifestyle.allwomenstalk.com/home-alone-how-to-make-sure-christmas-is-still-special/)
-- [17 Genius Items to Stick in Your Man's Easter Bask...](https://love.allwomenstalk.com/items-to-stick-in-your-mans-easter-basket/)
-- [gifts for tech guys](https://lifestyle.allwomenstalk.com/gifts-for-guys-who-love-tech/)
-- [practical gift for boyfriend](https://lifestyle.allwomenstalk.com/practical-gifts-to-buy-your-boyfriend-at-the-last-minute/)
-- [how to tell your boyfriend you don't like his gift](https://love.allwomenstalk.com/never-get-a-bad-gift-from-your-boyfriend-again-heres-how/)
-- [Gifts for Your BFF ...](https://lifestyle.allwomenstalk.com/gifts-for-your-bff/)
 - [resourcefully](https://lifestyle.allwomenstalk.com/dont-throw-these-items-away-after-christmas/)
+- [practical gift for boyfriend](https://lifestyle.allwomenstalk.com/practical-gifts-to-buy-your-boyfriend-at-the-last-minute/)
+- [solo christmas dinner](https://lifestyle.allwomenstalk.com/home-alone-how-to-make-sure-christmas-is-still-special/)
+- [What to do 🤔 with Unwanted Christmas Gifts](https://lifestyle.allwomenstalk.com/what-to-do-with-your-unwanted-christmas-gifts/)
+- [tj maxx desk organizer](https://lifestyle.allwomenstalk.com/spring-decor-youll-adore-especially-if-you-win-this-50-gift-card/)
+- [17 Genius Items to Stick in Your Man's Easter Basket This Year](https://love.allwomenstalk.com/items-to-stick-in-your-mans-easter-basket/)
+- [how to tell your boyfriend you don't like his gift](https://love.allwomenstalk.com/never-get-a-bad-gift-from-your-boyfriend-again-heres-how/)
+- [Gifts for Your BFF](https://lifestyle.allwomenstalk.com/gifts-for-your-bff/)
+- [gifts for tech guys](https://lifestyle.allwomenstalk.com/gifts-for-guys-who-love-tech/)
 - [paris color riche le stylo eye shadow eternal blue](https://beauty.allwomenstalk.com/help-mom-indulge-by-buying-her-these-great-gifts/)
-- [7 Cute Kitsch Christmas Gifts ...](https://lifestyle.allwomenstalk.com/cute-kitsch-christmas-gifts/)
-- [11 Fashionable Christmas Gifts Your Guy Will Love ...](https://fashion.allwomenstalk.com/fashionable-christmas-gifts-your-guy-will-love/)
+- [7 Cute Kitsch Christmas Gifts](https://lifestyle.allwomenstalk.com/cute-kitsch-christmas-gifts/)
+- [11 Fashionable Christmas Gifts Your Guy Will Love](https://fashion.allwomenstalk.com/fashionable-christmas-gifts-your-guy-will-love/)
 
 ## Site Information
 

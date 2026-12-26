@@ -3,7 +3,7 @@ title: "Taylor Swift’s birthday-week style, from Chanel to Prada to McQueen"
 description: "Three black dresses, three different ideas for a holiday outfit. The details to borrow are a clean silhouette, a dressed-up collar and a little embroidery."
 url: "https://fashion.allwomenstalk.com/taylor-swift-birthday-week-holiday-dresses/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-14"
 ---
 
 # Taylor Swift’s birthday\-week style, from Chanel to Prada to McQueen

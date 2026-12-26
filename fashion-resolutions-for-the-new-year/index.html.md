@@ -16,7 +16,7 @@ There’s been a focus on shopping local recently. This may have something to do
 
 ## 2. Edit Your Wardrobe
 
-No matter how many clothes you have, if you��re wardrobe isn’t functional, then getting dressed will often prove tiresome. Go through your wardrobe and look at the pieces on high rotation. Then workshop the rest of your wardrobe around these pieces.
+No matter how many clothes you have, if you’re wardrobe isn’t functional, then getting dressed will often prove tiresome. Go through your wardrobe and look at the pieces on high rotation. Then workshop the rest of your wardrobe around these pieces.
 
 ## 3. Spend Wisely
 

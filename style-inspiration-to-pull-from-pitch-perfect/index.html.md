@@ -1,12 +1,12 @@
 ---
-title: "Style Inspiration to Pull from Pitch Perfect 2 ..."
-description: "Gail’s Earrings; Beca’s Plaid Skirt; Go Girly with Dresses; Beca’s Leather Jackets; Go for the Classic Vest"
+title: "Style Inspiration to Pull from Pitch Perfect 2"
+description: "Have you seen Pitch Perfect 2 yet? I saw it twice within 24 hours of it premiering, because that’s just how much I loved it."
 url: "https://fashion.allwomenstalk.com/style-inspiration-to-pull-from-pitch-perfect/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Style Inspiration to Pull from Pitch Perfect 2 ...
+# Style Inspiration to Pull from Pitch Perfect 2
 
 Have you seen Pitch Perfect 2 yet? I saw it twice within 24 hours of it premiering, because that’s just how much I loved it. While I loved it for a lot of different reasons, I often found myself distracted by the gorgeous style and fashion in the movie. If you’re looking to get some style inspiration from the Bellas and Co., look no further than this list!
 
@@ -56,18 +56,18 @@ How are you pulling inspiration from Pitch Perfect 2? Have you seen the movie ye
 
 ## Related Posts
 
-- [tattoos that look like bracelets](https://beauty.allwomenstalk.com/fashion-tattoos-even-vogue-editors-would-love/)
-- [nina dobrev eye surgery](https://fashion.allwomenstalk.com/steal-nina-dobrevs-stunning-style/)
-- [erika linder age](https://fashion.allwomenstalk.com/models-who-are-redefining-the-fashion-industry/)
-- [scarlett johansson fringe](https://celebs.allwomenstalk.com/get-a-little-edgy-or-glam-by-borrowing-some-of-scarlett-johanssons-style/)
-- [fashion designers in africa](https://fashion.allwomenstalk.com/african-fashion-designers-making-waves/)
-- [bad blood costumes](https://celebs.allwomenstalk.com/these-style-stars-killed-it-in-the-bad-blood-music-video/)
-- [feminine menswear](https://streetstyle.allwomenstalk.com/menswear-inspired-street-style-looks-to-lust-after/)
 - [kendall jenner 15 years old height](https://fashion.allwomenstalk.com/style-inspiration-to-steal-from-kendall-jenner/)
+- [feminine menswear](https://streetstyle.allwomenstalk.com/menswear-inspired-street-style-looks-to-lust-after/)
+- [bad blood costumes](https://celebs.allwomenstalk.com/these-style-stars-killed-it-in-the-bad-blood-music-video/)
+- [scarlett johansson fringe](https://celebs.allwomenstalk.com/get-a-little-edgy-or-glam-by-borrowing-some-of-scarlett-johanssons-style/)
+- [nina dobrev eye surgery](https://fashion.allwomenstalk.com/steal-nina-dobrevs-stunning-style/)
 - [female hispanic celebrities](https://celebs.allwomenstalk.com/amazing-latina-celebrities-thatll-be-your-fashion-inspiration/)
+- [erika linder age](https://fashion.allwomenstalk.com/models-who-are-redefining-the-fashion-industry/)
+- [tattoos that look like bracelets](https://beauty.allwomenstalk.com/fashion-tattoos-even-vogue-editors-would-love/)
+- [fashion designers in africa](https://fashion.allwomenstalk.com/african-fashion-designers-making-waves/)
 - [fashion inspos](https://streetstyle.allwomenstalk.com/kate-middletons-street-style-inspos-you-can-copy/)
-- [Get Winning Looks from Project Runway's First Two ...](https://allwomenstalk.com/get-winning-looks-from-project-runways-first-two-episodes/)
-- [10 Reese Witherspoon Street Style Inspirations ...](https://allwomenstalk.com/10-reese-witherspoon-street-style-inspirations/)
+- [Get Winning Looks from Project Runway's First Two Episodes](https://allwomenstalk.com/get-winning-looks-from-project-runways-first-two-episodes/)
+- [10 Reese Witherspoon Street Style Inspirations](https://allwomenstalk.com/10-reese-witherspoon-street-style-inspirations/)
 
 ## Site Information
 

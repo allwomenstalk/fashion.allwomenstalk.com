@@ -1,12 +1,12 @@
 ---
-title: "10 Infamous Quotes by Karl Lagerfeld ..."
-description: "Old Muse; Short Men; But Does He Sparkle in the Sunlight?; Heidi Who?; Be PC"
+title: "10 Infamous Quotes by Karl Lagerfeld"
+description: "I’m not sure what Karl Lagerfeld is more famous for; his spectacular skills as a designer, or his legendary acerbic tongue – there are some outrageous…"
 url: "https://fashion.allwomenstalk.com/infamous-quotes-by-karl-lagerfeld/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2013-03-02"
 ---
 
-# 10 Infamous Quotes by Karl Lagerfeld ...
+# 10 Infamous Quotes by Karl Lagerfeld
 
 I’m not sure what Karl Lagerfeld is more famous for; his spectacular skills as a designer, or his legendary acerbic tongue – there are some outrageous quotes by Karl Lagerfeld knocking around. It seems that barely a week goes by without Lagerfeld throwing out at least one remark that’s cutting at best, and astonishingly insulting at worst. Still, it's funny for us. Here are 15 quotes by Karl Lagerfeld – enjoy.
 
@@ -54,18 +54,18 @@ This is just a small selection of the Chanel designer’s quotes; other favourit
 
 ## Related Posts
 
-- [cute pick me up quotes](https://lifestyle.allwomenstalk.com/amazing-pick-me-up-quotes/)
 - [quotes about healing a broken heart](https://love.allwomenstalk.com/quotes-to-help-heal-a-broken-heart/)
+- [cute pick me up quotes](https://lifestyle.allwomenstalk.com/amazing-pick-me-up-quotes/)
+- [audrey hepburn quote](https://celebs.allwomenstalk.com/of-my-favorite-audrey-hepburn-quotes/)
+- [insperational poems](https://lifestyle.allwomenstalk.com/inspirational-poems/)
+- [halfway there quote](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
 - [professional advice quotes](https://lifestyle.allwomenstalk.com/inspiring-career-quotes/)
 - [loreal paris le stylo infinite sky](https://lifestyle.allwomenstalk.com/inspirational-life-quotes/)
-- [list of compliments for girls](https://inspiration.allwomenstalk.com/compliments-that-cheer-you-up/)
-- [eleanor roosevelt quotes self-esteem](https://lifestyle.allwomenstalk.com/quotes-to-boost-your-self-image/)
-- [insperational poems](https://lifestyle.allwomenstalk.com/inspirational-poems/)
 - [funny coach quotes](https://lifestyle.allwomenstalk.com/funny-quotes-to-live-by/)
-- [audrey hepburn quote](https://celebs.allwomenstalk.com/of-my-favorite-audrey-hepburn-quotes/)
-- [halfway there quote](https://lifestyle.allwomenstalk.com/inspiring-quotes-to-lift-your-spirits/)
-- [10 Highly Influential and Most Famous Fashion Desi...](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
-- [Designer Clothes - Chanel Top 10 ...](https://allwomenstalk.com/designer-clothes-chanel-top-10/)
+- [eleanor roosevelt quotes self-esteem](https://lifestyle.allwomenstalk.com/quotes-to-boost-your-self-image/)
+- [list of compliments for girls](https://inspiration.allwomenstalk.com/compliments-that-cheer-you-up/)
+- [10 Highly Influential and Most Famous Fashion Designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
+- [Designer Clothes - Chanel Top 10](https://allwomenstalk.com/designer-clothes-chanel-top-10/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Sure Signs It is Time to Replace a Bra ..."
-description: "Your Weight Has Changed; Your Bra Straps Just Can’t Get Tight Enough; The Underwire Support Doesn’t Rest against Your Skin; The Band is No Longer Snug"
+title: "7 Sure Signs It is Time to Replace a Bra"
+description: "There are some very certain signs it’s time to replace your bra. There comes a time in every bra’s life when it simply needs to die."
 url: "https://fashion.allwomenstalk.com/sure-signs-it-is-time-to-replace-a-bra/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2013-09-28"
 ---
 
-# 7 Sure Signs It is Time to Replace a Bra ...
+# 7 Sure Signs It is Time to Replace a Bra
 
 There are some very certain signs it’s time to replace your bra. There comes a time in every bra’s life when it simply needs to die. Most of us try to extend our bras way beyond the scope of when they are working well for us. Did you know that the average life of a bra should only be 6-12 months? Look for the signs it’s time to replace your bra before it is past the expiration date!
 
@@ -42,18 +42,18 @@ Now, help me out here. What are some other signs your bra needs to be tossed tha
 
 ## Related Posts
 
-- [stores like agent provocateur](https://fashion.allwomenstalk.com/best-lingerie-brands-that-will-make-you-look-and-feel-amazing/)
 - [how to buy lingerie](https://lifestyle.allwomenstalk.com/ways-to-wear-pretty-lingerie-for-yourself/)
+- [stores like agent provocateur](https://fashion.allwomenstalk.com/best-lingerie-brands-that-will-make-you-look-and-feel-amazing/)
+- [skirt pear shape](https://fashion.allwomenstalk.com/hints-to-help-you-find-the-perfect-skirt-for-your-body-shape/)
 - [jibbly bits](https://fashion.allwomenstalk.com/ways-not-to-have-a-meltdown-when-shopping-for-a-swimsuit/)
-- [lingerie perhaps for parts of chest](https://fashion.allwomenstalk.com/undergarments-you-need-in-your-lingerie-chest/)
 - [awesome thongs](https://fashion.allwomenstalk.com/best-thongs/)
 - [best layering camisoles](https://fashion.allwomenstalk.com/top-best-camisoles/)
+- [brooks juno bra replacement](https://fitness.allwomenstalk.com/best-sports-bras/)
+- [lingerie perhaps for parts of chest](https://fashion.allwomenstalk.com/undergarments-you-need-in-your-lingerie-chest/)
 - [kylie victoria secret](https://fashion.allwomenstalk.com/startling-things-you-never-knew-about-victorias-secret-supermodels/)
 - [lingerie first night](https://wedding.allwomenstalk.com/bridal-lingerie-pieces-to-impress-your-man/)
-- [skirt pear shape](https://fashion.allwomenstalk.com/hints-to-help-you-find-the-perfect-skirt-for-your-body-shape/)
-- [brooks juno bra replacement](https://fitness.allwomenstalk.com/best-sports-bras/)
-- [7 Tips for Buying a Bra ...](https://fashion.allwomenstalk.com/tips-for-buying-a-bra/)
-- [7 Tips on Choosing a Perfect Sports Bra ...](https://allwomenstalk.com/7-tips-on-choosing-a-perfect-sports-bra/)
+- [7 Tips for Buying a Bra](https://fashion.allwomenstalk.com/tips-for-buying-a-bra/)
+- [7 Tips on Choosing a Perfect Sports Bra](https://allwomenstalk.com/7-tips-on-choosing-a-perfect-sports-bra/)
 
 ## Site Information
 

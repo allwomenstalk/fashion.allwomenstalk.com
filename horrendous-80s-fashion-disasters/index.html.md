@@ -1,12 +1,12 @@
 ---
-title: "8 Horrendous 80s Fashion Disasters ..."
-description: "Ra-Ra Skirts; Neon; Big Hair; Leggings; Shoulder Pads"
+title: "8 Horrendous 80s Fashion Disasters"
+description: "Those of us old enough to have lived through the 1980s are able to remember some real 80s fashion disasters!"
 url: "https://fashion.allwomenstalk.com/horrendous-80s-fashion-disasters/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 8 Horrendous 80s Fashion Disasters ...
+# 8 Horrendous 80s Fashion Disasters
 
 Those of us old enough to have lived through the 1980s are able to remember some real 80s fashion disasters! The really funny thing is, though, that many of them have made a recent comeback (mercifully, fashion being fashion, only putting in a temporary appearance). Here are some 80s fashion disasters that nobody in their right mind should ever have worn …
 
@@ -62,18 +62,18 @@ The best thing about 80s fashions, for those of us who were fooled into wearing 
 
 ## Related Posts
 
+- [designer apparel near me](https://fashion.allwomenstalk.com/best-luxury-stores-in-nyc/)
+- [best fashion illustrator](https://fashion.allwomenstalk.com/of-the-best-fashion-illustrators/)
+- [neutral makeup ideas](https://beauty.allwomenstalk.com/beauty-tips-from-new-york-fashion-week/)
+- [trendy fashion house](https://fashion.allwomenstalk.com/top-fashion-houses-and-how-to-tell-them-apart/)
+- [fashion insiders](https://fashion.allwomenstalk.com/interesting-fashion-books-from-fashion-insiders/)
 - [designer collaboration](https://fashion.allwomenstalk.com/current-designer-collaborations-worth-checking-out/)
+- [kids fashion designers](https://fashion.allwomenstalk.com/designer-collaborations-for-kids/)
 - [stockholm fashion week](https://inspiration.allwomenstalk.com/fashion-weeks-around-the-world-and-what-to-expect/)
 - [spring street style risk taking over](https://streetstyle.allwomenstalk.com/gorgeous-spring-street-style-looks/)
-- [neutral makeup ideas](https://beauty.allwomenstalk.com/beauty-tips-from-new-york-fashion-week/)
-- [kids fashion designers](https://fashion.allwomenstalk.com/designer-collaborations-for-kids/)
 - [this sporty](https://streetstyle.allwomenstalk.com/great-sporty-street-style-looks/)
-- [designer apparel near me](https://fashion.allwomenstalk.com/best-luxury-stores-in-nyc/)
-- [fashion insiders](https://fashion.allwomenstalk.com/interesting-fashion-books-from-fashion-insiders/)
-- [best fashion illustrator](https://fashion.allwomenstalk.com/of-the-best-fashion-illustrators/)
-- [trendy fashion house](https://fashion.allwomenstalk.com/top-fashion-houses-and-how-to-tell-them-apart/)
-- [8 Vintage Fashion Pieces That Are Always Hot ...](https://fashion.allwomenstalk.com/vintage-fashion-pieces-that-are-always-hot/)
-- [25 Celebrity Wardrobe Malfunctions ...](https://celebs.allwomenstalk.com/25-celebrity-wardrobe-malfunctions/)
+- [8 Vintage Fashion Pieces That Are Always Hot](https://fashion.allwomenstalk.com/vintage-fashion-pieces-that-are-always-hot/)
+- [25 Celebrity Wardrobe Malfunctions](https://celebs.allwomenstalk.com/25-celebrity-wardrobe-malfunctions/)
 
 ## Site Information
 

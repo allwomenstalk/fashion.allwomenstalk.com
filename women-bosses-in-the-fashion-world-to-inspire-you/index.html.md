@@ -1,12 +1,12 @@
 ---
-title: "7 Women Bosses in the Fashion World to Inspire You ..."
-description: "Anna Wintour; Sophia Amoruso; Katherine Power; Nicole Richie; Marigay McKee"
+title: "7 Women Bosses in the Fashion World to Inspire You"
+description: "Even though fashion is predominantly a female-driven world, you would be surprised at how few women are actually able to break that glass ceiling and…"
 url: "https://fashion.allwomenstalk.com/women-bosses-in-the-fashion-world-to-inspire-you/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Women Bosses in the Fashion World to Inspire You ...
+# 7 Women Bosses in the Fashion World to Inspire You
 
 Even though fashion is predominantly a female-driven world, you would be surprised at how few women are actually able to break that glass ceiling and become power players in the fashion world. However, these women bosses are doing just that every day in the fashion world. Some are CEOs of some of the biggest fashion companies, and others are editors-in-chief of the world’s biggest fashion magazines. Regardless of their company, these women are killing the fashion industry right now, and not only should you remember their names, but you’ll definitely find some inspiration in them!
 
@@ -56,18 +56,18 @@ Who do you look up to the fashion world? Tell me about them in the comments!
 
 ## Related Posts
 
-- [independent woman movie](https://movies.allwomenstalk.com/movies-about-independent-women-thatll-inspire-you/)
+- [turban trend](https://fashion.allwomenstalk.com/women-rocking-the-turban-trend/)
+- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
+- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
+- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
 - [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
 - [inspirational fictional characters](https://inspiration.allwomenstalk.com/fictional-female-characters-to-gain-inspiration-from/)
 - [levina teerlinc artwork](https://lifestyle.allwomenstalk.com/women-artists-who-deserve-more-acclaim/)
-- [turban trend](https://fashion.allwomenstalk.com/women-rocking-the-turban-trend/)
-- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
-- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
-- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
+- [independent woman movie](https://movies.allwomenstalk.com/movies-about-independent-women-thatll-inspire-you/)
 - [emily ratajkowski israel](https://celebs.allwomenstalk.com/these-women-put-the-super-in-supermodel/)
 - [womens black denim dress](https://fashion.allwomenstalk.com/women-rocking-the-denim-dress/)
-- [7 Must Know Fashion Tips ...](https://allwomenstalk.com/7-must-know-fashion-tips/)
-- [7 of the Best Fashion Quotes ...](https://fashion.allwomenstalk.com/of-the-best-fashion-quotes/)
+- [7 Must Know Fashion Tips](https://allwomenstalk.com/7-must-know-fashion-tips/)
+- [7 of the Best Fashion Quotes](https://fashion.allwomenstalk.com/of-the-best-fashion-quotes/)
 
 ## Site Information
 

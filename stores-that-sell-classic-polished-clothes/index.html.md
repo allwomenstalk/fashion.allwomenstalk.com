@@ -1,12 +1,12 @@
 ---
-title: "7 Life-Changing Clothes Shops That Every Classy Girl Needs to Know ..."
-description: "H&M; Madewell; J.Crew; Old Navy; GAP"
+title: "7 Life-Changing Clothes Shops That Every Classy Girl Needs to Know"
+description: "If Audrey Hepburn influences your style, or you simply love classic clothing, it can sometimes be pretty difficult to find clothes that are just your…"
 url: "https://fashion.allwomenstalk.com/stores-that-sell-classic-polished-clothes/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2016-09-05"
 ---
 
-# 7 Life\-Changing Clothes Shops That Every Classy Girl Needs to Know ...
+# 7 Life\-Changing Clothes Shops That Every Classy Girl Needs to Know
 
 If Audrey Hepburn influences your style, or you simply love classic clothing, it can sometimes be pretty difficult to find clothes that are just your style but are also still age appropriate. If you often find yourself looking for new stores to find clothes, this list has definitely got you covered for some new stores that you’re sure to find clothes you love, or even old stores you may have forgotten have clothes that you love!
 
@@ -42,18 +42,18 @@ What’s your favorite store to shop for classic and polished clothes? Do you sh
 
 ## Related Posts
 
-- [what clothes do girls like on guys](https://love.allwomenstalk.com/outfits-women-love-to-see-men-wearing/)
 - [trendy wardrobe](https://fashion.allwomenstalk.com/heres-how-you-can-build-the-trendy-minimalist-wardrobe/)
 - [trunk decor](https://diy.allwomenstalk.com/youve-got-to-see-these-old-trunks-that-are-totally-perfect-as-something-else/)
-- [blair waldorf orange dress](https://fashion.allwomenstalk.com/classic-outfits-to-steal-from-blair-waldorf/)
-- [cute outfits when you have nothing to wear](https://fashion.allwomenstalk.com/outfits-to-try-when-you-have-nothing-to-wear/)
 - [cute airport outfit](https://fashion.allwomenstalk.com/airport-outfits-thatll-have-you-selfie-ready-all-the-way/)
 - [feminine skirts](https://streetstyle.allwomenstalk.com/midi-skirts-thatll-show-off-your-feminine-side/)
-- [why does taylor wear bodysuits](https://fashion.allwomenstalk.com/the-best-outfits-to-wear-on-your-period/)
+- [cute outfits when you have nothing to wear](https://fashion.allwomenstalk.com/outfits-to-try-when-you-have-nothing-to-wear/)
+- [what clothes do girls like on guys](https://love.allwomenstalk.com/outfits-women-love-to-see-men-wearing/)
 - [fashion student outfits](https://fashion.allwomenstalk.com/college-students-should-wear-these-outfits-to-class/)
 - [stores like cicihot](https://fashion.allwomenstalk.com/these-tight-designs-are-sure-to-make-a-statement/)
-- [7 Great Stores for Indie-Look Clothes ...](https://allwomenstalk.com/7-great-stores-for-indie-look-clothes/)
-- [7 Great Stores for Vintage-Look Clothes ...](https://allwomenstalk.com/7-great-stores-for-vintage-look-clothes/)
+- [blair waldorf orange dress](https://fashion.allwomenstalk.com/classic-outfits-to-steal-from-blair-waldorf/)
+- [why does taylor wear bodysuits](https://fashion.allwomenstalk.com/the-best-outfits-to-wear-on-your-period/)
+- [7 Great Stores for Indie-Look Clothes](https://allwomenstalk.com/7-great-stores-for-indie-look-clothes/)
+- [7 Great Stores for Vintage-Look Clothes](https://allwomenstalk.com/7-great-stores-for-vintage-look-clothes/)
 
 ## Site Information
 

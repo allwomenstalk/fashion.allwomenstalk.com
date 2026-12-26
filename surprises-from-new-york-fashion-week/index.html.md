@@ -1,12 +1,12 @@
 ---
-title: "7 Surprises from New York Fashion Week ..."
-description: "Liberty Ross at Alexander Wang; A Glow in the Dark Finale; A Successful Celebrity Designer; Fake Fashion Week Tweets; Naomi Campbell at Zac Posen"
+title: "7 Surprises from New York Fashion Week"
+description: "New York Fashion Week (NYFW) is done and dusted for the season but that doesn’t mean we can’t still talk about what went down."
 url: "https://fashion.allwomenstalk.com/surprises-from-new-york-fashion-week/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Surprises from New York Fashion Week ...
+# 7 Surprises from New York Fashion Week
 
 New York Fashion Week (NYFW) is done and dusted for the season but that doesn’t mean we can’t still talk about what went down. If you were keeping up with NYFW you might have read review after review, tweet after tweet and Instagram update after Instagram update. Like always, the clothes took centre stage but there were a few surprises thrown into the mix too. The following are just some of those surprises from New York Fashion Week this year.
 
@@ -56,18 +56,18 @@ It’s the unexpected moments that often get a lot of buzz at New York Fashion W
 
 ## Related Posts
 
-- [7 Fab Trendsetting Television Shows Every Fashioni...](https://fashion.allwomenstalk.com/fab-trendsetting-television-shows-every-fashionista-will-love/)
-- [7 of Kate Middleton's Best Looks as the Royal Baby...](https://fashion.allwomenstalk.com/of-kate-middletons-best-looks-as-the-royal-baby-is-on-its-way/)
-- [7 Statement Looks from the New Kate Middleton Coll...](https://fashion.allwomenstalk.com/statement-looks-from-the-new-kate-middleton-collection/)
-- [7 Things to Love about Fashion Today ...](https://fashion.allwomenstalk.com/things-to-love-about-fashion-today/)
-- [7 Books to Take Fashion Inspiration from ...](https://fashion.allwomenstalk.com/books-to-take-fashion-inspiration-from/)
-- [7 Celebrities with a Questionable Yet Cool Fashion...](https://fashion.allwomenstalk.com/celebrities-with-a-questionable-yet-cool-fashion-sense/)
-- [7 Life Lessons We Learnt from Project Runway ...](https://lifestyle.allwomenstalk.com/life-lessons-we-learnt-from-project-runway/)
+- [7 Books to Take Fashion Inspiration from](https://fashion.allwomenstalk.com/books-to-take-fashion-inspiration-from/)
+- [7 Fashion Week Looks You'll Love](https://fashion.allwomenstalk.com/fashion-week-looks-youll-love/)
+- [7 Celebrities with a Questionable Yet Cool Fashion Sense](https://fashion.allwomenstalk.com/celebrities-with-a-questionable-yet-cool-fashion-sense/)
+- [7 Things to Love about Fashion Today](https://fashion.allwomenstalk.com/things-to-love-about-fashion-today/)
+- [7 Life Lessons We Learnt from Project Runway](https://lifestyle.allwomenstalk.com/life-lessons-we-learnt-from-project-runway/)
+- [7 Fab Trendsetting Television Shows Every Fashionista Will Love](https://fashion.allwomenstalk.com/fab-trendsetting-television-shows-every-fashionista-will-love/)
+- [7 of Kate Middleton's Best Looks as the Royal Baby is on Its Way](https://fashion.allwomenstalk.com/of-kate-middletons-best-looks-as-the-royal-baby-is-on-its-way/)
+- [7 Statement Looks from the New Kate Middleton Collection](https://fashion.allwomenstalk.com/statement-looks-from-the-new-kate-middleton-collection/)
+- [7 Fashion Designers Who Have a Great Fall 2013 Collection](https://fashion.allwomenstalk.com/fashion-designers-who-have-a-great-fall-collection/)
 - [New York Fashion Week Day 4 round up](https://allwomenstalk.com/new-york-fashion-week-day-4-round-up/)
-- [7 Fashion Week Looks You'll Love ...](https://fashion.allwomenstalk.com/fashion-week-looks-youll-love/)
-- [7 Fashion Designers Who Have a Great Fall 2013 Col...](https://fashion.allwomenstalk.com/fashion-designers-who-have-a-great-fall-collection/)
-- [Fall 2007 Fashion Week Countdown ...](https://allwomenstalk.com/fall-fashion-week-countdown/)
-- [Top 10 Highlights from LA Fashion Week ...](https://allwomenstalk.com/top-10-highlights-from-la-fashion-week/)
+- [Fall 2007 Fashion Week Countdown](https://allwomenstalk.com/fall-fashion-week-countdown/)
+- [Top 10 Highlights from LA Fashion Week](https://allwomenstalk.com/top-10-highlights-from-la-fashion-week/)
 
 ## Site Information
 

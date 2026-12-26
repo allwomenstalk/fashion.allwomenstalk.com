@@ -1,12 +1,12 @@
 ---
-title: "Here Are the Hottest Colors for Fall ..."
-description: "Eggplant; Maroon; Sage; Muted Pink; Dark Gray"
+title: "Here Are the Hottest Colors for Fall"
+description: "Fall isn’t a time of the year that’s necessarily known for bold color choices."
 url: "https://fashion.allwomenstalk.com/here-are-the-hottest-colors-for-fall/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Here Are the Hottest Colors for Fall ...
+# Here Are the Hottest Colors for Fall
 
 Fall isn’t a time of the year that’s necessarily known for bold color choices. Most of the time we tend to stick to darker colors as the weather gets gloomier. However, this fall that’s changed. This fall there are more colors than ever to choose from that are some of the hottest color trends we’ll see this year. Whether you’re looking for a new lipstick color or a deep but vibrant color for your midi skirt, these are the colors to throw into your fall wardrobe!
 
@@ -56,18 +56,18 @@ What are your favorite colors this fall? Will you be wearing any of these? Let m
 
 ## Related Posts
 
-- [32 Fall 2015 Updates to Your LBD ...](https://streetstyle.allwomenstalk.com/fall-updates-to-your-lbd/)
-- [Denim Trends That You've Got to Try This Fall ...](https://fashion.allwomenstalk.com/denim-trends-that-youve-got-to-try-this-fall/)
-- [Street Style Inspirations That Will Make You Love ...](https://streetstyle.allwomenstalk.com/street-style-inspirations-that-will-make-you-love-the-pantone-color-of-the-year/)
-- [lip trends](https://makeup.allwomenstalk.com/see-how-lip-trends-have-changed-over-years/)
-- [2015 Food Trends We All Hope Will Continue into 20...](https://food.allwomenstalk.com/food-trends-we-all-hope-will-continue-into/)
+- [7 Hot Trends Every Girl Can Pull off This Fall](https://fashion.allwomenstalk.com/hot-trends-every-girl-can-pull-off-this-fall/)
 - [beauty trends november 2015](https://beauty.allwomenstalk.com/the-hottest-beauty-trends-for-fall/)
-- [Keep an Eye out for These Sexy 2016 Trends ...](https://fashion.allwomenstalk.com/keep-an-eye-out-for-these-sexy-trends/)
-- [Secret Trends for Fall You Have to Try ...](https://fashion.allwomenstalk.com/secret-trends-for-fall-you-have-to-try/)
-- [7 Hot Trends Every Girl Can Pull off This Fall ...](https://fashion.allwomenstalk.com/hot-trends-every-girl-can-pull-off-this-fall/)
-- [Pretty Pocketbook Trends for 2015 ...](https://bags.allwomenstalk.com/pretty-pocketbook-trends-for/)
-- [9 Delightfully Gorgeous Multi-Colored Shoes to Bri...](https://shoes.allwomenstalk.com/delightfully-gorgeous-multi-colored-shoes-to-brighten-up-your-fall/)
-- [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
+- [Denim Trends That You've Got to Try This Fall](https://fashion.allwomenstalk.com/denim-trends-that-youve-got-to-try-this-fall/)
+- [32 Fall 2015 Updates to Your LBD](https://streetstyle.allwomenstalk.com/fall-updates-to-your-lbd/)
+- [Pretty Pocketbook Trends for 2015](https://bags.allwomenstalk.com/pretty-pocketbook-trends-for/)
+- [Secret Trends for Fall You Have to Try](https://fashion.allwomenstalk.com/secret-trends-for-fall-you-have-to-try/)
+- [2015 Food Trends We All Hope Will Continue into 2016](https://food.allwomenstalk.com/food-trends-we-all-hope-will-continue-into/)
+- [Keep an Eye out for These Sexy 2016 Trends](https://fashion.allwomenstalk.com/keep-an-eye-out-for-these-sexy-trends/)
+- [Street Style Inspirations That Will Make You Love the Pantone Color of the Year](https://streetstyle.allwomenstalk.com/street-style-inspirations-that-will-make-you-love-the-pantone-color-of-the-year/)
+- [lip trends](https://makeup.allwomenstalk.com/see-how-lip-trends-have-changed-over-years/)
+- [9 Delightfully Gorgeous Multi-Colored Shoes to Brighten up Your Fall](https://shoes.allwomenstalk.com/delightfully-gorgeous-multi-colored-shoes-to-brighten-up-your-fall/)
+- [Fall Fashion Trends](https://allwomenstalk.com/fall-fashion-trends/)
 
 ## Site Information
 

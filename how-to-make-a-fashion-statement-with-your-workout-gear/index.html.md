@@ -1,12 +1,12 @@
 ---
-title: "How to Make a Fashion Statement with Your Workout Gear ..."
-description: "Go for Transitional Pieces; Wear a Great Workout Gear Line; Draw from the Celebs; Try Co-Ords; They Could Just Affect Your Workouts Too"
+title: "How to Make a Fashion Statement with Your Workout Gear"
+description: "We all have those days when our workout gear just has to become part of our rest-of-the-day gear. Sometimes, life just gets in the way."
 url: "https://fashion.allwomenstalk.com/how-to-make-a-fashion-statement-with-your-workout-gear/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Make a Fashion Statement with Your Workout Gear ...
+# How to Make a Fashion Statement with Your Workout Gear
 
 We all have those days when our workout gear just has to become part of our rest-of-the-day gear. Sometimes, life just gets in the way. If you’ve found that life just keeps getting in the way more often than not and you have to wear your workout gear more than you’d like, follow these simple steps to make your workout gear a fashion statement!
 
@@ -42,18 +42,18 @@ What’s your favorite workout look? How do you stay stylish when you’re worki
 
 ## Related Posts
 
+- [How to Turn a Fashion Don't into a Fashion do](https://fashion.allwomenstalk.com/how-to-turn-a-fashion-dont-into-a-fashion-do/)
+- [Unique Ways to Wear Leopard Print This Season](https://fashion.allwomenstalk.com/unique-ways-to-wear-leopard-print-this-season/)
+- [How to Give Your Closet a Major Makeover](https://diy.allwomenstalk.com/how-to-give-your-closet-a-major-makeover/)
+- [How to Perfect Your Little Black Dress](https://fashion.allwomenstalk.com/how-to-perfect-your-little-black-dress/)
 - [monogram work](https://fashion.allwomenstalk.com/subtle-ways-to-work-your-monogram-into-your-style/)
+- [Runway Trends That You Can Actually Wear in Real Life](https://fashion.allwomenstalk.com/runway-trends-that-you-can-actually-wear-in-real-life/)
+- [What Should You Wear to Your Next Holiday Party?](https://fashion.allwomenstalk.com/what-should-you-wear-to-your-next-holiday-party/)
+- [Create a Chic Holiday Style by Mixing These Patterns](https://fashion.allwomenstalk.com/create-a-chic-holiday-style-by-mixing-these-patterns/)
 - [too chic tees](https://diy.allwomenstalk.com/heres-how-to-turn-your-plain-tees-into-must-have-tops/)
-- [Create a Chic Holiday Style by Mixing These Patter...](https://fashion.allwomenstalk.com/create-a-chic-holiday-style-by-mixing-these-patterns/)
-- [What to Wear 🤔 when You Feel like You Have Nothin...](https://fashion.allwomenstalk.com/what-to-wear-when-you-feel-like-you-have-nothing-to-wear/)
-- [How to Perfect Your Little Black Dress ...](https://fashion.allwomenstalk.com/how-to-perfect-your-little-black-dress/)
-- [Runway Trends That You Can Actually Wear in Real L...](https://fashion.allwomenstalk.com/runway-trends-that-you-can-actually-wear-in-real-life/)
-- [How to Give Your Closet a Major Makeover ...](https://diy.allwomenstalk.com/how-to-give-your-closet-a-major-makeover/)
-- [Unique Ways to Wear Leopard Print This Season ...](https://fashion.allwomenstalk.com/unique-ways-to-wear-leopard-print-this-season/)
-- [How to Turn a Fashion Don't into a Fashion do ...](https://fashion.allwomenstalk.com/how-to-turn-a-fashion-dont-into-a-fashion-do/)
-- [What Should You Wear to Your Next Holiday Party? ....](https://fashion.allwomenstalk.com/what-should-you-wear-to-your-next-holiday-party/)
-- [How to Create an Outfit That'll Get Your Crush's A...](https://love.allwomenstalk.com/how-to-create-an-outfit-thatll-get-your-crushs-attention/)
-- [Gym Bag Essentials to Make You Feel Fabulous While...](https://fitness.allwomenstalk.com/gym-bag-essentials-to-make-you-feel-fabulous-while-getting-fit/)
+- [What to Wear 🤔 when You Feel like You Have Nothing](https://fashion.allwomenstalk.com/what-to-wear-when-you-feel-like-you-have-nothing-to-wear/)
+- [How to Create an Outfit That'll Get Your Crush's Attention](https://love.allwomenstalk.com/how-to-create-an-outfit-thatll-get-your-crushs-attention/)
+- [Gym Bag Essentials to Make You Feel Fabulous While Getting Fit](https://fitness.allwomenstalk.com/gym-bag-essentials-to-make-you-feel-fabulous-while-getting-fit/)
 
 ## Site Information
 

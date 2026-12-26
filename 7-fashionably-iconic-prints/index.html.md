@@ -1,12 +1,12 @@
 ---
-title: "7 Fashionably Iconic Prints ..."
-description: "Burberry Check; Pucci Swirls; Pendleton Native American Print; Liberty Print; Missoni Print"
+title: "7 Fashionably Iconic Prints"
+description: "There are certain prints that have become eponymous with their namesake brands. Take Burberry, Pucci, and Liberty, for example."
 url: "https://fashion.allwomenstalk.com/7-fashionably-iconic-prints/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 7 Fashionably Iconic Prints ...
+# 7 Fashionably Iconic Prints
 
 There are certain prints that have become eponymous with their namesake brands. Take Burberry, Pucci, and Liberty, for example. Even if you don’t recognise the name, you’ll most certainly recognise the print. Below are a few to get acquainted with.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [wearitdotcom](https://www.flickr.com/photos/wearit/1484516593
 
 ## Related Posts
 
-- [7 Chic White Trousers ...](https://fashion.allwomenstalk.com/7-chic-white-trousers/)
-- [8 Skinny Statement Belts ...](https://fashion.allwomenstalk.com/8-skinny-statement-belts/)
-- [7 Stylish Items for the Office ...](https://fashion.allwomenstalk.com/stylish-items-for-the-office/)
-- [short sleeve jackets for summer](https://allwomenstalk.com/just-say-no-to-short-sleeve-jackets/)
-- [8 Garments I'd Rather Have Instead of an X-Box ...](https://fashion.allwomenstalk.com/8-garments-id-rather-have-instead-of-an-x-box/)
 - [best crochet clothes](https://fashion.allwomenstalk.com/7-cool-pieces-of-crochet-clothing/)
-- [7 Metallic Embellished Garments ...](https://fashion.allwomenstalk.com/7-metallic-embellished-garments/)
+- [8 Skinny Statement Belts](https://fashion.allwomenstalk.com/8-skinny-statement-belts/)
+- [7 Metallic Embellished Garments](https://fashion.allwomenstalk.com/7-metallic-embellished-garments/)
+- [short sleeve jackets for summer](https://allwomenstalk.com/just-say-no-to-short-sleeve-jackets/)
+- [7 Must Have White Shirts](https://fashion.allwomenstalk.com/7-must-have-white-shirts/)
+- [7 Chic White Trousers](https://fashion.allwomenstalk.com/7-chic-white-trousers/)
+- [8 Garments I'd Rather Have Instead of an X-Box](https://fashion.allwomenstalk.com/8-garments-id-rather-have-instead-of-an-x-box/)
+- [7 Pretty Warriors in Pink Tees](https://fashion.allwomenstalk.com/pretty-warriors-in-pink-tees/)
+- [7 Stylish Items for the Office](https://fashion.allwomenstalk.com/stylish-items-for-the-office/)
 - [flirty outfit](https://fashion.allwomenstalk.com/flirty-outfit-ideas-for-a-perfect-date/)
-- [7 Pretty Warriors in Pink Tees ...](https://fashion.allwomenstalk.com/pretty-warriors-in-pink-tees/)
-- [7 Must Have White Shirts ...](https://fashion.allwomenstalk.com/7-must-have-white-shirts/)
-- [7 Stylish Spring Fashion Trends ...](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
-- [8 Celebrities in Fab Prints and Patterns ...](https://allwomenstalk.com/8-celebrities-in-fab-prints-and-patterns/)
+- [7 Stylish Spring Fashion Trends](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
+- [8 Celebrities in Fab Prints and Patterns](https://allwomenstalk.com/8-celebrities-in-fab-prints-and-patterns/)
 
 ## Site Information
 

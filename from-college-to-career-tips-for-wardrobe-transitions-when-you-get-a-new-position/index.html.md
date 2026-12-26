@@ -1,12 +1,12 @@
 ---
-title: "From College to Career - Tips for Wardrobe Transitions when You Get a New Position ..."
-description: "Your Working Environment; What Are Your Workmates Wearing?; Versatile Pieces; Shop in the Right Places"
+title: "From College to Career - Tips for Wardrobe Transitions when You Get a New Position"
+description: "You've got your first job after graduating college. Congratulations!"
 url: "https://fashion.allwomenstalk.com/from-college-to-career-tips-for-wardrobe-transitions-when-you-get-a-new-position/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# From College to Career \- Tips for Wardrobe Transitions when You Get a New Position ...
+# From College to Career \- Tips for Wardrobe Transitions when You Get a New Position
 
 You've got your first job after graduating college. Congratulations! Now your wardrobe has to make the transition from casual college student to working graduate. So how do you make the transition, especially while you're waiting for your first pay check? Here's how you go about building up your working wardrobe …
 
@@ -42,18 +42,18 @@ What do you hope to do after college?
 
 ## Related Posts
 
-- [How to Dress like the Style Stars of Mad Men ...](https://fashion.allwomenstalk.com/how-to-dress-like-the-style-stars-of-mad-men/)
-- [The Best Styles to Steal from the Latest Music Vid...](https://fashion.allwomenstalk.com/the-best-styles-to-steal-from-the-latest-music-videos/)
-- [what do biker chicks wear](https://fashion.allwomenstalk.com/how-to-wear-leather-to-rock-that-hot-biker-look/)
-- [stylish camping clothes](https://beauty.allwomenstalk.com/how-to-stay-stylish-while-camping-in-the-wild/)
-- [How to Wear Pink While Still Looking Elegant ...](https://fashion.allwomenstalk.com/how-to-wear-pink-while-still-looking-elegant/)
 - [what to wear with floral jeans](https://fashion.allwomenstalk.com/how-to-wear-floral-without-looking-overly-girly/)
-- [Fitness and Fashion Tips for Showing off Your Shou...](https://fitness.allwomenstalk.com/fitness-and-fashion-tips-for-showing-off-your-shoulders/)
+- [Fitness and Fashion Tips for Showing off Your Shoulders](https://fitness.allwomenstalk.com/fitness-and-fashion-tips-for-showing-off-your-shoulders/)
 - [cute business casual outfits plus size](https://fashion.allwomenstalk.com/how-to-do-the-high-waist-trend-right-for-all-body-types/)
+- [How to Dress like the Style Stars of Mad Men](https://fashion.allwomenstalk.com/how-to-dress-like-the-style-stars-of-mad-men/)
+- [Ways to Wear Your American Spirit This 4th July](https://fashion.allwomenstalk.com/ways-to-wear-your-american-spirit-this-4th-july/)
+- [The Best Styles to Steal from the Latest Music Videos](https://fashion.allwomenstalk.com/the-best-styles-to-steal-from-the-latest-music-videos/)
+- [what do biker chicks wear](https://fashion.allwomenstalk.com/how-to-wear-leather-to-rock-that-hot-biker-look/)
+- [How to Wear Pink While Still Looking Elegant](https://fashion.allwomenstalk.com/how-to-wear-pink-while-still-looking-elegant/)
+- [stylish camping clothes](https://beauty.allwomenstalk.com/how-to-stay-stylish-while-camping-in-the-wild/)
 - [le stylo bottomless](https://fashion.allwomenstalk.com/the-most-beautiful-ways-for-ladies-to-wear-lace/)
-- [Ways to Wear Your American Spirit This 4th July .....](https://fashion.allwomenstalk.com/ways-to-wear-your-american-spirit-this-4th-july/)
-- [Genius Ways to Switch up Your Wardrobe without Spe...](https://fashion.allwomenstalk.com/ways-to-switch-up-your-wardrobe-without-spending-money/)
-- [7 Wardrobe Essentials for College Girls up North ....](https://fashion.allwomenstalk.com/wardrobe-essentials-for-college-girls-up-north/)
+- [Genius Ways to Switch up Your Wardrobe without Spending Money](https://fashion.allwomenstalk.com/ways-to-switch-up-your-wardrobe-without-spending-money/)
+- [7 Wardrobe Essentials for College Girls up North](https://fashion.allwomenstalk.com/wardrobe-essentials-for-college-girls-up-north/)
 
 ## Site Information
 

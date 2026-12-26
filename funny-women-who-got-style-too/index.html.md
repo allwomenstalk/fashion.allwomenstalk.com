@@ -1,12 +1,12 @@
 ---
-title: "7 Funny Women Who Got Style, Too ..."
-description: "Mindy Kaling; Grace Helbig; Amy Poehler; Jenny Slate; Melissa McCarthy"
+title: "7 Funny Women Who Got Style, Too"
+description: "For so many years, it’s been assumed that if you’re a funny woman you can’t possibly be stylish (or else you won’t be taken seriously) and vice versa."
 url: "https://fashion.allwomenstalk.com/funny-women-who-got-style-too/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Funny Women Who Got Style, Too ...
+# 7 Funny Women Who Got Style, Too
 
 For so many years, it’s been assumed that if you’re a funny woman you can’t possibly be stylish (or else you won’t be taken seriously) and vice versa. In my opinion, that couldn’t be further from the truth, and I’m so excited that some of the funniest women in Hollywood are going against that, and aren’t afraid to display their love for style while also being absolutely hilarious. If you’re looking for funny women with style, these are definitely the women to pay attention to!
 
@@ -56,18 +56,18 @@ Who’s your favorite lady on this list? Were you surprised by any of these choi
 
 ## Related Posts
 
-- [can a woman be happy without a man](https://celebs.allwomenstalk.com/women-who-prove-you-can-be-happy-without-a-husband/)
-- [Smart Ladies Will Love This Nerdy Version of 50 Sh...](https://books.allwomenstalk.com/smart-ladies-will-love-this-nerdy-version-of-shades/)
 - [words of wisdom for women](https://inspiration.allwomenstalk.com/pieces-of-wisdom-from-women-in-the-great-generation/)
+- [can a woman be happy without a man](https://celebs.allwomenstalk.com/women-who-prove-you-can-be-happy-without-a-husband/)
 - [books about empowered women](https://books.allwomenstalk.com/feminist-books-thatll-make-you-feel-empowered/)
-- [These Actresses Are the "ones to Watch" ...](https://movies.allwomenstalk.com/these-actresses-are-the-ones-to-watch/)
-- [Women Who Changed Your Life and You Didn't Even Kn...](https://lifestyle.allwomenstalk.com/these-women-changed-your-life-and-you-may-never-have-heard-of-them/)
-- [Inspiring Artwork to Follow Your Dreams for the Gi...](https://lifestyle.allwomenstalk.com/this-inspiring-artwork-will-push-you-to-follow-your-dreams/)
-- [22 Women on Fortune's Top 50 List That Have Us Scr...](https://lifestyle.allwomenstalk.com/career-goals-these-women-are-in-fortunes-top-50/)
+- [Women Who Changed Your Life and You Didn't Even Know It 🤔](https://lifestyle.allwomenstalk.com/these-women-changed-your-life-and-you-may-never-have-heard-of-them/)
+- [Inspiring Artwork to Follow Your Dreams for the Girls Who Feel They're Too out of Reach](https://lifestyle.allwomenstalk.com/this-inspiring-artwork-will-push-you-to-follow-your-dreams/)
+- [Smart Ladies Will Love This Nerdy Version of 50 Shades](https://books.allwomenstalk.com/smart-ladies-will-love-this-nerdy-version-of-shades/)
+- [22 Women on Fortune's Top 50 List That Have Us Screaming #CareerGoals](https://lifestyle.allwomenstalk.com/career-goals-these-women-are-in-fortunes-top-50/)
 - [misconceptions about women](https://inspiration.allwomenstalk.com/ridiculous-misconceptions-about-independent-women/)
 - [paris riche le bottomless](https://lifestyle.allwomenstalk.com/please-meet-allwomenstalks-perfect-reader/)
-- [7 Fascinating Books on Style ...](https://fashion.allwomenstalk.com/fascinating-books-on-style/)
-- [5 Hollywood Moms with Great Street Style ...](https://allwomenstalk.com/5-hollywood-moms-with-great-street-style/)
+- [These Actresses Are the "ones to Watch"](https://movies.allwomenstalk.com/these-actresses-are-the-ones-to-watch/)
+- [7 Fascinating Books on Style](https://fashion.allwomenstalk.com/fascinating-books-on-style/)
+- [5 Hollywood Moms with Great Street Style](https://allwomenstalk.com/5-hollywood-moms-with-great-street-style/)
 
 ## Site Information
 

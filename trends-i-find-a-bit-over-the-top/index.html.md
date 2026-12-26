@@ -1,12 +1,12 @@
 ---
-title: "7 Trends I Find a Bit over the Top ..."
-description: "Heavily Printed Tights; Neon Evening-wear; Lucite Shoes and Purses; Over-Embellished Swimwear; Cropped Everything"
+title: "7 Trends I Find a Bit over the Top"
+description: "Over the top trends are with us this summer, and boy, oh boy, the more I try to go with the flow and instantly like everything, the surer I am it’s just…"
 url: "https://fashion.allwomenstalk.com/trends-i-find-a-bit-over-the-top/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Trends I Find a Bit over the Top ...
+# 7 Trends I Find a Bit over the Top
 
 Over the top trends are with us this summer, and boy, oh boy, the more I try to go with the flow and instantly like everything, the surer I am it’s just not going to work. Too much of this, too little of that, it seems like the most popular summer trends this year all have at least one thing in common – neon! But hey, I don’t plan on stopping there! Here are a few more over the top trends you either won’t see me rocking this summer or seem somehow wrong, for some reason or another.
 
@@ -56,18 +56,18 @@ Which of the most popular summer trends are you going to ignore this year and wh
 
 ## Related Posts
 
-- [7 Fall/Winter Fashion Prints to Take Interest in ....](https://fashion.allwomenstalk.com/fallwinter-fashion-prints-to-take-interest-in/)
+- [11 Fabulous Trends from the 90's That Won't Fade](https://fashion.allwomenstalk.com/fabulous-trends-from-the-90s-that-wont-fade/)
+- [7 Most Surprising Fashion Trends You Probably Didn't Know about](https://fashion.allwomenstalk.com/most-surprising-fashion-trends-you-probably-didnt-know-about/)
+- [7 Lovely Summer Trends That Transition into Fall](https://fashion.allwomenstalk.com/lovely-summer-trends-that-transition-into-fall/)
+- [7 Fall/Winter Fashion Prints to Take Interest in](https://fashion.allwomenstalk.com/fallwinter-fashion-prints-to-take-interest-in/)
 - [2013 fall outfits](https://fashion.allwomenstalk.com/chic-fall-fashion-trends-of-to-add-to-your-wardrobe/)
-- [7 Lovely Summer Trends That Transition into Fall ....](https://fashion.allwomenstalk.com/lovely-summer-trends-that-transition-into-fall/)
-- [9 New Health Trends for 2014 to Start Trying Right...](https://health.allwomenstalk.com/new-health-trends-for-to-start-trying-right-now/)
-- [7 Neutral Fashion Ideas That Are Hot This Fall Sea...](https://fashion.allwomenstalk.com/neutral-fashion-ideas-that-are-hot-this-fall-season/)
-- [7 Most Surprising Fashion Trends You Probably Didn...](https://fashion.allwomenstalk.com/most-surprising-fashion-trends-you-probably-didnt-know-about/)
-- [7 Easy to Pull off Autumn Trends You'll Definitely...](https://fashion.allwomenstalk.com/easy-to-pull-off-autumn-trends-youll-definitely-love/)
-- [11 Fabulous Fashion Choices for 2014 ...](https://fashion.allwomenstalk.com/fabulous-fashion-choices-for/)
-- [11 Fabulous Trends from the 90's That Won't Fade ....](https://fashion.allwomenstalk.com/fabulous-trends-from-the-90s-that-wont-fade/)
-- [7 Hot Spring Fashion Trends for 2014 ...](https://fashion.allwomenstalk.com/hot-spring-fashion-trends-for/)
-- [7 Awfully Outrageous Celebrity Trends I Hate ...](https://celebs.allwomenstalk.com/awfully-outrageous-celebrity-trends-i-hate/)
-- [7 Overrated Brands I'm Tired of Seeing ...](https://fashion.allwomenstalk.com/overrated-brands-im-tired-of-seeing/)
+- [7 Easy to Pull off Autumn Trends You'll Definitely Love](https://fashion.allwomenstalk.com/easy-to-pull-off-autumn-trends-youll-definitely-love/)
+- [7 Neutral Fashion Ideas That Are Hot This Fall Season](https://fashion.allwomenstalk.com/neutral-fashion-ideas-that-are-hot-this-fall-season/)
+- [7 Hot Spring Fashion Trends for 2014](https://fashion.allwomenstalk.com/hot-spring-fashion-trends-for/)
+- [9 New Health Trends for 2014 to Start Trying Right Now](https://health.allwomenstalk.com/new-health-trends-for-to-start-trying-right-now/)
+- [11 Fabulous Fashion Choices for 2014](https://fashion.allwomenstalk.com/fabulous-fashion-choices-for/)
+- [7 Awfully Outrageous Celebrity Trends I Hate](https://celebs.allwomenstalk.com/awfully-outrageous-celebrity-trends-i-hate/)
+- [7 Overrated Brands I'm Tired of Seeing](https://fashion.allwomenstalk.com/overrated-brands-im-tired-of-seeing/)
 
 ## Site Information
 

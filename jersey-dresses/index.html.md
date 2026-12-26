@@ -1,12 +1,12 @@
 ---
-title: "7 Jersey Dresses ..."
-description: "VPL Free Fall Dress; T by Alexander Wang Jersey T-Shirt Dress; Black Jersey Triangle Maxi Dress; Juicy Couture Flutter-Sleeved Cotton-Jersey Dress"
+title: "7 Jersey Dresses"
+description: "In 1916, famed fashion designer Coco Chanel introduced jersey as the new ‘fashion fabric’."
 url: "https://fashion.allwomenstalk.com/jersey-dresses/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Jersey Dresses ...
+# 7 Jersey Dresses
 
 In 1916, famed fashion designer Coco Chanel introduced jersey as the new ‘fashion fabric’. Once used only for undergarments, jersey is now used to make a range of garments. While viewed as a mostly casual fabric, it is versatile in that it can be dressed up or down, and can be designed to create a variety of looks. Take a look at a few jersey dresses below.
 
@@ -63,18 +63,18 @@ There is no doubt that jersey is one of the most used fabrics in the fashion ind
 
 ## Related Posts
 
-- [8 Beautiful Bustier Dresses ...](https://fashion.allwomenstalk.com/beautiful-bustier-dresses/)
-- [chic plus size dresses](https://fashion.allwomenstalk.com/chic-dresses-for-plus-size-women/)
+- [8 Beautiful Bustier Dresses](https://fashion.allwomenstalk.com/beautiful-bustier-dresses/)
 - [dress showing leg](https://fashion.allwomenstalk.com/sexy-leg-showing-dresses-to-try/)
+- [9 Cute Mod Dresses](https://fashion.allwomenstalk.com/cute-mod-dresses/)
+- [7 Dress Styles to Take You through the Season](https://fashion.allwomenstalk.com/dress-styles-to-take-you-through-the-season/)
 - [cocktail tops and blouses](https://fashion.allwomenstalk.com/stunning-cocktail-women-blouses/)
-- [beautiful fall dresses](https://fashion.allwomenstalk.com/pretty-fall-dresses/)
-- [draped dresses](https://fashion.allwomenstalk.com/draped-dresses/)
-- [9 Cute Mod Dresses ...](https://fashion.allwomenstalk.com/cute-mod-dresses/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/sweet-cutout-dresses/)
+- [draped dresses](https://fashion.allwomenstalk.com/draped-dresses/)
+- [beautiful fall dresses](https://fashion.allwomenstalk.com/pretty-fall-dresses/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/stylish-slinky-dresses/)
-- [7 Dress Styles to Take You through the Season ...](https://fashion.allwomenstalk.com/dress-styles-to-take-you-through-the-season/)
-- [7 Slip Dresses ...](https://fashion.allwomenstalk.com/slip-dresses/)
-- [7 Sweet Tiered Dresses ...](https://fashion.allwomenstalk.com/sweet-tiered-dresses/)
+- [chic plus size dresses](https://fashion.allwomenstalk.com/chic-dresses-for-plus-size-women/)
+- [7 Slip Dresses](https://fashion.allwomenstalk.com/slip-dresses/)
+- [7 Sweet Tiered Dresses](https://fashion.allwomenstalk.com/sweet-tiered-dresses/)
 
 ## Site Information
 

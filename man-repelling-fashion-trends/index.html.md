@@ -1,12 +1,12 @@
 ---
-title: "7 Man Repelling Fashion Trends ..."
-description: "Harem Pants; Shoulder Pads; Uni-Suits; High Waisted Trousers; Mixed Prints"
+title: "7 Man Repelling Fashion Trends"
+description: "As coined by the Man Repeller herself, Leandra Medine, man repelling fashion trends are the trends women love to love and men love to loathe."
 url: "https://fashion.allwomenstalk.com/man-repelling-fashion-trends/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Man Repelling Fashion Trends ...
+# 7 Man Repelling Fashion Trends
 
 As coined by the Man Repeller herself, Leandra Medine, man repelling fashion trends are the trends women love to love and men love to loathe. As women we are all a little guilty of this, with pieces stashed in the back of our closets that frighten and scare men away. Women often tend to dress in a way that’s respected and admired by other women, throwing caution to the wind when it comes to the opposite sex. Dressing for fellow fashion lovers and not men is the standard of man repelling, so if your love life is suffering there could be a reason why. The man repeller always sides with what’s haute verses what men think and sacrifices love for designer duds. To save your love life and spinster status find out what the 7 man repelling fashion trends are and prepare to live happily ever after in style.
 
@@ -54,22 +54,20 @@ Shoes that are too over the top, too avante garde and definitely too high will r
 
 From powerful prints to fantastical footwear, these head to toe man repelling fashion trends scare off the opposite sex and leave them running in the opposite direction. These sartorial offenders are the fashion trends women find appealing and men decidedly don’t. Would you wear any of these man repelling fashions? What other trends do you think repel men?
 
-Top Image Source: [livejournal.com](https://aqfer.lijit.com/1/d/r?aqet=clk&v0=8312495b220ef0942857535cec8c7761&ru=http%3A%2F%2Fru-glamour.livejournal.com%2F4717974.html)
-
 ## Related Posts
 
-- [top hairstyles 2013](https://hair.allwomenstalk.com/best-hair-trends-of/)
-- [paris riche stylo smoky endless](https://makeup.allwomenstalk.com/spring-makeup-trends/)
-- [spring 2013 fashion trends](https://fashion.allwomenstalk.com/ways-to-wear-spring-trends-now/)
-- [jewellery trends](https://jewelry.allwomenstalk.com/jewellery-trends-for-spring/)
 - [holiday outfit trends](https://fashion.allwomenstalk.com/on-trend-outfit-ideas-for-the-holidays/)
 - [winter fashion 2013](https://fashion.allwomenstalk.com/fashionable-colors-for-winter/)
+- [top hairstyles 2013](https://hair.allwomenstalk.com/best-hair-trends-of/)
+- [spring 2013 fashion trends](https://fashion.allwomenstalk.com/ways-to-wear-spring-trends-now/)
 - [2013 trends fashion](https://fashion.allwomenstalk.com/key-fashion-trends-for/)
-- [spring 2013 fashion trends](https://shoes.allwomenstalk.com/shoe-trends-for-spring/)
+- [jewellery trends](https://jewelry.allwomenstalk.com/jewellery-trends-for-spring/)
 - [2013 trends fashion](https://fashion.allwomenstalk.com/street-style-trends-for-spring/)
 - [eyeglass styles 2013](https://fashion.allwomenstalk.com/trends-in-eyewear-for-spring/)
-- [2007 Fashion Trends ...](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
-- [7 Latest Fashion Trends to Try out ...](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
+- [spring 2013 fashion trends](https://shoes.allwomenstalk.com/shoe-trends-for-spring/)
+- [paris riche stylo smoky endless](https://makeup.allwomenstalk.com/spring-makeup-trends/)
+- [2007 Fashion Trends](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
+- [7 Latest Fashion Trends to Try out](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
 
 ## Site Information
 

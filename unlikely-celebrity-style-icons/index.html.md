@@ -1,12 +1,12 @@
 ---
-title: "7 Unlikely Celebrity Style Icons ..."
-description: "Victoria Beckham; Kanye West; Detective Sarah Lund; Mary Berry; Alexa Chung"
+title: "7 Unlikely Celebrity Style Icons"
+description: "I think it’s true to say that a lot of us look to celebrity style icons for inspiration in our own wardrobes – unlike the catwalks, celebrities do, on…"
 url: "https://fashion.allwomenstalk.com/unlikely-celebrity-style-icons/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Unlikely Celebrity Style Icons ...
+# 7 Unlikely Celebrity Style Icons
 
 I think it’s true to say that a lot of us look to celebrity style icons for inspiration in our own wardrobes – unlike the catwalks, celebrities do, on occasion, choose outfits that are more accessible for the rest of us. However, there are some celebrities who’ve made a name for themselves largely through their sartorial choices; but who would have thought we’d be taking cues from these seven unlikely celebrity style icons?
 
@@ -42,18 +42,18 @@ Perhaps it’s not what you wear that matters, but rather how you wear it. Maybe
 
 ## Related Posts
 
-- [famous tv parents](https://celebs.allwomenstalk.com/celebrities-who-are-only-famous-because-of-their-parents/)
-- [celebrities that give back](https://celebs.allwomenstalk.com/celebrities-who-give-back/)
-- [will demps wife](https://celebs.allwomenstalk.com/hottest-football-stars/)
-- [true blood bloopers](https://celebs.allwomenstalk.com/celebrity-social-media-bloopers/)
-- [adan canto vampire diaries](https://celebs.allwomenstalk.com/hunky-new-actors-were-beginning-to-see-more-of/)
+- [boys singer](https://celebs.allwomenstalk.com/hottest-male-singers/)
 - [amandla stenberg as a kid](https://movies.allwomenstalk.com/up-and-coming-actresses-to-look-out-for/)
-- [celebrity clothes for less](https://celebs.allwomenstalk.com/celebrity-looks-for-less-sites-to-check-out/)
+- [adan canto vampire diaries](https://celebs.allwomenstalk.com/hunky-new-actors-were-beginning-to-see-more-of/)
+- [true blood bloopers](https://celebs.allwomenstalk.com/celebrity-social-media-bloopers/)
 - [what are the hemsworth brothers names](https://celebs.allwomenstalk.com/hottest-celebrity-siblings/)
 - [famous celebrities in europe](https://celebs.allwomenstalk.com/hottest-european-actors/)
-- [boys singer](https://celebs.allwomenstalk.com/hottest-male-singers/)
-- [7 Funkiest Celebrity Hairstyles ...](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
-- [7 Successful Celebrity Fashion Lines ...](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
+- [celebrities that give back](https://celebs.allwomenstalk.com/celebrities-who-give-back/)
+- [celebrity clothes for less](https://celebs.allwomenstalk.com/celebrity-looks-for-less-sites-to-check-out/)
+- [famous tv parents](https://celebs.allwomenstalk.com/celebrities-who-are-only-famous-because-of-their-parents/)
+- [will demps wife](https://celebs.allwomenstalk.com/hottest-football-stars/)
+- [7 Funkiest Celebrity Hairstyles](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
+- [7 Successful Celebrity Fashion Lines](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
 
 ## Site Information
 

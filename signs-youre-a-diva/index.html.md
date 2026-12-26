@@ -1,12 +1,12 @@
 ---
-title: "8 Signs You're a Diva ..."
-description: "A Mirror is Your Best Friend; You Love Sparkles; You Crave Attention; Facebook Has Hundreds of Pictures of You; You're Never Seen without Makeup"
+title: "8 Signs You're a Diva"
+description: "Are you seeing the signs you're a diva? I find it rather funny to see just how far the term \"diva\" has changed through the years."
 url: "https://fashion.allwomenstalk.com/signs-youre-a-diva/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2013-04-09"
 ---
 
-# 8 Signs You're a Diva ...
+# 8 Signs You're a Diva
 
 Are you seeing the signs you're a diva? I find it rather funny to see just how far the term "diva" has changed through the years. A while back, I decided to look up the definition of "diva" and found that is began by simply being a principal female singer in an opera! Later, it became "a glamorous, popular, female performer, especially singer" and today, it basically means... well, I'll save that for the end of the article! For now, let's see if you are showing signs you're a diva!
 
@@ -46,18 +46,18 @@ As you have probably now guessed, by these 8 signs you're a diva, the current de
 
 ## Related Posts
 
-- [struggling to isolate lashes](https://lifestyle.allwomenstalk.com/alarming-signs-you-are-struggling-with-addiction/)
-- [i'm a 90s chick](https://lifestyle.allwomenstalk.com/sure-signs-that-youre-a-90s-chick/)
-- [signs of a jealous insecure friend](https://lifestyle.allwomenstalk.com/sure-signs-of-insecurity-you-should-be-aware-of/)
-- [am i rude](https://health.allwomenstalk.com/alarming-signs-you-are-being-rude/)
-- [whats my hair color](https://hair.allwomenstalk.com/signs-that-you-need-a-hair-color-change/)
-- [how to tell if someone is wearing makeup](https://makeup.allwomenstalk.com/signs-that-you-wear-too-much-makeup/)
-- [hormones out of wack](https://health.allwomenstalk.com/signs-your-hormones-are-out-of-whack/)
-- [signs of being a workaholic](https://lifestyle.allwomenstalk.com/obvious-signs-you-are-a-workaholic/)
-- [signs you maybe pregnant](https://parenting.allwomenstalk.com/signs-you-may-be-pregnant/)
 - [signs of overspending](https://money.allwomenstalk.com/signs-you-are-overspending/)
-- [10 Signs You Might Be a Slut ...](https://love.allwomenstalk.com/signs-you-might-be-a-slut/)
-- [10 Signs It's Time for a Divorce ...](https://allwomenstalk.com/10-signs-its-time-for-a-divorce/)
+- [signs you maybe pregnant](https://parenting.allwomenstalk.com/signs-you-may-be-pregnant/)
+- [hormones out of wack](https://health.allwomenstalk.com/signs-your-hormones-are-out-of-whack/)
+- [how to tell if someone is wearing makeup](https://makeup.allwomenstalk.com/signs-that-you-wear-too-much-makeup/)
+- [whats my hair color](https://hair.allwomenstalk.com/signs-that-you-need-a-hair-color-change/)
+- [am i rude](https://health.allwomenstalk.com/alarming-signs-you-are-being-rude/)
+- [i'm a 90s chick](https://lifestyle.allwomenstalk.com/sure-signs-that-youre-a-90s-chick/)
+- [signs of being a workaholic](https://lifestyle.allwomenstalk.com/obvious-signs-you-are-a-workaholic/)
+- [signs of a jealous insecure friend](https://lifestyle.allwomenstalk.com/sure-signs-of-insecurity-you-should-be-aware-of/)
+- [struggling to isolate lashes](https://lifestyle.allwomenstalk.com/alarming-signs-you-are-struggling-with-addiction/)
+- [10 Signs You Might Be a Slut](https://love.allwomenstalk.com/signs-you-might-be-a-slut/)
+- [10 Signs It's Time for a Divorce](https://allwomenstalk.com/10-signs-its-time-for-a-divorce/)
 
 ## Site Information
 

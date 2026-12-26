@@ -1,9 +1,9 @@
 ---
 title: "9 Iconic Models Whose Off-Duty Style We Can't Get Enough Of"
-description: "Jourdan Dunn; Cara Delevingne; Hanne Gaby Odiele; Miranda Kerr; Liu Wen"
+description: "We pay attention to the clothes that models wear on the runways, but nowadays their off-duty style captures just as much notice."
 url: "https://fashion.allwomenstalk.com/models-whose-off-duty-style-we-cant-get-enough-of/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-08-03"
 ---
 
 # 9 Iconic Models Whose Off\-Duty Style We Can't Get Enough Of
@@ -88,18 +88,18 @@ Sure, high-profile models might have access to designer wardrobes, but you will 
 
 ## Related Posts
 
-- [fashionable music](https://fashion.allwomenstalk.com/music-festivals-with-the-most-fashionable-crowds/)
-- [fashion blogger famous](https://fashion.allwomenstalk.com/of-the-best-fashion-blogger-brand-collaborations/)
-- [paris color stylo hollywood icon](https://fashion.allwomenstalk.com/of-olivia-palermos-best-looks-that-prove-shes-a-style-icon/)
 - [most fashionable celebrities](https://streetstyle.allwomenstalk.com/celebrities-with-the-best-street-style/)
-- [cool clothes for musicians](https://fashion.allwomenstalk.com/musicians-with-their-own-clothing-lines/)
-- [wardrobe malfunctions in public](https://fashion.allwomenstalk.com/hilarious-wardrobe-malfunctions-over-the-years/)
-- [gossip girl fashion serena](https://streetstyle.allwomenstalk.com/streetstyle-looks-from-gossip-girl-to-recreate/)
 - [serena van der woodsen trench coat](https://fashion.allwomenstalk.com/most-fashionable-tv-characters-who-will-inspire-you/)
-- [color riche le stylo smoky eye blinged and](https://celebs.allwomenstalk.com/of-lordes-best-looks-that-arent-black/)
 - [fashionable celebrities](https://celebs.allwomenstalk.com/fashionable-celebrity-looks-to-be-inspired-by/)
-- [8 Celebrities with Excellent off-Duty Style ...](https://celebs.allwomenstalk.com/celebrities-with-excellent-off-duty-style/)
-- [10 of My Favorite Celebrity Style Icons ...](https://allwomenstalk.com/10-of-my-favorite-celebrity-style-icons/)
+- [wardrobe malfunctions in public](https://fashion.allwomenstalk.com/hilarious-wardrobe-malfunctions-over-the-years/)
+- [fashion blogger famous](https://fashion.allwomenstalk.com/of-the-best-fashion-blogger-brand-collaborations/)
+- [fashionable music](https://fashion.allwomenstalk.com/music-festivals-with-the-most-fashionable-crowds/)
+- [color riche le stylo smoky eye blinged and](https://celebs.allwomenstalk.com/of-lordes-best-looks-that-arent-black/)
+- [gossip girl fashion serena](https://streetstyle.allwomenstalk.com/streetstyle-looks-from-gossip-girl-to-recreate/)
+- [cool clothes for musicians](https://fashion.allwomenstalk.com/musicians-with-their-own-clothing-lines/)
+- [paris color stylo hollywood icon](https://fashion.allwomenstalk.com/of-olivia-palermos-best-looks-that-prove-shes-a-style-icon/)
+- [8 Celebrities with Excellent off-Duty Style](https://celebs.allwomenstalk.com/celebrities-with-excellent-off-duty-style/)
+- [10 of My Favorite Celebrity Style Icons](https://allwomenstalk.com/10-of-my-favorite-celebrity-style-icons/)
 
 ## Site Information
 

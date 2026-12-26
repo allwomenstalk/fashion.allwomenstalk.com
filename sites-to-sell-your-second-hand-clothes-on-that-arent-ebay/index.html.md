@@ -1,12 +1,12 @@
 ---
-title: "7 Sites to Sell Your Second Hand Clothes on That Aren't EBay ..."
-description: "Poshmark; Threadflip; ASOS Marketplace; Bib + Tuck; Tradesy"
+title: "7 Sites to Sell Your Second Hand Clothes on That Aren't EBay"
+description: "If you’re thinking of clearing out or de-cluttering your wardrobe, there are a variety of sites to sell your second hand clothes on."
 url: "https://fashion.allwomenstalk.com/sites-to-sell-your-second-hand-clothes-on-that-arent-ebay/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2014-04-02"
 ---
 
-# 7 Sites to Sell Your Second Hand Clothes on That Aren't EBay ...
+# 7 Sites to Sell Your Second Hand Clothes on That Aren't EBay
 
 If you’re thinking of clearing out or de-cluttering your wardrobe, there are a variety of sites to sell your second hand clothes on. While eBay has been the go-to online auction site for some time, lately we’ve seen people turn away from the once popular site in favour of other alternatives. These days there are plenty of niche sites that allow you put your clothes up for sale. Take a look at these sites to sell your second hand clothes on that aren’t eBay.
 
@@ -52,8 +52,8 @@ Holding a garage sale or putting up a stall at the markets is great, but selling
 - [why does zooey deschanel always wear dresses](https://fashion.allwomenstalk.com/articles-of-clothing-that-are-inspired-by-zooey-deschanel/)
 - [free people accessories](https://fashion.allwomenstalk.com/free-people-fashions-and-accessories-for-spring/)
 - [camo day outfit ideas](https://streetstyle.allwomenstalk.com/awesome-street-style-camo-outfits-to-recreate/)
-- [7 Great Fashion Blogs ...](https://allwomenstalk.com/7-great-fashion-blogs/)
-- [7 Tips for Buying Vintage Clothing ...](https://allwomenstalk.com/7-tips-for-buying-vintage-clothing/)
+- [7 Great Fashion Blogs](https://allwomenstalk.com/7-great-fashion-blogs/)
+- [7 Tips for Buying Vintage Clothing](https://allwomenstalk.com/7-tips-for-buying-vintage-clothing/)
 
 ## Site Information
 

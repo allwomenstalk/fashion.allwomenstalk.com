@@ -1,12 +1,12 @@
 ---
-title: "7 Affordable Designer Brands for Teens ..."
-description: "LC by Lauren Conrad; Vera Wang for Kohl’s; Altuzarra for Target; Versace for H&M; Christian Siriano for Payless"
+title: "7 Affordable Designer Brands for Teens"
+description: "When you’re a teen who’s obsessed with fashion, finding affordable designer brands is not easy."
 url: "https://fashion.allwomenstalk.com/affordable-designer-brands-for-teens/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-02-17"
 ---
 
-# 7 Affordable Designer Brands for Teens ...
+# 7 Affordable Designer Brands for Teens
 
 When you’re a teen who’s obsessed with fashion, finding affordable designer brands is not easy. However, they’re out there, they just require a little bit of digging. Stores like Kohl’s and Target often do collaborations with some of your favorite designers, like Jason Wu and Vera Wang. If you’re looking to mature your style but don’t have the budget to spend on your favorite designers, this list of affordable designer brands will help you get the look you’re craving for so much less!
 
@@ -56,18 +56,18 @@ What’s your favorite designer line? Do they have a line for a more reasonable 
 
 ## Related Posts
 
-- [pisces fashion style](https://fashion.allwomenstalk.com/terrific-outfit-ideas-for-the-pisces-woman/)
-- [lustfactor](https://fashion.allwomenstalk.com/leather-jackets-with-lust-factor/)
-- [joey knicks](https://fashion.allwomenstalk.com/classic-outfits-from-f-r-i-e-n-d-s-you-can-steal-for-yourself/)
 - [airport must haves](https://fashion.allwomenstalk.com/must-haves-for-the-most-fabulous-airport-style-ever/)
+- [sagittarius woman style](https://fashion.allwomenstalk.com/fabulous-outfit-ideas-for-the-sagittarius-woman/)
+- [what to wear to a high school award ceremony](https://teen.allwomenstalk.com/outfits-youll-need-throughout-your-senior-year-of-high-school/)
 - [disney bounding sully](https://fashion.allwomenstalk.com/mouse-ears-ready-disney-inspired-outfits-to-wear-happily-ever-after/)
 - [wear your favorite sports team shirt](https://fashion.allwomenstalk.com/stores-to-find-cute-clothes-to-support-your-favorite-team/)
-- [sagittarius woman style](https://fashion.allwomenstalk.com/fabulous-outfit-ideas-for-the-sagittarius-woman/)
-- [outfits ideas for spring](https://fashion.allwomenstalk.com/are-you-ready-for-spring-super-cute-spring-outfit-ideas/)
+- [pisces fashion style](https://fashion.allwomenstalk.com/terrific-outfit-ideas-for-the-pisces-woman/)
+- [lustfactor](https://fashion.allwomenstalk.com/leather-jackets-with-lust-factor/)
 - [cute mommy and daughter outfits](https://fashion.allwomenstalk.com/stunning-mother-daughter-outfits-you-can-wear-together/)
-- [what to wear to a high school award ceremony](https://teen.allwomenstalk.com/outfits-youll-need-throughout-your-senior-year-of-high-school/)
-- [7 Chic Designer Wallets ...](https://bags.allwomenstalk.com/chic-designer-wallets/)
-- [7 Cute Gift Ideas for a Fashionista ...](https://fashion.allwomenstalk.com/cute-gift-ideas-for-a-fashionista/)
+- [outfits ideas for spring](https://fashion.allwomenstalk.com/are-you-ready-for-spring-super-cute-spring-outfit-ideas/)
+- [joey knicks](https://fashion.allwomenstalk.com/classic-outfits-from-f-r-i-e-n-d-s-you-can-steal-for-yourself/)
+- [7 Chic Designer Wallets](https://bags.allwomenstalk.com/chic-designer-wallets/)
+- [7 Cute Gift Ideas for a Fashionista](https://fashion.allwomenstalk.com/cute-gift-ideas-for-a-fashionista/)
 
 ## Site Information
 

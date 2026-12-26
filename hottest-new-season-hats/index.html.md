@@ -1,12 +1,12 @@
 ---
-title: "8 Hottest New Season Hats ..."
-description: "Topshop Blonde Trilby Hat; Eugenia Kim Corinna Rabbit Felt Fedora; Pachacuti Cinnamon Panama Fedora; Marc by Marc Jacobs Rabbit Felt Wide Brimmed Hat"
+title: "8 Hottest New Season Hats"
+description: "Hot Hats are a cool way of topping off your new season look. Black and grey hats are timeless, but this season is also about experimenting with colour."
 url: "https://fashion.allwomenstalk.com/hottest-new-season-hats/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 8 Hottest New Season Hats ...
+# 8 Hottest New Season Hats
 
 Hot Hats are a cool way of topping off your new season look. Black and grey hats are timeless, but this season is also about experimenting with colour. Hot hats in burnt orange and maroon colours will be quite popular this season. Wide brimmed fedoras and trilby hats are on-trend, but vintage-look cloche style hats are also stylish choices. Take a look at a few hot hats for this season below.
 
@@ -70,18 +70,18 @@ Admittedly, not everyone is a ‘hat person’. However, if you’re like me and
 
 ## Related Posts
 
-- [best leggings for fall](https://fashion.allwomenstalk.com/great-leggings-for-fall/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/cool-winter-accessories/)
-- [best faux fur accessories](https://fashion.allwomenstalk.com/fabulous-faux-fur-winter-accessories/)
-- [9 Adorable Umbrellas for April's Rainy Days ...](https://fashion.allwomenstalk.com/adorable-umbrellas-for-aprils-rainy-days/)
-- [quirky coats](https://fashion.allwomenstalk.com/quirky-cape-coats/)
-- [chic winter hat](https://fashion.allwomenstalk.com/adorable-chic-winter-hats/)
-- [7 Gorgeously Lovely Grey Cardigans for Fall ...](https://fashion.allwomenstalk.com/gorgeously-lovely-grey-cardigans-for-fall/)
+- [best leggings for fall](https://fashion.allwomenstalk.com/great-leggings-for-fall/)
 - [winter dress tops](https://fashion.allwomenstalk.com/incredibly-awesome-ways-to-style-your-lovely-sheer-tops-for-winter/)
-- [investment coats](https://fashion.allwomenstalk.com/winter-coats-to-invest-in/)
+- [7 Gorgeously Lovely Grey Cardigans for Fall](https://fashion.allwomenstalk.com/gorgeously-lovely-grey-cardigans-for-fall/)
 - [paris riche blinged brilliant](https://fashion.allwomenstalk.com/knit-clothes-for-fall/)
-- [9 Adorable Hats for Summer 2011 ...](https://fashion.allwomenstalk.com/adorable-hats-for-summer/)
-- [8 New Season Denim Pieces ...](https://fashion.allwomenstalk.com/8-new-season-denim-pieces/)
+- [chic winter hat](https://fashion.allwomenstalk.com/adorable-chic-winter-hats/)
+- [best faux fur accessories](https://fashion.allwomenstalk.com/fabulous-faux-fur-winter-accessories/)
+- [9 Adorable Umbrellas for April's Rainy Days](https://fashion.allwomenstalk.com/adorable-umbrellas-for-aprils-rainy-days/)
+- [investment coats](https://fashion.allwomenstalk.com/winter-coats-to-invest-in/)
+- [quirky coats](https://fashion.allwomenstalk.com/quirky-cape-coats/)
+- [9 Adorable Hats for Summer 2011](https://fashion.allwomenstalk.com/adorable-hats-for-summer/)
+- [8 New Season Denim Pieces](https://fashion.allwomenstalk.com/8-new-season-denim-pieces/)
 
 ## Site Information
 

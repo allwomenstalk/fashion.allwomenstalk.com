@@ -1,12 +1,12 @@
 ---
-title: "12 Hot Trends to Try if You're Short ..."
-description: "Mini Skirts; The Shift Dress; That Deep-V Sweater Dress; Ballet Flats; Ridiculously High Heels"
+title: "12 Hot Trends to Try if You're Short"
+description: "I’m not necessarily tall, but I’m not necessarily short, either. Because of that, I spend a lot of time envying trends on both ends of the spectrum."
 url: "https://fashion.allwomenstalk.com/hot-trends-to-try-if-youre-short/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2025-02-22"
 ---
 
-# 12 Hot Trends to Try if You're Short ...
+# 12 Hot Trends to Try if You're Short
 
 I’m not necessarily tall, but I’m not necessarily short, either. Because of that, I spend a lot of time envying trends on both ends of the spectrum. There are some trends that look amazing on tall girls, and other trends that look amazing on short girls. A lot of my friends are shorter, so I spend a lot of time wishing that I could rock trends that they do! If you’re a short girl looking for trends to rock this year, these are definitely the outfits you should check out!
 
@@ -86,18 +86,18 @@ What is your favorite trend if you’re a short girl? If you’re not short, wha
 
 ## Related Posts
 
-- [all the types of jeans](https://fashion.allwomenstalk.com/ways-to-style-your-jeans-for-all-body-types/)
+- [little black dress with tummy control](https://fashion.allwomenstalk.com/how-to-style-your-little-black-dress-different-ways/)
+- [strappy bralette outfit](https://fashion.allwomenstalk.com/how-to-incorporate-your-bra-into-your-outfit/)
+- [cool workout shirts](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-look-cool-in-workout-clothes/)
+- [cranberry boots](https://fashion.allwomenstalk.com/ways-to-wear-cranberry-this-thanksgiving/)
+- [what to wear with blue wide leg pants](https://fashion.allwomenstalk.com/how-to-wear-wide-leg-pants-this-fall/)
+- [how to keep sweaters looking new](https://fashion.allwomenstalk.com/sweater-care-secrets-to-keep-your-clothes-looking-new/)
 - [blue in the right way](https://fashion.allwomenstalk.com/how-to-wear-blue-jeans-just-the-right-way/)
 - [black girl with light eyes](https://fashion.allwomenstalk.com/style-icons-thatll-show-you-how-to-kill-in-color/)
-- [what to wear with blue wide leg pants](https://fashion.allwomenstalk.com/how-to-wear-wide-leg-pants-this-fall/)
-- [strappy bralette outfit](https://fashion.allwomenstalk.com/how-to-incorporate-your-bra-into-your-outfit/)
-- [how to keep sweaters looking new](https://fashion.allwomenstalk.com/sweater-care-secrets-to-keep-your-clothes-looking-new/)
+- [all the types of jeans](https://fashion.allwomenstalk.com/ways-to-style-your-jeans-for-all-body-types/)
 - [moon toast](https://food.allwomenstalk.com/how-to-dress-up-your-breakfast-toast/)
-- [cranberry boots](https://fashion.allwomenstalk.com/ways-to-wear-cranberry-this-thanksgiving/)
-- [little black dress with tummy control](https://fashion.allwomenstalk.com/how-to-style-your-little-black-dress-different-ways/)
-- [cool workout shirts](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-look-cool-in-workout-clothes/)
-- [9 New Fashion Trends to Try ...](https://fashion.allwomenstalk.com/new-fashion-trends-to-try/)
-- [8 Fashion Fundamentals for Short Girls ...](https://allwomenstalk.com/8-fashion-fundamentals-for-short-girls/)
+- [9 New Fashion Trends to Try](https://fashion.allwomenstalk.com/new-fashion-trends-to-try/)
+- [8 Fashion Fundamentals for Short Girls](https://allwomenstalk.com/8-fashion-fundamentals-for-short-girls/)
 
 ## Site Information
 

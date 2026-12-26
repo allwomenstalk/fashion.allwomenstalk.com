@@ -1,12 +1,12 @@
 ---
-title: "6 Lovely Jewelry Pieces from under a New Light ..."
-description: "Turquoise Indian Arrow Earrings...; Macrame Knot Bracelet...; Natural Amethyst Necklace...; Knot Leather Earrings...; Knot Tie-Dye Bracelet..."
+title: "6 Lovely Jewelry Pieces from under a New Light"
+description: "Last week I won not one but two giveaways from two different Etsy shops !"
 url: "https://fashion.allwomenstalk.com/lovely-jewelry-pieces-from-under-a-new-light/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 6 Lovely Jewelry Pieces from under a New Light ...
+# 6 Lovely Jewelry Pieces from under a New Light
 
 Last week I won not one but two giveaways from two different **Etsy shops**! Sometimes we enter all of these blog giveaways and we wonder if we will ever win, almost like playing the lottery! When I saw my name on two of my favorite blogs: [Express-O](http://diana212m.blogspot.com?ref=allwomenstalk.com) and_A Village Town_I couldn't wait to share the news with everyone and give wonderful reviews on the **beautiful jewelry** I won. From [Under a New Light](http://www.etsy.com?ref=allwomenstalk.com)I won a pair of these unique and stunning** feather earrings** in the top photo and in my next post you'll see the **pretty bracelet** I won from [BMJNYC](http://www.etsy.com?ref=allwomenstalk.com). So head on over to these great Etsy shops and find yourself loving jewelry like these 6 pieces from [Under a New Light](http://www.etsy.com?ref=allwomenstalk.com)...
 
@@ -58,18 +58,18 @@ I've been looking for [feather earrings](https://jewelry.allwomenstalk.com/8-ani
 
 ## Related Posts
 
-- [snake print items](https://fashion.allwomenstalk.com/snake-print-items/)
-- [6 Gorgeous Jewelry Pieces from Barbara Michelle Ja...](https://fashion.allwomenstalk.com/gorgeous-jewelry-pieces-from-barbara-michelle-jacobs/)
-- [7 Pieces of Customisable Jewellery ...](https://fashion.allwomenstalk.com/pieces-of-customisable-jewellery/)
 - [feather accessories](https://fashion.allwomenstalk.com/fancy-feather-accessories/)
-- [5 Things You Didn't Know about Chic Therapy Access...](https://fashion.allwomenstalk.com/things-you-didnt-know-about-chic-therapy-accessories/)
+- [6 Gorgeous Jewelry Pieces from Barbara Michelle Jacobs](https://fashion.allwomenstalk.com/gorgeous-jewelry-pieces-from-barbara-michelle-jacobs/)
+- [snake print items](https://fashion.allwomenstalk.com/snake-print-items/)
 - [jennifer ouellette hair accessories](https://fashion.allwomenstalk.com/stellar-hair-accessories/)
-- [8 Gorgeously Charming Thin Belts ...](https://fashion.allwomenstalk.com/gorgeously-charming-thin-belts/)
+- [5 Things You Didn't Know about Chic Therapy Accessories](https://fashion.allwomenstalk.com/things-you-didnt-know-about-chic-therapy-accessories/)
 - [kinds of fashion accessories](https://fashion.allwomenstalk.com/inspiring-fashion-accessories-from-pinterest-com/)
-- [Zoara's Jewelry Giveaway on Facebook...](https://fashion.allwomenstalk.com/zoaras-jewelry-giveaway-on-facebook/)
+- [Zoara's Jewelry Giveaway on Facebook](https://fashion.allwomenstalk.com/zoaras-jewelry-giveaway-on-facebook/)
 - [elegant choker necklaces](https://fashion.allwomenstalk.com/pretty-choker-necklaces/)
-- [8 Fabulously Glamorous Bridal Jewelry Sets ...](https://wedding.allwomenstalk.com/fabulously-glamorous-bridal-jewelry-sets/)
-- [7 Gorgeous Chandelier Earrings ...](https://jewelry.allwomenstalk.com/7-gorgeous-chandelier-earrings/)
+- [8 Gorgeously Charming Thin Belts](https://fashion.allwomenstalk.com/gorgeously-charming-thin-belts/)
+- [7 Pieces of Customisable Jewellery](https://fashion.allwomenstalk.com/pieces-of-customisable-jewellery/)
+- [8 Fabulously Glamorous Bridal Jewelry Sets](https://wedding.allwomenstalk.com/fabulously-glamorous-bridal-jewelry-sets/)
+- [7 Gorgeous Chandelier Earrings](https://jewelry.allwomenstalk.com/7-gorgeous-chandelier-earrings/)
 
 ## Site Information
 

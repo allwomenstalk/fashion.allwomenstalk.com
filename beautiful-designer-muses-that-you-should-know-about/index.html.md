@@ -1,12 +1,12 @@
 ---
-title: "9 Beautiful Designer Muses That You Should Know about ..."
-description: "Audrey Hepburn; Jane Birkin; Loulou De La Falaise; Catherine Deneuve; Sofia Coppola"
+title: "9 Beautiful Designer Muses That You Should Know about"
+description: "Celebrities and style icons have a long history of being designer muses. They’re the people who inspire and influence the top designers."
 url: "https://fashion.allwomenstalk.com/beautiful-designer-muses-that-you-should-know-about/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Beautiful Designer Muses That You Should Know about ...
+# 9 Beautiful Designer Muses That You Should Know about
 
 Celebrities and style icons have a long history of being designer muses. They’re the people who inspire and influence the top designers. From iconic film stars such as Audrey Hepburn to modern influencers like Sofia Coppola, designer muses come in all forms. Ever wondered where, or from whom, designers get their inspiration? Then take a look at these beautiful designer muses.
 
@@ -68,18 +68,18 @@ Muses have enjoyed a kind of fabled status among many of the creative industries
 
 ## Related Posts
 
+- [free allure magazine subscription](https://fashion.allwomenstalk.com/small-amazing-fashion-magazines-you-should-know-about/)
+- [unknown clothing brands](https://fashion.allwomenstalk.com/relatively-unknown-fashion-designers-you-may-not-have-heard-of/)
 - [ethereal casual outfits](https://streetstyle.allwomenstalk.com/fashionable-street-style-pairs-the-new-street-style-trend/)
 - [keten banana cleaner](https://fashion.allwomenstalk.com/crucial-reasons-to-stop-idolizing-fashion-magazines/)
-- [unknown clothing brands](https://fashion.allwomenstalk.com/relatively-unknown-fashion-designers-you-may-not-have-heard-of/)
 - [katy perry iconic outfits](https://fashion.allwomenstalk.com/of-katy-perrys-best-looks-that-will-make-you-swoon/)
-- [zooey deschanel young pictures](https://fashion.allwomenstalk.com/fashion-icons-your-daughter-should-look-up-to/)
-- [free allure magazine subscription](https://fashion.allwomenstalk.com/small-amazing-fashion-magazines-you-should-know-about/)
-- [kate middleton in pink](https://fashion.allwomenstalk.com/of-kate-middletons-best-fashion-looks-that-we-cant-get-over/)
-- [kerry washington stylist](https://fashion.allwomenstalk.com/fabulous-outfits-worn-by-kerry-washington/)
 - [fashion lines](https://celebs.allwomenstalk.com/celebrity-fashion-lines-that-are-super-successful/)
 - [nicki minaj style clothes](https://celebs.allwomenstalk.com/absolutely-crazy-nicki-minaj-outfits-that-youd-have-to-see-to-believe/)
-- [7 Women Models That I Love ...](https://fashion.allwomenstalk.com/women-models-that-i-love/)
-- [8 Incredibly Gorgeous Top Fashion Models of All Ti...](https://fashion.allwomenstalk.com/incredibly-gorgeous-top-fashion-models-of-all-time/)
+- [zooey deschanel young pictures](https://fashion.allwomenstalk.com/fashion-icons-your-daughter-should-look-up-to/)
+- [kate middleton in pink](https://fashion.allwomenstalk.com/of-kate-middletons-best-fashion-looks-that-we-cant-get-over/)
+- [kerry washington stylist](https://fashion.allwomenstalk.com/fabulous-outfits-worn-by-kerry-washington/)
+- [7 Women Models That I Love](https://fashion.allwomenstalk.com/women-models-that-i-love/)
+- [8 Incredibly Gorgeous Top Fashion Models of All Time](https://fashion.allwomenstalk.com/incredibly-gorgeous-top-fashion-models-of-all-time/)
 
 ## Site Information
 

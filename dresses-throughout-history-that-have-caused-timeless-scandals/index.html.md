@@ -1,12 +1,12 @@
 ---
-title: "42 Dresses Throughout History That Have Caused Timeless Scandals ..."
-description: "Theda Bara, 1917; Josephine Baker in the 1920s; Jean Harlow, 1932; Jean Harlow, 1933; Rita Hayworth, 1941"
+title: "42 Dresses Throughout History That Have Caused Timeless Scandals"
+description: "These 42 dresses throughout history have caused quite a scandal."
 url: "https://fashion.allwomenstalk.com/dresses-throughout-history-that-have-caused-timeless-scandals/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2024-05-17"
 ---
 
-# 42 Dresses Throughout History That Have Caused Timeless Scandals ...
+# 42 Dresses Throughout History That Have Caused Timeless Scandals
 
 These 42 dresses throughout history have caused quite a scandal. According to MSN, these scandalous dresses have stood out in time and will forever be remembered. Oh, what a little skin can do! These dresses are just as famous as the women wearing them. Read on to see snapshots of these famous scandalous dresses.
 
@@ -289,17 +289,17 @@ What did you think of these scandalous dresses throughout history? Is there such
 ## Related Posts
 
 - [plus size halloween costumes for couples](https://lifestyle.allwomenstalk.com/flattering-halloween-costumes-for-plus-size-women/)
-- [beautiful bridesmaids](https://wedding.allwomenstalk.com/bridesmaid-dresses-youll-want-to-wear/)
-- [wedding dress silhouette guide](https://wedding.allwomenstalk.com/wedding-dress-style-guide/)
+- [red dress model](https://fashion.allwomenstalk.com/how-to-wear-a-red-dress-like-a-model/)
 - [maykool dresses](https://fashion.allwomenstalk.com/sexy-dresses-for-valentines-day/)
+- [costumes around the world images](https://fashion.allwomenstalk.com/traditional-costumes-around-the-world/)
 - [bohemian gown for wedding](https://wedding.allwomenstalk.com/bohemian-bridal-gown-inspiration/)
+- [beautiful bridesmaids](https://wedding.allwomenstalk.com/bridesmaid-dresses-youll-want-to-wear/)
 - [perfect wedding dress](https://wedding.allwomenstalk.com/wedding-dress-tips-you-should-consider-to-pick-the-perfect-dress/)
 - [what mother of the bride should wear](https://wedding.allwomenstalk.com/what-should-the-mother-of-the-bride-wear/)
+- [wedding dress silhouette guide](https://wedding.allwomenstalk.com/wedding-dress-style-guide/)
 - [how to pick a prom dress](https://allwomenstalk.com/prom-dress-tips/)
-- [costumes around the world images](https://fashion.allwomenstalk.com/traditional-costumes-around-the-world/)
-- [red dress model](https://fashion.allwomenstalk.com/how-to-wear-a-red-dress-like-a-model/)
-- [25 Celebrity Wardrobe Malfunctions ...](https://celebs.allwomenstalk.com/25-celebrity-wardrobe-malfunctions/)
-- [Hollywood's Most Iconic Swimsuits Revealed ...](https://allwomenstalk.com/hollywoods-most-iconic-swimsuits-revealed/)
+- [25 Celebrity Wardrobe Malfunctions](https://celebs.allwomenstalk.com/25-celebrity-wardrobe-malfunctions/)
+- [Hollywood's Most Iconic Swimsuits Revealed](https://allwomenstalk.com/hollywoods-most-iconic-swimsuits-revealed/)
 
 ## Site Information
 

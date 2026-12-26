@@ -1,12 +1,12 @@
 ---
-title: "8 Worst Fashion Trends That Need to Go in 2017 ..."
-description: "OVERALLS; SCRUNCHIES; JESUS SANDaLS; BODYSUITS; NON PreSCRIPTION GLASSES"
+title: "8 Worst Fashion Trends That Need to Go in 2017"
+description: "These are the trends that I personally have never liked and they shouldn't be in existence anymore."
 url: "https://fashion.allwomenstalk.com/worst-fashion-trends/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 8 Worst Fashion Trends That Need to Go in 2017 ...
+# 8 Worst Fashion Trends That Need to Go in 2017
 
 These are the trends that I personally have never liked and they shouldn't be in existence anymore. It's time to move forward and maybe then we can come up with trends for 2017 that actually work and that deserve to stick around.
 
@@ -60,18 +60,18 @@ It's not "Hammer Time" anymore. Hammer pants aren't cute and it makes you look l
 
 ## Related Posts
 
-- [christmas pinapple](https://diy.allwomenstalk.com/pineapple-christmas-trees-the-most-unexpected-trend-of/)
 - [mahogany salon](https://hair.allwomenstalk.com/trending-hair-colors-summer/)
 - [2017 hair trends](https://hair.allwomenstalk.com/top-hairstyle-trends-summer-london/)
-- [11 Hottest Food Trends for 2018 ...](https://food.allwomenstalk.com/hottest-food-trends-for_/)
 - [fall 2017 fashion trends](https://fashion.allwomenstalk.com/fashion-trends-fall-2017/)
 - [gothic trend](https://fashion.allwomenstalk.com/gothic-fashion-trends-making-a-comeback/)
-- [2017 makeup trends](https://makeup.allwomenstalk.com/hot-makeup-trends-for-fall/)
 - [hair color magenta-red](https://hair.allwomenstalk.com/sangria-is-the-falls-hottest-hair-color/)
-- [athleisure trends 2018](https://fashion.allwomenstalk.com/top-fashion-trends-for/)
+- [2017 makeup trends](https://makeup.allwomenstalk.com/hot-makeup-trends-for-fall/)
+- [christmas pinapple](https://diy.allwomenstalk.com/pineapple-christmas-trees-the-most-unexpected-trend-of/)
 - [beauty trends 2018](https://beauty.allwomenstalk.com/hottest-clean-beauty-trends-in/)
-- [10 Ugliest Celebrity Fashion Faux Pas of 2011 ...](https://celebs.allwomenstalk.com/ugliest-celebrity-fashion-faux-pas-of/)
-- [7 Awfully Outrageous Celebrity Trends I Hate ...](https://celebs.allwomenstalk.com/awfully-outrageous-celebrity-trends-i-hate/)
+- [athleisure trends 2018](https://fashion.allwomenstalk.com/top-fashion-trends-for/)
+- [11 Hottest Food Trends for 2018](https://food.allwomenstalk.com/hottest-food-trends-for_/)
+- [10 Ugliest Celebrity Fashion Faux Pas of 2011](https://celebs.allwomenstalk.com/ugliest-celebrity-fashion-faux-pas-of/)
+- [7 Awfully Outrageous Celebrity Trends I Hate](https://celebs.allwomenstalk.com/awfully-outrageous-celebrity-trends-i-hate/)
 
 ## Site Information
 

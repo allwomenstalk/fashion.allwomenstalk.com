@@ -1,12 +1,12 @@
 ---
-title: "8 Ways to Achieve That 60s Factory Girl Style ..."
-description: "Winged Eyeliner; Structured Minis; Beehive Hair; Cropped Hair; Patent Accents"
+title: "8 Ways to Achieve That 60s Factory Girl Style"
+description: "Factory girl style is a popular way to work the sixties inspired trends that are in full swing at the moment."
 url: "https://fashion.allwomenstalk.com/ways-to-achieve-that-60s-factory-girl-style/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Ways to Achieve That 60s Factory Girl Style ...
+# 8 Ways to Achieve That 60s Factory Girl Style
 
 Factory girl style is a popular way to work the sixties inspired trends that are in full swing at the moment. Take inspiration from the iconic and stylish factory girl Edie Sedgwick for your dose of sixties inspired style. Think structured minis, beehive hair, and plenty of [winged eyeliner](https://makeup.allwomenstalk.com/tips-for-girls-who-suck-at-winged-eye-liner/). The following are just a few tips to help you achieve that iconic factory girl style.
 
@@ -60,22 +60,20 @@ A boxy, oversized coat is perfect for when the temperature drops and you’re le
 
 Whether you’re taking inspiration straight from the sixties via Edie Sedgwick or from the modern movie featuring Sienna Miller, play it cool in factory girl style this season. Do you have any tips you’d like to add for pulling off that stylish factory girl look?
 
-Top Image Source: [alter-moda.ru](https://goo.gl/YiMU1f)
-
 ## Related Posts
 
-- [accessories for plus size ladies](https://fashion.allwomenstalk.com/fab-style-tips-for-plus-size-ladies/)
-- [how to wear colored jeans](https://fashion.allwomenstalk.com/fabulous-tips-on-how-to-wear-colored-jeans/)
-- [how to dress up a denim shirt](https://fashion.allwomenstalk.com/ways-to-dress-up-a-denim-shirt/)
-- [autumn fashion](https://fashion.allwomenstalk.com/of-the-best-ways-to-wear-stripes-this-season/)
-- [worn wedges](https://shoes.allwomenstalk.com/style-tips-on-how-to-wear-your-patterned-wedges/)
-- [mini skirt styles](https://fashion.allwomenstalk.com/ways-to-style-flirty-mini-skirts-this-season/)
-- [riche stylo neon](https://fashion.allwomenstalk.com/ways-to-wear-the-neon-trend/)
 - [who is itchy boots](https://shoes.allwomenstalk.com/ways-to-wear-riding-boots/)
-- [shorts and rain boots](https://shoes.allwomenstalk.com/fashionable-ways-to-wear-rain-boots/)
+- [mini skirt styles](https://fashion.allwomenstalk.com/ways-to-style-flirty-mini-skirts-this-season/)
+- [worn wedges](https://shoes.allwomenstalk.com/style-tips-on-how-to-wear-your-patterned-wedges/)
+- [how to wear colored jeans](https://fashion.allwomenstalk.com/fabulous-tips-on-how-to-wear-colored-jeans/)
 - [designer on a dime](https://fashion.allwomenstalk.com/fashion-tips-to-look-designer-on-a-dime/)
-- [8 Great Hints for Effortless Style ...](https://fashion.allwomenstalk.com/great-hints-for-effortless-style/)
-- [8 Tips for a Ravishing Retro Look ...](https://fashion.allwomenstalk.com/tips-for-a-ravishing-retro-look/)
+- [accessories for plus size ladies](https://fashion.allwomenstalk.com/fab-style-tips-for-plus-size-ladies/)
+- [riche stylo neon](https://fashion.allwomenstalk.com/ways-to-wear-the-neon-trend/)
+- [autumn fashion](https://fashion.allwomenstalk.com/of-the-best-ways-to-wear-stripes-this-season/)
+- [shorts and rain boots](https://shoes.allwomenstalk.com/fashionable-ways-to-wear-rain-boots/)
+- [how to dress up a denim shirt](https://fashion.allwomenstalk.com/ways-to-dress-up-a-denim-shirt/)
+- [8 Great Hints for Effortless Style](https://fashion.allwomenstalk.com/great-hints-for-effortless-style/)
+- [8 Tips for a Ravishing Retro Look](https://fashion.allwomenstalk.com/tips-for-a-ravishing-retro-look/)
 
 ## Site Information
 

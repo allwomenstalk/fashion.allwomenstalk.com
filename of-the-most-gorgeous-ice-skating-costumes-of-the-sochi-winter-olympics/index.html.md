@@ -1,12 +1,12 @@
 ---
-title: "7 of the Most Gorgeous Ice Skating Costumes of the Sochi Winter Olympics ..."
-description: "Gracie Gold - Team USA - Ladies Short Program Dress; Nikita Katsalapov & Elena Ilinykh - Team Russia - Ice Dance Short Dance"
+title: "7 of the Most Gorgeous Ice Skating Costumes of the Sochi Winter Olympics"
+description: "When I was a kid, family friends gave me their daughter’s old figure skating costumes for my dress-up box, starting an obsession with sparkles, and…"
 url: "https://fashion.allwomenstalk.com/of-the-most-gorgeous-ice-skating-costumes-of-the-sochi-winter-olympics/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 of the Most Gorgeous Ice Skating Costumes of the Sochi Winter Olympics ...
+# 7 of the Most Gorgeous Ice Skating Costumes of the Sochi Winter Olympics
 
 When I was a kid, family friends gave me their daughter’s old figure skating costumes for my dress-up box, starting an obsession with sparkles, and compelling me to write about the most gorgeous ice skating costumes of the Sochi Winter Olympics. These athletes can spend thousands of dollars on a single outfit, so it better have just enough sparkle and shine. And considering the international event is only once every four years (if you can earn a spot), they should have been hoping their dress was one of the most gorgeous ice skating costumes of the Sochi Winter Olympics.
 
@@ -56,18 +56,18 @@ Four more years till the entire world will once again sit around their televisio
 
 ## Related Posts
 
+- [oscar nominations 2014 best dress](https://celebs.allwomenstalk.com/of-the-best-dressed-celebs-at-the-oscars/)
 - [best dressed couple](https://celebs.allwomenstalk.com/best-dressed-couples-at-the-oscars/)
 - [michelle obama myers briggs](https://celebs.allwomenstalk.com/of-michelle-obamas-best-looks/)
-- [female celebrities in jeans](https://celebs.allwomenstalk.com/celebrities-wearing-ripped-jeans-who-wore-it-best/)
 - [celebrity skirts](https://celebs.allwomenstalk.com/celebrities-wearing-patent-skirts-who-wore-it-best/)
-- [oscar nominations 2014 best dress](https://celebs.allwomenstalk.com/of-the-best-dressed-celebs-at-the-oscars/)
 - [singers wearing red](https://makeup.allwomenstalk.com/celebrities-wearing-a-red-lip-who-wore-it-best/)
 - [male celebrities with braids](https://hair.allwomenstalk.com/celebrities-wearing-braids-who-wore-it-best/)
 - [what to wear with a bomber jacket female](https://celebs.allwomenstalk.com/celebrities-wearing-bomber-jackets-who-wore-it-best/)
-- [blake lively stunning](https://fashion.allwomenstalk.com/of-blake-livelys-red-carpet-looks-that-were-incredibly-swoon-worthy/)
 - [mindy project season 7](https://celebs.allwomenstalk.com/of-mindys-best-outfits-from-the-mindy-project-finale/)
-- [7 Chic Skater Dresses ...](https://fashion.allwomenstalk.com/chic-skater-dresses/)
-- [7 Best and Beautifully Charming Gloves for Winter ...](https://fashion.allwomenstalk.com/best-and-beautifully-charming-gloves-for-winter/)
+- [blake lively stunning](https://fashion.allwomenstalk.com/of-blake-livelys-red-carpet-looks-that-were-incredibly-swoon-worthy/)
+- [female celebrities in jeans](https://celebs.allwomenstalk.com/celebrities-wearing-ripped-jeans-who-wore-it-best/)
+- [7 Chic Skater Dresses](https://fashion.allwomenstalk.com/chic-skater-dresses/)
+- [7 Best and Beautifully Charming Gloves for Winter](https://fashion.allwomenstalk.com/best-and-beautifully-charming-gloves-for-winter/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Staple Rules for Colour-coordinating Your Look All Fashionistas Should Know ..."
-description: "Avoid Complimentary Colours; Use Analogous Colours; Make Use of Primary Colours; Know What Colours to Avoid; Refer to Neutral Colours"
+title: "7 Staple Rules for Colour-coordinating Your Look All Fashionistas Should Know"
+description: "Colour-coordination when it comes to fashion is all about creating combinations that work well together, are cohesive and have a great flow!"
 url: "https://fashion.allwomenstalk.com/staple-rules-for-colour-coordinating-your-look-all-fashionistas-should-know/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Staple Rules for Colour\-coordinating Your Look All Fashionistas Should Know ...
+# 7 Staple Rules for Colour\-coordinating Your Look All Fashionistas Should Know
 
 Colour-coordination when it comes to fashion is all about creating combinations that work well together, are cohesive and have a great flow! ❤️
 
@@ -56,18 +56,18 @@ There's so many colours that it should be quite fun to experiment and discover n
 
 ## Related Posts
 
-- [la palette maximalist eyeshadow neon skirt](https://fashion.allwomenstalk.com/style-hacks-to-dress-and-look-like-a-true-new-yorker/)
-- [THESEare the Best Fashion Tips of ALL TIME⏰⏲⏱⏳ ...](https://fashion.allwomenstalk.com/theseare-the-best-fashion-tips-of-all-time/)
+- [THESEare the Best Fashion Tips of ALL TIME⏰⏲⏱⏳](https://fashion.allwomenstalk.com/theseare-the-best-fashion-tips-of-all-time/)
 - [best snap outfits](https://fashion.allwomenstalk.com/ways-to-look-more-fashionable-in-a-snap/)
-- [Girl's Guide to Cultivating Style without Looking ...](https://fashion.allwomenstalk.com/girls-guide-to-cultivating-style-without-looking-like-you-tried-too-hard/)
+- [Girls Guide to Dressing for a Fashion Job Interview](https://fashion.allwomenstalk.com/girls-guide-to-dressing-for-a-fashion-job-interview/)
+- [la palette maximalist eyeshadow neon skirt](https://fashion.allwomenstalk.com/style-hacks-to-dress-and-look-like-a-true-new-yorker/)
+- [Girl's Guide to Cultivating Style without Looking like You Tried Too Hard](https://fashion.allwomenstalk.com/girls-guide-to-cultivating-style-without-looking-like-you-tried-too-hard/)
 - [french fashion staples](https://fashion.allwomenstalk.com/awesome-tips-for-how-french-girls-pull-off-american-fashion-staples/)
-- [Girls Guide to Dressing for a Fashion Job Intervie...](https://fashion.allwomenstalk.com/girls-guide-to-dressing-for-a-fashion-job-interview/)
-- [how to choose womens cute accessories](https://fashion.allwomenstalk.com/how-to-choose-the-right-accessories/)
+- [4 Excellent Tips for Getting 🤔 Your Wardrobe Ready for Fall](https://fashion.allwomenstalk.com/how-to-get-your-wardrobe-ready-for-fall/)
 - [examples of retro music](https://fashion.allwomenstalk.com/fashion-looks-inspired-by-music/)
-- [4 Excellent Tips for Getting 🤔 Your Wardrobe Read...](https://fashion.allwomenstalk.com/how-to-get-your-wardrobe-ready-for-fall/)
-- [Fab Ways to Style Your Inner Girlboss ...](https://fashion.allwomenstalk.com/ways-to-style-your-inner-girlboss/)
-- [8 Fashion Stylist Tips You Should Know ...](https://fashion.allwomenstalk.com/fashion-stylist-tips-you-should-know/)
-- [7 Must Know Fashion Tips ...](https://allwomenstalk.com/7-must-know-fashion-tips/)
+- [how to choose womens cute accessories](https://fashion.allwomenstalk.com/how-to-choose-the-right-accessories/)
+- [Fab Ways to Style Your Inner Girlboss](https://fashion.allwomenstalk.com/ways-to-style-your-inner-girlboss/)
+- [8 Fashion Stylist Tips You Should Know](https://fashion.allwomenstalk.com/fashion-stylist-tips-you-should-know/)
+- [7 Must Know Fashion Tips](https://allwomenstalk.com/7-must-know-fashion-tips/)
 
 ## Site Information
 

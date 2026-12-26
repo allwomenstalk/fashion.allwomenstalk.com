@@ -1,12 +1,12 @@
 ---
-title: "Frightening Fashion Mistakes That Make You Look Heavier ..."
-description: "Wearing Clothes That Are Too Tight; Wearing Shapeless Clothing; Wearing Chunky Shoes; Large Prints; Light Denim Jeans"
+title: "Frightening Fashion Mistakes That Make You Look Heavier"
+description: "Certain choices in clothing or accessories can actually make you look heavier."
 url: "https://fashion.allwomenstalk.com/these-fashion-faux-pas-add-pounds/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Frightening Fashion Mistakes That Make You Look Heavier ...
+# Frightening Fashion Mistakes That Make You Look Heavier
 
 Certain choices in clothing or accessories can actually make you look heavier. If you’re self-conscious about your size then this is the last thing that you want. A little knowledge can be very helpful to have a slim and trim look. Avoid these **fashion mistakes that make you look heavier**!
 
@@ -42,18 +42,18 @@ These are 7 fashion faux pas that can add 10 pounds. What are your tricks to loo
 
 ## Related Posts
 
-- [7 Incredible Illusions for Girls Who Want to Appea...](https://fashion.allwomenstalk.com/illusions-thatll-make-you-look-slimmer/)
-- [This Video Will Instantly Boost Your Body Confiden...](https://inspiration.allwomenstalk.com/this-video-will-instantly-boost-your-body-confidence/)
-- [How to Use Natural Light for Women Who Need to Boo...](https://health.allwomenstalk.com/how-to-use-natural-light-to-boost-your-energy-levels/)
-- [7 Tips That'll Help You Stop Body Shaming ...](https://weightloss.allwomenstalk.com/tips-thatll-help-you-stop-body-shaming/)
-- [How to Be Comfortable with Your Beauty as You Age ...](https://beauty.allwomenstalk.com/how-to-be-comfortable-with-your-beauty-as-you-age/)
-- [7 Tips for Making Your Underarms Presentable ...](https://beauty.allwomenstalk.com/tips-for-making-your-underarms-presentable/)
-- [How to Become a True Unicorn the DIY Way ...](https://diy.allwomenstalk.com/how-to-become-a-true-unicorn-the-diy-way/)
-- [How to Get Skin like These 11 Victoria's Secret Mo...](https://skincare.allwomenstalk.com/how-to-get-skin-like-a-victorias-secret-model/)
-- [You Won't Believe This Easy Trick to Gain Confiden...](https://fashion.allwomenstalk.com/you-wont-believe-this-easy-trick-to-gain-confidence/)
-- [How You Can Have a Healthier Body Image ...](https://inspiration.allwomenstalk.com/how-you-can-have-a-healthier-body-image/)
-- [20 Fab Style Tips for plus Size Ladies ...](https://fashion.allwomenstalk.com/fab-style-tips-for-plus-size-ladies/)
-- [7 Tips for Full Figured Spring Fashion ...](https://fashion.allwomenstalk.com/tips-for-full-figured-spring-fashion/)
+- [7 Incredible Illusions for Girls Who Want to Appear Slimmer](https://fashion.allwomenstalk.com/illusions-thatll-make-you-look-slimmer/)
+- [This Video Will Instantly Boost Your Body Confidence](https://inspiration.allwomenstalk.com/this-video-will-instantly-boost-your-body-confidence/)
+- [How to Use Natural Light for Women Who Need to Boost Their Energy Levels](https://health.allwomenstalk.com/how-to-use-natural-light-to-boost-your-energy-levels/)
+- [7 Tips That'll Help You Stop Body Shaming](https://weightloss.allwomenstalk.com/tips-thatll-help-you-stop-body-shaming/)
+- [How to Be Comfortable with Your Beauty as You Age](https://beauty.allwomenstalk.com/how-to-be-comfortable-with-your-beauty-as-you-age/)
+- [7 Tips for Making Your Underarms Presentable](https://beauty.allwomenstalk.com/tips-for-making-your-underarms-presentable/)
+- [How to Become a True Unicorn the DIY Way](https://diy.allwomenstalk.com/how-to-become-a-true-unicorn-the-diy-way/)
+- [How to Get Skin like These 11 Victoria's Secret Models](https://skincare.allwomenstalk.com/how-to-get-skin-like-a-victorias-secret-model/)
+- [How You Can Have a Healthier Body Image](https://inspiration.allwomenstalk.com/how-you-can-have-a-healthier-body-image/)
+- [You Won't Believe This Easy Trick to Gain Confidence](https://fashion.allwomenstalk.com/you-wont-believe-this-easy-trick-to-gain-confidence/)
+- [20 Fab Style Tips for plus Size Ladies](https://fashion.allwomenstalk.com/fab-style-tips-for-plus-size-ladies/)
+- [7 Tips for Full Figured Spring Fashion](https://fashion.allwomenstalk.com/tips-for-full-figured-spring-fashion/)
 
 ## Site Information
 

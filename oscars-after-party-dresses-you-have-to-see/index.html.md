@@ -1,9 +1,9 @@
 ---
 title: "11 Oscars after-Party Dresses You Have to See!"
-description: "Emma Stone; Rita Ora; Irina Shayk; Diane Kruger; Lupita Nyong'o"
+description: "We gasped and gaped at the best dressed celebrities at the Oscars 2015 red carpet and now it's time to take a look at some after-party dresses."
 url: "https://fashion.allwomenstalk.com/oscars-after-party-dresses-you-have-to-see/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
 # 11 Oscars after\-Party Dresses You Have to See!
@@ -81,17 +81,17 @@ So which ones did you love and which ones would you never wear?
 
 ## Related Posts
 
-- [kroes rocks](https://beauty.allwomenstalk.com/these-were-the-best-hair-and-makeup-looks-from-cannes-film-festival/)
-- [couple fashion editorial](https://celebs.allwomenstalk.com/are-these-the-most-stylish-couples-of-all-time/)
 - [araya couture studio photos](https://celebs.allwomenstalk.com/and-the-best-dressed-celebrities-at-the-cannes-film-festival-were/)
-- [teen choice 2015](https://celebs.allwomenstalk.com/the-red-carpet-at-the-teen-choice-awards/)
-- [pulitzer prize winners 2017](https://books.allwomenstalk.com/check-out-the-awesome-pulitzer-prize-winners-of/)
+- [kroes rocks](https://beauty.allwomenstalk.com/these-were-the-best-hair-and-makeup-looks-from-cannes-film-festival/)
 - [best couples of hollywood](https://celebs.allwomenstalk.com/the-best-dressed-hollywood-couples/)
-- [drinking game with boyfriend](https://lifestyle.allwomenstalk.com/play-this-drinking-game-during-the-oscars/)
+- [teen choice 2015](https://celebs.allwomenstalk.com/the-red-carpet-at-the-teen-choice-awards/)
 - [jimmy fallon ellen lip sync](https://celebs.allwomenstalk.com/ellen-degeneres-vs-jimmy-fallon-who-won-their-lip-sync-battle/)
-- [blair red dress paris](https://movies.allwomenstalk.com/the-screens-best-dressed-students/)
+- [drinking game with boyfriend](https://lifestyle.allwomenstalk.com/play-this-drinking-game-during-the-oscars/)
+- [couple fashion editorial](https://celebs.allwomenstalk.com/are-these-the-most-stylish-couples-of-all-time/)
 - [pulitzer prize 2016](https://books.allwomenstalk.com/who-won-pulitzer-prizes-in/)
-- [5 Bridal Looks Right from the Golden Globes ...](https://wedding.allwomenstalk.com/5-bridal-looks-right-from-the-golden-globes/)
+- [blair red dress paris](https://movies.allwomenstalk.com/the-screens-best-dressed-students/)
+- [pulitzer prize winners 2017](https://books.allwomenstalk.com/check-out-the-awesome-pulitzer-prize-winners-of/)
+- [5 Bridal Looks Right from the Golden Globes](https://wedding.allwomenstalk.com/5-bridal-looks-right-from-the-golden-globes/)
 - [Oscars 2008 - Best Dressed](https://allwomenstalk.com/oscars-best-dressed/)
 
 ## Site Information

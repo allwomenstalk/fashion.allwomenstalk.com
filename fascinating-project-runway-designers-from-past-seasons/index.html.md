@@ -1,12 +1,12 @@
 ---
-title: "7 Fascinating Project Runway Designers from past Seasons ..."
-description: "Christian Siriano – Season 4, Winner; Austin Scarlett – Season 1, 4th Place; Mondo Guerra – Season 8, Runner-up; Chris March – Season 4, 4th Place"
+title: "7 Fascinating Project Runway Designers from past Seasons"
+description: "Project Runway designers are colorful characters, with equally colorful names like Casanova, Sweet P, and Peach."
 url: "https://fashion.allwomenstalk.com/fascinating-project-runway-designers-from-past-seasons/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Fascinating Project Runway Designers from past Seasons ...
+# 7 Fascinating Project Runway Designers from past Seasons
 
 Project Runway designers are colorful characters, with equally colorful names like Casanova, Sweet P, and Peach. We’re invited to view meltdowns and bickering, as well as stunning announcements, like the one from Mondo Guerra in season 8, that he's HIV positive. They’re unforgettable, like Andy South, who came back for All Stars, season 3, as a woman named Nong Ariyaphon Southiphong, designing under the Andy South label. Can’t quite figure that out, but hey, it’s why the Project Runway designers are fascinating people!
 
@@ -56,18 +56,18 @@ After twelve seasons of Project Runway, I am still as excited to watch season th
 
 ## Related Posts
 
-- [lucy hale style](https://celebs.allwomenstalk.com/fantastic-street-style-looks-from-lucy-hale/)
-- [adrienne bailon 2000s fashion](https://streetstyle.allwomenstalk.com/adorable-street-style-looks-from-adrienne-bailon/)
-- [princess diana green dress](https://fashion.allwomenstalk.com/of-princess-dianas-best-looks-that-we-cant-get-over/)
+- [mary kate olsen street style](https://celebs.allwomenstalk.com/lovely-street-style-looks-from-ashley-olsen-to-recreate/)
+- [naya fashion](https://celebs.allwomenstalk.com/delightful-street-style-looks-from-naya-rivera/)
 - [kourtney kardashian favorite color](https://celebs.allwomenstalk.com/delightful-street-style-looks-from-kourtney-kardashian/)
+- [fabio project runway](https://celebs.allwomenstalk.com/hottest-male-designers-on-project-runway/)
+- [lucy hale style](https://celebs.allwomenstalk.com/fantastic-street-style-looks-from-lucy-hale/)
 - [whitney port skincare](https://celebs.allwomenstalk.com/great-street-style-looks-from-whitney-port/)
 - [kelly rowland's styles](https://streetstyle.allwomenstalk.com/lovely-street-style-looks-from-kelly-rowland/)
-- [naya fashion](https://celebs.allwomenstalk.com/delightful-street-style-looks-from-naya-rivera/)
+- [princess diana green dress](https://fashion.allwomenstalk.com/of-princess-dianas-best-looks-that-we-cant-get-over/)
+- [adrienne bailon 2000s fashion](https://streetstyle.allwomenstalk.com/adorable-street-style-looks-from-adrienne-bailon/)
 - [brandy melville entrance](https://fashion.allwomenstalk.com/brandy-melville-looks-for-fashion-inspiration/)
-- [fabio project runway](https://celebs.allwomenstalk.com/hottest-male-designers-on-project-runway/)
-- [mary kate olsen street style](https://celebs.allwomenstalk.com/lovely-street-style-looks-from-ashley-olsen-to-recreate/)
-- [8 Fabulous Celebrity Designers ...](https://allwomenstalk.com/8-fabulous-celebrity-designers/)
-- [7 of My Favorite Designers from Fall Fashion in Pa...](https://allwomenstalk.com/7-of-my-favorite-designers-from-fall-fashion-in-paris/)
+- [8 Fabulous Celebrity Designers](https://allwomenstalk.com/8-fabulous-celebrity-designers/)
+- [7 of My Favorite Designers from Fall Fashion in Paris](https://allwomenstalk.com/7-of-my-favorite-designers-from-fall-fashion-in-paris/)
 
 ## Site Information
 

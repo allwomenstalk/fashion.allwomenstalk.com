@@ -1,12 +1,12 @@
 ---
-title: "These Classic TV Icons Will Influence Your Holiday Style ..."
-description: "Olivia Pope; Mindy Lahiri; Mary Richards; Rachel Green; Blair Waldorf"
+title: "These Classic TV Icons Will Influence Your Holiday Style"
+description: "We all have our favorite TV style icons, but when it comes to holiday style, things get a little trickier."
 url: "https://fashion.allwomenstalk.com/these-classic-tv-icons-will-influence-your-holiday-style/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# These Classic TV Icons Will Influence Your Holiday Style ...
+# These Classic TV Icons Will Influence Your Holiday Style
 
 We all have our favorite TV style icons, but when it comes to holiday style, things get a little trickier. They can inspire us still, but you’re probably on the hunt for new style icons around this time of the year as well. I don’t know about you, but my style icons completely change around the holiday season. If you’re looking for holiday style inspiration, look no further than this list of classic TV style icons. Some are from decades ago, others are still on your TV every Thursday night, and multiple people have even played some of these characters! If you’re having trouble coming up with style ideas this holiday season, these amazing TV characters will definitely inspire your winter wardrobe!
 
@@ -56,18 +56,18 @@ Who’s your favorite character on this list? Are you inspired by any of the cha
 
 ## Related Posts
 
-- [french beauties](https://fashion.allwomenstalk.com/fashion-tips-inspired-by-french-beauties/)
-- [celebrities who are fashion designers](https://fashion.allwomenstalk.com/celebs-that-double-as-insanely-talented-fashion-designers/)
-- [sleek outfit](https://fashion.allwomenstalk.com/sleek-black-outfits-inspired-by-the-kardashians/)
-- [jobs related to modeling](https://fashion.allwomenstalk.com/awesome-fashion-careers-that-dont-require-modeling/)
-- [hijab high fashion](https://fashion.allwomenstalk.com/high-fashion-hijab-styles-that-are-beyond-fashionable/)
-- [taylor swift 1989 outfits](https://celebs.allwomenstalk.com/see-taylor-swifts-best-outfits-from-over-this-past-year/)
-- [kate middleton makeup tutorial](https://celebs.allwomenstalk.com/you-must-see-these-kate-middletons-best-looks-from-last-year/)
-- [marquita pring height, weight](https://fashion.allwomenstalk.com/these-breathtaking-models-are-changing-the-face-of-fashion/)
 - [kendall jenner best looks](https://celebs.allwomenstalk.com/a-look-at-kendall-jenners-best-outfits-of/)
+- [taylor swift 1989 outfits](https://celebs.allwomenstalk.com/see-taylor-swifts-best-outfits-from-over-this-past-year/)
+- [french beauties](https://fashion.allwomenstalk.com/fashion-tips-inspired-by-french-beauties/)
+- [sleek outfit](https://fashion.allwomenstalk.com/sleek-black-outfits-inspired-by-the-kardashians/)
+- [kate middleton makeup tutorial](https://celebs.allwomenstalk.com/you-must-see-these-kate-middletons-best-looks-from-last-year/)
+- [jobs related to modeling](https://fashion.allwomenstalk.com/awesome-fashion-careers-that-dont-require-modeling/)
+- [celebrities who are fashion designers](https://fashion.allwomenstalk.com/celebs-that-double-as-insanely-talented-fashion-designers/)
 - [taylor swift fashion line](https://celebs.allwomenstalk.com/fab-photos-of-taylor-swifts-new-clothing-line/)
-- [Top 20 Movie Fashion Icons ...](https://allwomenstalk.com/top-20-movie-fashion-icons/)
-- [10 of My Favorite Celebrity Style Icons ...](https://allwomenstalk.com/10-of-my-favorite-celebrity-style-icons/)
+- [marquita pring height, weight](https://fashion.allwomenstalk.com/these-breathtaking-models-are-changing-the-face-of-fashion/)
+- [hijab high fashion](https://fashion.allwomenstalk.com/high-fashion-hijab-styles-that-are-beyond-fashionable/)
+- [Top 20 Movie Fashion Icons](https://allwomenstalk.com/top-20-movie-fashion-icons/)
+- [10 of My Favorite Celebrity Style Icons](https://allwomenstalk.com/10-of-my-favorite-celebrity-style-icons/)
 
 ## Site Information
 

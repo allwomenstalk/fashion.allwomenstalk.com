@@ -1,9 +1,9 @@
 ---
 title: "IBFA Awards 2025 Celebrated Global Talent in Beauty and Fashion during New York Fashion Week!"
-description: "Arailym Kaldarbek; Aisha Suramaeva; Dauriya Beissekova; Alsu Sharafutdinova; Roksolana Trach"
+description: "New York, February 8, 2025 – A spectacular evening unfolded during New York Fashion Week as industry leaders, innovators, and rising stars gathered for…"
 url: "https://fashion.allwomenstalk.com/ibfa-awards-2025-nyfw/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2025-02-13"
 ---
 
 # IBFA Awards 2025 Celebrated Global Talent in Beauty and Fashion during New York Fashion Week!
@@ -106,7 +106,7 @@ Best International Braid Hair Stylist
 
 ![](https://img.allw.mn/18eeca73e8c0d4b6a026c74f63c613_2599x3164.jpg)
 
-Best International Beauty, Fashion & Lifestyle Magazine - co-founder and Chief Editor at [ALLWOMENSTALK.com](http://allwomenstalk.com/).
+Best International Beauty, Fashion & Lifestyle Magazine - co-founder and Chief Editor at [ALLWOMENSTALK.com](https://allwomenstalk.com/).
 
 ## 14. Irina Arefeva
 

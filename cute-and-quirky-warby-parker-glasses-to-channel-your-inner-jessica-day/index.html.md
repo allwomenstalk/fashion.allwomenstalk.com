@@ -1,12 +1,12 @@
 ---
-title: "7 Cute and Quirky Warby Parker Glasses to Channel Your Inner Jessica Day ..."
-description: "Winston; Begley; Sloan; Downing; Bensen"
+title: "7 Cute and Quirky Warby Parker Glasses to Channel Your Inner Jessica Day"
+description: "Warby Parker Glasses are the perfect way to get a Jessica Day inspired look!"
 url: "https://fashion.allwomenstalk.com/cute-and-quirky-warby-parker-glasses-to-channel-your-inner-jessica-day/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Cute and Quirky Warby Parker Glasses to Channel Your Inner Jessica Day ...
+# 7 Cute and Quirky Warby Parker Glasses to Channel Your Inner Jessica Day
 
 Warby Parker Glasses are the perfect way to get a Jessica Day inspired look! If you don't know who Jessica Day is, she is Zooey Deschanel's character on the TV show New Girl. She is always wearing a cute pair of eye glasses and it has made me want to get in on the trend! She seems to wear a new pair of glasses every episode and these 7 Warby Parker's are similar to my favorites from the show! You can order all of the frames featured here at [warbyparker.com](http://www.warbyparker.com?ref=allwomenstalk.com).
 
@@ -56,18 +56,18 @@ Warby Parker Glasses are perfect for channeling your inner Jessica Day. You can 
 
 ## Related Posts
 
-- [watch the fashionistas](https://jewelry.allwomenstalk.com/wonderful-watches-for-fashionistas-on-a-budget/)
-- [worthy watch](https://jewelry.allwomenstalk.com/splurge-worthy-beautiful-watches-to-flaunt-this-season/)
-- [do ear cuffs fall off easily](https://jewelry.allwomenstalk.com/dazzling-statement-ear-cuffs-to-shake-up-your-look-this-fall/)
-- [greatergoodnetwork](https://jewelry.allwomenstalk.com/of-our-favorite-accessories-that-benefit-causes-we-love/)
-- [how to wear knuckle rings](https://diy.allwomenstalk.com/diy-knuckle-rings-that-will-knock-your-socks-off/)
-- [barbed wire tattoo](https://lifestyle.allwomenstalk.com/very-feminine-spots-for-a-tattoo/)
-- [best music accessories](https://music.allwomenstalk.com/adorable-accessories-for-music-lovers/)
-- [handmade diy ear cuff](https://diy.allwomenstalk.com/chic-diy-ear-cuffs-for-a-unique-and-edgy-look/)
-- [lisa gosling jewellery](https://jewelry.allwomenstalk.com/super-quirky-earrings-you-have-to-see-to-believe/)
 - [kryptonite crystal meaning](https://lifestyle.allwomenstalk.com/beautiful-crystals-and-their-healing-properties/)
-- [8 Bold Sunglasses to Update Summer Look ...](https://fashion.allwomenstalk.com/bold-sunglasses-to-update-summer-look/)
-- [10 Fab and Fun DIY Sunnies ...](https://fashion.allwomenstalk.com/fab-and-fun-diy-sunnies/)
+- [handmade diy ear cuff](https://diy.allwomenstalk.com/chic-diy-ear-cuffs-for-a-unique-and-edgy-look/)
+- [do ear cuffs fall off easily](https://jewelry.allwomenstalk.com/dazzling-statement-ear-cuffs-to-shake-up-your-look-this-fall/)
+- [how to wear knuckle rings](https://diy.allwomenstalk.com/diy-knuckle-rings-that-will-knock-your-socks-off/)
+- [lisa gosling jewellery](https://jewelry.allwomenstalk.com/super-quirky-earrings-you-have-to-see-to-believe/)
+- [best music accessories](https://music.allwomenstalk.com/adorable-accessories-for-music-lovers/)
+- [worthy watch](https://jewelry.allwomenstalk.com/splurge-worthy-beautiful-watches-to-flaunt-this-season/)
+- [greatergoodnetwork](https://jewelry.allwomenstalk.com/of-our-favorite-accessories-that-benefit-causes-we-love/)
+- [barbed wire tattoo](https://lifestyle.allwomenstalk.com/very-feminine-spots-for-a-tattoo/)
+- [watch the fashionistas](https://jewelry.allwomenstalk.com/wonderful-watches-for-fashionistas-on-a-budget/)
+- [8 Bold Sunglasses to Update Summer Look](https://fashion.allwomenstalk.com/bold-sunglasses-to-update-summer-look/)
+- [10 Fab and Fun DIY Sunnies](https://fashion.allwomenstalk.com/fab-and-fun-diy-sunnies/)
 
 ## Site Information
 

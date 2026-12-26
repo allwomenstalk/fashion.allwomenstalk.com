@@ -1,12 +1,12 @@
 ---
-title: "7 Monochrome Investment Pieces for a/W ..."
-description: "ACNE Pistol Short Ankle Boots; Preen by Thornton Bregazzi Aiden Printed Pencil Skirt; Maison Martin Margiela Black Open-Knit Sweater"
+title: "7 Monochrome Investment Pieces for a/W"
+description: "Monochrome is huge this winter!"
 url: "https://fashion.allwomenstalk.com/monochrome-investment-pieces-for-aw/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Monochrome Investment Pieces for a/W ...
+# 7 Monochrome Investment Pieces for a/W
 
 Monochrome is huge this winter! The best part about this trend is that it's easy to rock with some timeless pieces like these picks by guest contributor Rosella Pollard.
 
@@ -52,18 +52,18 @@ What’s not to love about a statement t-shirt which acknowledges the collegiate
 
 ## Related Posts
 
-- [7 Adorably Stylish Mohair Fluffs to Shop for This ...](https://fashion.allwomenstalk.com/adorably-stylish-mohair-fluffs-to-shop-for-this-season/)
-- [8 Perfect Denim Shades for Autumn ...](https://fashion.allwomenstalk.com/perfect-denim-shades-for-autumn/)
+- [7 Adorable Pieces to Add to Your Fall Wardrobe](https://fashion.allwomenstalk.com/adorable-pieces-to-add-to-your-fall-wardrobe/)
 - [steampunk inspiration](https://fashion.allwomenstalk.com/lovely-steampunk-inspired-accessories-for-fall/)
-- [9 Fashionable Woolly Accessories to Keep You Warm ...](https://fashion.allwomenstalk.com/fashionable-woolly-accessories-to-keep-you-warm-in-winter/)
-- [7 Winter Shades for 2013 to Add to Your Wardrobe ....](https://fashion.allwomenstalk.com/winter-shades-for-to-add-to-your-wardrobe/)
-- [7 Adorable Pieces to Add to Your Fall Wardrobe ...](https://fashion.allwomenstalk.com/adorable-pieces-to-add-to-your-fall-wardrobe/)
+- [8 Perfect Denim Shades for Autumn](https://fashion.allwomenstalk.com/perfect-denim-shades-for-autumn/)
+- [7 Winter Shades for 2013 to Add to Your Wardrobe](https://fashion.allwomenstalk.com/winter-shades-for-to-add-to-your-wardrobe/)
 - [patterned cardigans](https://fashion.allwomenstalk.com/exquisite-patterned-cardigans-you-will-love/)
-- [The 11 Best Cashmere Crewnecks ...](https://fashion.allwomenstalk.com/the-best-cashmere-crewnecks/)
-- [7 Versatile Knee-High Boots to Wear in Winter ...](https://shoes.allwomenstalk.com/versatile-knee-high-boots-to-wear-in-winter/)
-- [7 Gorgeous Mohair Pieces You'll Fall in Love with ...](https://fashion.allwomenstalk.com/gorgeous-mohair-pieces-youll-fall-in-love-with/)
-- [7 Scarf Styles for Fall ...](https://allwomenstalk.com/7-scarf-styles-for-fall/)
-- [7 Key Fashions for Spring ...](https://fashion.allwomenstalk.com/key-fashions-for-spring/)
+- [7 Versatile Knee-High Boots to Wear in Winter](https://shoes.allwomenstalk.com/versatile-knee-high-boots-to-wear-in-winter/)
+- [9 Fashionable Woolly Accessories to Keep You Warm in Winter](https://fashion.allwomenstalk.com/fashionable-woolly-accessories-to-keep-you-warm-in-winter/)
+- [7 Gorgeous Mohair Pieces You'll Fall in Love with](https://fashion.allwomenstalk.com/gorgeous-mohair-pieces-youll-fall-in-love-with/)
+- [7 Adorably Stylish Mohair Fluffs to Shop for This Season](https://fashion.allwomenstalk.com/adorably-stylish-mohair-fluffs-to-shop-for-this-season/)
+- [The 11 Best Cashmere Crewnecks](https://fashion.allwomenstalk.com/the-best-cashmere-crewnecks/)
+- [7 Scarf Styles for Fall](https://allwomenstalk.com/7-scarf-styles-for-fall/)
+- [7 Key Fashions for Spring](https://fashion.allwomenstalk.com/key-fashions-for-spring/)
 
 ## Site Information
 

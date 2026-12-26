@@ -1,12 +1,12 @@
 ---
-title: "8 Trends in Eyewear for Spring 2013 ..."
-description: "Round Frames; Cat Eye Frames; Mirrored Lenses; Oversized Frames; Decorated Frames"
+title: "8 Trends in Eyewear for Spring 2013"
+description: "There are many different trends in eyewear for spring 2013."
 url: "https://fashion.allwomenstalk.com/trends-in-eyewear-for-spring/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 8 Trends in Eyewear for Spring 2013 ...
+# 8 Trends in Eyewear for Spring 2013
 
 There are many different trends in eyewear for spring 2013. When the big designers showed off their collections at the spring fashion weeks, it wasn’t just clothing trends they were setting. Shoe trends, bag trends, beauty trends, and even eyewear trends were influenced during those fashion week shows! There were certain eyewear trends that were popular amongst the designers and will no doubt be popular among the public this season. Check out these trends in eyewear for spring 2013.
 
@@ -60,18 +60,18 @@ Show-stopping eyewear is where it’s at this spring. Instantly update your spri
 
 ## Related Posts
 
-- [emitaz height](https://fashion.allwomenstalk.com/denim-trends-to-try-right-now/)
-- [emitaz height](https://streetstyle.allwomenstalk.com/inspirational-street-style-ideas-for-spring/)
-- [paris riche stylo smoky endless](https://makeup.allwomenstalk.com/spring-makeup-trends/)
 - [spring 2013 fashion trends](https://shoes.allwomenstalk.com/shoe-trends-for-spring/)
+- [paris riche stylo smoky endless](https://makeup.allwomenstalk.com/spring-makeup-trends/)
+- [latest fashion blogs](https://fashion.allwomenstalk.com/trends-that-fashion-bloggers-love/)
+- [emitaz height](https://streetstyle.allwomenstalk.com/inspirational-street-style-ideas-for-spring/)
 - [fall 2013 trends](https://beauty.allwomenstalk.com/fierce-fall-beauty-trends/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/eyeglass-trends-for/)
-- [latest fashion blogs](https://fashion.allwomenstalk.com/trends-that-fashion-bloggers-love/)
 - [trends from the 50s](https://fashion.allwomenstalk.com/gorgeous-trends-from-the-50s-we-should-revisit/)
 - [beauty trends that guys love](https://fashion.allwomenstalk.com/beauty-and-style-trends-that-guys-hate/)
+- [emitaz height](https://fashion.allwomenstalk.com/denim-trends-to-try-right-now/)
 - [hollywood trends](https://fashion.allwomenstalk.com/fashion-trends-inspired-by-hollywood-to-try-this-fall/)
-- [8 Affordable Spring Trends ...](https://fashion.allwomenstalk.com/affordable-spring-trends/)
-- [8 Hot Trends for the Spring 2011 ...](https://fashion.allwomenstalk.com/hot-trends-for-the-spring/)
+- [8 Affordable Spring Trends](https://fashion.allwomenstalk.com/affordable-spring-trends/)
+- [8 Hot Trends for the Spring 2011](https://fashion.allwomenstalk.com/hot-trends-for-the-spring/)
 
 ## Site Information
 

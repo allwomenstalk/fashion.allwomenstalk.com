@@ -1,12 +1,12 @@
 ---
-title: "7 Clothing Items Every College Girl Wears to Class or so It Seems ..."
-description: "North Face Jacket; Uggs; Yoga Pants; Boot Socks; Burberry Scarf"
+title: "7 Clothing Items Every College Girl Wears to Class or so It Seems"
+description: "There are a handful of clothing items every college girl wears to class, or so it seems."
 url: "https://fashion.allwomenstalk.com/clothing-items-every-college-girl-wears-to-class-or-so-it-seems/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Clothing Items Every College Girl Wears to Class or so It Seems ...
+# 7 Clothing Items Every College Girl Wears to Class or so It Seems
 
 There are a handful of clothing items every college girl wears to class, or so it seems. I'm sure no matter where you go to school you've realized there are common trends in fashion amongst the students. This list may be a bit biased toward those of us that go to schools up north, but I’m sure some of these items are universal. So here is what every college girl wears to class, from a northerner’s perspective.
 
@@ -56,18 +56,18 @@ There are many fashion trends that come and go, but these are a few of the items
 
 ## Related Posts
 
+- [tropical outfits for school](https://fashion.allwomenstalk.com/palm-print-clothes-to-give-your-outfits-a-tropical-twist/)
+- [advantages of clothing](https://fashion.allwomenstalk.com/advantages-of-having-a-wardrobe-of-quality-rather-than-quantity/)
+- [independent designers online](https://fashion.allwomenstalk.com/online-shops-where-you-can-support-up-and-coming-designers/)
 - [best thrift stores vancouver](https://travel.allwomenstalk.com/local-boutiques-in-vancouver-b-c-that-youll-love-to-shop-at/)
+- [embroidered clothes](https://fashion.allwomenstalk.com/embroidered-clothes-to-give-your-outfits-boho-flair/)
+- [island vacation outfit ideas](https://fashion.allwomenstalk.com/wardrobe-staples-for-an-island-vacation/)
 - [holographic outfit ideas](https://fashion.allwomenstalk.com/holographic-pieces-to-add-to-your-wardrobe-this-spring/)
 - [modcloth clothing](https://fashion.allwomenstalk.com/nautical-inspired-clothing-from-mod-cloth/)
-- [independent designers online](https://fashion.allwomenstalk.com/online-shops-where-you-can-support-up-and-coming-designers/)
-- [advantages of clothing](https://fashion.allwomenstalk.com/advantages-of-having-a-wardrobe-of-quality-rather-than-quantity/)
-- [embroidered clothes](https://fashion.allwomenstalk.com/embroidered-clothes-to-give-your-outfits-boho-flair/)
 - [classic wardrobe items](https://fashion.allwomenstalk.com/classic-wardrobe-items-that-you-will-never-get-tired-of/)
-- [tropical outfits for school](https://fashion.allwomenstalk.com/palm-print-clothes-to-give-your-outfits-a-tropical-twist/)
 - [rose gold metallic top](https://fashion.allwomenstalk.com/metallic-tops-that-you-can-wear-with-your-everyday-outfits/)
-- [island vacation outfit ideas](https://fashion.allwomenstalk.com/wardrobe-staples-for-an-island-vacation/)
-- [7 Accessories to Spice up Your School Outfit ...](https://allwomenstalk.com/7-accessories-to-spice-up-your-school-outfit/)
-- [7 Shoes Every Girl Needs in Her Closet ...](https://shoes.allwomenstalk.com/shoes-every-girl-needs-in-her-closet/)
+- [7 Accessories to Spice up Your School Outfit](https://allwomenstalk.com/7-accessories-to-spice-up-your-school-outfit/)
+- [7 Shoes Every Girl Needs in Her Closet](https://shoes.allwomenstalk.com/shoes-every-girl-needs-in-her-closet/)
 
 ## Site Information
 

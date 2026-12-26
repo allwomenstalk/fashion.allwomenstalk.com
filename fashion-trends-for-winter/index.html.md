@@ -1,12 +1,12 @@
 ---
-title: "10 Fashion Trends for Winter 2011-2012 ..."
-description: "Feature Prints; Androgyny; Forties Glamour; Headline Hues; Mix’n’Match"
+title: "10 Fashion Trends for Winter 2011-2012"
+description: "Fashion Trends For Winter have been on my radar for a while now. This upcoming winter, there are a range of different fashion trends to choose from."
 url: "https://fashion.allwomenstalk.com/fashion-trends-for-winter/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Fashion Trends for Winter 2011\-2012 ...
+# 10 Fashion Trends for Winter 2011\-2012
 
 Fashion Trends For Winter have been on my radar for a while now. This upcoming winter, there are a range of different fashion trends to choose from. From sleek masculine silhouettes to mismatched outfits, there’s something to suit all tastes and style preferences. If you’re after new season wardrobe inspiration, take a look at a few fashion trends for winter 2011-2012 below.
 
@@ -64,22 +64,20 @@ Chokers are an easy way to update an outfit. This winter, chokers can range from
 
 These are just a few fashion trends that should get you thinking about your winter 2011-2012 wardrobes. While not all of these trends would be to everyone’s tastes, it’s still interesting to see what is out there in terms of winter fashion. What are your top fashion trends for winter 2011-2012?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/12723956)
-
 ## Related Posts
 
 - [trends 2012](https://fashion.allwomenstalk.com/of-the-biggest-fashion-trends-of/)
-- [dior runway makeup](https://allwomenstalk.com/best-beauty-trends-for-this-fallwinter-right-from-runaway-christian-dior/)
-- [hairstyles in the 2010s](https://allwomenstalk.com/hot-new-hair-style-trends-for/)
-- [alexandra neel shoes](https://allwomenstalk.com/summer-fashion-trends-shoes-fetish/)
 - [site:allwomenstalk.com](https://allwomenstalk.com/top-fashion-must-haves-of/)
-- [2011 clothing trends](https://allwomenstalk.com/fashion-fall-winter-trends/)
 - [2007 fashion trends](https://allwomenstalk.com/top-trends/)
 - [fashion trends in 2008](https://allwomenstalk.com/spring-summer-fashion-alert-most-fabulous-trends-of/)
-- [brands making a comeback](https://allwomenstalk.com/7-vintage-brands-making-a-comeback/)
+- [alexandra neel shoes](https://allwomenstalk.com/summer-fashion-trends-shoes-fetish/)
 - [the hottest accessory](https://allwomenstalk.com/summer-fashion-trends-hottest-accessories-to-blow-you-away/)
-- [8 Hair Trends for the Fall 2011 ...](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
-- [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
+- [dior runway makeup](https://allwomenstalk.com/best-beauty-trends-for-this-fallwinter-right-from-runaway-christian-dior/)
+- [2011 clothing trends](https://allwomenstalk.com/fashion-fall-winter-trends/)
+- [hairstyles in the 2010s](https://allwomenstalk.com/hot-new-hair-style-trends-for/)
+- [brands making a comeback](https://allwomenstalk.com/7-vintage-brands-making-a-comeback/)
+- [8 Hair Trends for the Fall 2011](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
+- [Fall Fashion Trends](https://allwomenstalk.com/fall-fashion-trends/)
 
 ## Site Information
 

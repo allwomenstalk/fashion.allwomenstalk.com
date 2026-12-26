@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome British Brands from High Street to High Fashion ..."
-description: "Pepe Jeans; Vivienne Westwood; Burberry; Karen Millen; Ted Baker"
+title: "7 Awesome British Brands from High Street to High Fashion"
+description: "Even though the Great Britain isn't as well known as some of the other European countries like Italy or France for fashion, there are some pretty awesome…"
 url: "https://fashion.allwomenstalk.com/awesome-british-brands-from-high-street-to-high-fashion/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awesome British Brands from High Street to High Fashion ...
+# 7 Awesome British Brands from High Street to High Fashion
 
 Even though the Great Britain isn't as well known as some of the other European countries like Italy or France for fashion, there are some pretty awesome British brands out there. From high street to high fashion, there's bound to be some awesome British brands that you'll fall in love with. I have my personal favorites that just make me love the UK so much more.
 
@@ -56,18 +56,18 @@ Fashion is not all about what's in this season or what's not, it's about who you
 
 ## Related Posts
 
-- [need a new wardrobe](https://fashion.allwomenstalk.com/times-when-you-need-a-new-wardrobe/)
-- [7 Pieces from Forever 21 That You Wouldn't Believe...](https://fashion.allwomenstalk.com/pieces-from-forever-21-that-you-wouldnt-believe-are-from-there/)
-- [7 Hollywood Clutches That Will Vamp up Your Outfit...](https://bags.allwomenstalk.com/hollywood-clutches-that-will-vamp-up-your-outfit/)
-- [7 Accessories All Women Should Have ...](https://fashion.allwomenstalk.com/accessories-all-women-should-have/)
-- [7 Easy to Create Looks That Every Girl Can Rock on...](https://fashion.allwomenstalk.com/easy-to-create-looks-that-every-girl-can-rock-on-a-lazy-day/)
-- [7 Rebecca Minkoff Pieces You Need to Check out ...](https://fashion.allwomenstalk.com/rebecca-minkoff-pieces-you-need-to-check-out/)
-- [7 Chic Sweatshirts That Will Keep You Lounging in ...](https://fashion.allwomenstalk.com/chic-sweatshirts-that-will-keep-you-lounging-in-style/)
-- [7 Go to Pieces You Need in Your Wardrobe for 2014 ...](https://fashion.allwomenstalk.com/go-to-pieces-you-need-in-your-wardrobe-for/)
+- [7 Timeless Looks Every Woman Should Own](https://fashion.allwomenstalk.com/timeless-looks-every-woman-should-own/)
 - [comfy pajamas](https://fashion.allwomenstalk.com/comfy-pajamas-to-lounge-around-in/)
-- [7 Timeless Looks Every Woman Should Own ...](https://fashion.allwomenstalk.com/timeless-looks-every-woman-should-own/)
-- [9 Topshop Fabulous Finds ...](https://fashion.allwomenstalk.com/9-topshop-fabulous-finds/)
-- [8 Fab Online Fashion Stores ...](https://fashion.allwomenstalk.com/fab-online-fashion-stores/)
+- [7 Accessories All Women Should Have](https://fashion.allwomenstalk.com/accessories-all-women-should-have/)
+- [7 Chic Sweatshirts That Will Keep You Lounging in Style](https://fashion.allwomenstalk.com/chic-sweatshirts-that-will-keep-you-lounging-in-style/)
+- [7 Easy to Create Looks That Every Girl Can Rock on a Lazy Day](https://fashion.allwomenstalk.com/easy-to-create-looks-that-every-girl-can-rock-on-a-lazy-day/)
+- [need a new wardrobe](https://fashion.allwomenstalk.com/times-when-you-need-a-new-wardrobe/)
+- [7 Pieces from Forever 21 That You Wouldn't Believe Are from There](https://fashion.allwomenstalk.com/pieces-from-forever-21-that-you-wouldnt-believe-are-from-there/)
+- [7 Go to Pieces You Need in Your Wardrobe for 2014](https://fashion.allwomenstalk.com/go-to-pieces-you-need-in-your-wardrobe-for/)
+- [7 Rebecca Minkoff Pieces You Need to Check out](https://fashion.allwomenstalk.com/rebecca-minkoff-pieces-you-need-to-check-out/)
+- [7 Hollywood Clutches That Will Vamp up Your Outfit](https://bags.allwomenstalk.com/hollywood-clutches-that-will-vamp-up-your-outfit/)
+- [9 Topshop Fabulous Finds](https://fashion.allwomenstalk.com/9-topshop-fabulous-finds/)
+- [8 Fab Online Fashion Stores](https://fashion.allwomenstalk.com/fab-online-fashion-stores/)
 
 ## Site Information
 

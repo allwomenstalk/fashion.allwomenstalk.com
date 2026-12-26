@@ -1,12 +1,12 @@
 ---
-title: "8 Screen Sirens to Take Wardrobe Inspiration from ..."
-description: "Audrey Hepburn; Grace Kelly; Marilyn Monroe; Katharine Hepburn; Ava Gardner"
+title: "8 Screen Sirens to Take Wardrobe Inspiration from"
+description: "Celebrity Fashion has always been a major influencer is fashion trends. The latest celebrity fashion has a direct impact on what many of us wear."
 url: "https://fashion.allwomenstalk.com/screen-sirens-to-take-wardrobe-inspiration-from/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Screen Sirens to Take Wardrobe Inspiration from ...
+# 8 Screen Sirens to Take Wardrobe Inspiration from
 
 Celebrity Fashion has always been a major influencer is fashion trends. The latest celebrity fashion has a direct impact on what many of us wear. While current trends seem to come and go more quickly than ever before, why not look to the screen sirens of the past for your next dose of celebrity fashion? Below are just some notable starlets who helped influence celebrity fashion of the past.
 
@@ -44,22 +44,20 @@ Clara Bow was the original ‘It Girl’. She rose to fame in the 1920s for her 
 
 These are just a few influential players on the celebrity fashion scene. Their fashion sense was well noted at the time, and still has influence over current trends today. Would you take celebrity fashion tips from these screen sirens?
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/66357794479140720/)
-
 ## Related Posts
 
-- [Runway Beauty: Lacoste ...](https://allwomenstalk.com/runway-beauty-lacoste/)
-- [Fall 07 Fashion Week - NYC](https://allwomenstalk.com/fall-07-fashion-week-nyc/)
-- [Runway Beauty: BCBG ...](https://allwomenstalk.com/runway-beauty-bcbg/)
-- [dresser fashion](https://allwomenstalk.com/fashion-week-101-what-does-a-dresser-do/)
 - [celeb style guide](https://fashion.allwomenstalk.com/celeb-looks-to-copy-style-for-cheap-statement-pieces-and-more/)
-- [dress like a celebrity day](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
-- [7 Outrageously Beautiful DIY Fashion Videos You Mu...](https://fashion.allwomenstalk.com/outrageously-beautiful-diy-fashion-videos-you-must-see/)
-- [Dress like a Celeb for Less - Nicole Again](https://allwomenstalk.com/dress-like-a-celeb-for-less-nicole-again/)
-- [Nanette Lepore's Nautical Collection Hits My-Wardr...](https://allwomenstalk.com/nanette-lepores-nautical-collection-hits-my-wardrobecom/)
+- [7 Outrageously Beautiful DIY Fashion Videos You Must See](https://fashion.allwomenstalk.com/outrageously-beautiful-diy-fashion-videos-you-must-see/)
 - [most influential designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
-- [8 Sexy & Chic Halloween Costumes ...](https://lifestyle.allwomenstalk.com/sexy-chic-halloween-costumes/)
-- [8 Stylish One-Piece Swimsuits ...](https://fashion.allwomenstalk.com/stylish-one-piece-swimsuits/)
+- [dress like a celebrity day](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
+- [dresser fashion](https://allwomenstalk.com/fashion-week-101-what-does-a-dresser-do/)
+- [Nanette Lepore's Nautical Collection Hits My-Wardrobe.com](https://allwomenstalk.com/nanette-lepores-nautical-collection-hits-my-wardrobecom/)
+- [Runway Beauty: Lacoste](https://allwomenstalk.com/runway-beauty-lacoste/)
+- [Fall 07 Fashion Week - NYC](https://allwomenstalk.com/fall-07-fashion-week-nyc/)
+- [Dress like a Celeb for Less - Nicole Again](https://allwomenstalk.com/dress-like-a-celeb-for-less-nicole-again/)
+- [Runway Beauty: BCBG](https://allwomenstalk.com/runway-beauty-bcbg/)
+- [8 Sexy & Chic Halloween Costumes](https://lifestyle.allwomenstalk.com/sexy-chic-halloween-costumes/)
+- [8 Stylish One-Piece Swimsuits](https://fashion.allwomenstalk.com/stylish-one-piece-swimsuits/)
 
 ## Site Information
 

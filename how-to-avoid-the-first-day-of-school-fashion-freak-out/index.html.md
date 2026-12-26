@@ -1,12 +1,12 @@
 ---
-title: "How to Avoid the First Day of School Fashion Freak out ..."
-description: "Pick a Few Outfits in Advance; Try Them on Beforehand; Know What Looks Good on You; If You’re Getting Your Picture Taken, Make Sure It Photographs Well"
+title: "How to Avoid the First Day of School Fashion Freak out"
+description: "Going to Catholic schools for nearly all of my life, I never knew how lucky I was not to have to deal with the first day of school fashion freak out."
 url: "https://fashion.allwomenstalk.com/how-to-avoid-the-first-day-of-school-fashion-freak-out/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Avoid the First Day of School Fashion Freak out ...
+# How to Avoid the First Day of School Fashion Freak out
 
 Going to Catholic schools for nearly all of my life, I never knew how lucky I was not to have to deal with the first day of school fashion freak out. However, when I got to high school, the first day often became a “casual dress” day, and I learned all too well just how stressful picking out a cute outfit. If you’re used to the first day of school fashion freak out and want to avoid it this year, here are some tips to do just that!
 
@@ -42,18 +42,18 @@ What are your tips for first day of school fashion? Have you had your first day 
 
 ## Related Posts
 
-- [simple black swan makeup](https://makeup.allwomenstalk.com/how-to-wear-the-graphic-liner-trend-this-fall-in-photos/)
-- [hottest yoga pants poses](https://fashion.allwomenstalk.com/the-best-ways-to-rock-your-yoga-pants/)
 - [what color goes with leopard print](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-leopard-with-plaid/)
 - [maxi skirt styled](https://fashion.allwomenstalk.com/heres-ways-to-wear-a-maxi-skirt-for-the-most-adorable-outfits-ever/)
-- [layered fall outfits](https://streetstyle.allwomenstalk.com/street-style-ways-to-layer-for-fall/)
-- [turtleneck street style](https://streetstyle.allwomenstalk.com/street-style-ways-to-wear-a-turtleneck/)
-- [sweater with yoga pants](https://fashion.allwomenstalk.com/ways-to-wear-yoga-pants-in-the-office/)
-- [outfits with white overalls](https://streetstyle.allwomenstalk.com/street-style-ways-to-wear-overalls-in-fall/)
 - [a touch of country class](https://fashion.allwomenstalk.com/heres-how-to-add-a-touch-of-country-to-your-street-style-in-photos/)
+- [hottest yoga pants poses](https://fashion.allwomenstalk.com/the-best-ways-to-rock-your-yoga-pants/)
+- [turtleneck street style](https://streetstyle.allwomenstalk.com/street-style-ways-to-wear-a-turtleneck/)
 - [emma stone casual style](https://celebs.allwomenstalk.com/ways-to-steal-the-style-of-emma-stone/)
-- [7 Must Know Fashion Tips ...](https://allwomenstalk.com/7-must-know-fashion-tips/)
-- [7 Quick Fixes for Fashion Emergencies ...](https://allwomenstalk.com/7-quick-fixes-for-fashion-emergencies/)
+- [layered fall outfits](https://streetstyle.allwomenstalk.com/street-style-ways-to-layer-for-fall/)
+- [outfits with white overalls](https://streetstyle.allwomenstalk.com/street-style-ways-to-wear-overalls-in-fall/)
+- [sweater with yoga pants](https://fashion.allwomenstalk.com/ways-to-wear-yoga-pants-in-the-office/)
+- [simple black swan makeup](https://makeup.allwomenstalk.com/how-to-wear-the-graphic-liner-trend-this-fall-in-photos/)
+- [7 Must Know Fashion Tips](https://allwomenstalk.com/7-must-know-fashion-tips/)
+- [7 Quick Fixes for Fashion Emergencies](https://allwomenstalk.com/7-quick-fixes-for-fashion-emergencies/)
 
 ## Site Information
 

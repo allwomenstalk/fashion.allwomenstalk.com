@@ -1,12 +1,12 @@
 ---
-title: "8 Things Not to Wear in Public ..."
-description: "Underwear; Bikinis; Bra Straps; Ultra-Tight Leggings; Too Much Cleavage"
+title: "8 Things Not to Wear in Public"
+description: "Unsuitable clothing worn in public seems to be on the rise."
 url: "https://fashion.allwomenstalk.com/things-not-to-wear-in-public/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Things Not to Wear in Public ...
+# 8 Things Not to Wear in Public
 
 Unsuitable clothing worn in public seems to be on the rise. Now, as they say, it´s a free country, but it would be nice if people gave a little thought as to the sights they inflict on other people! Some garments don´t flatter the wearer, and are just wrong. Haven´t we all looked at someone and wondered if they own a mirror? Bitchy, maybe, but unsuitable clothing does tend to rather jump out at you. Here are some things not to wear in public …
 
@@ -44,22 +44,20 @@ Of all the things not to wear in public, your birthday suit is without a doubt t
 
 We´re all free to wear what we want, but there are some things not to wear in public, as a courtesy to other people! Okay, this article is meant to be tongue-in-cheek (mostly), but sometimes we all cringe at what we see people wearing. What is the most unsuitable clothing you have ever seen in public – or do you believe that people should wear whatever they want?
 
-Top Image Source: _blogspot.in_
-
 ## Related Posts
 
-- [good things to tweet](https://lifestyle.allwomenstalk.com/things-not-to-tweet-about/)
-- [why dont jobs hire me](https://money.allwomenstalk.com/things-that-shout-dont-hire-me/)
-- [things not to tolerate in a relationship](https://love.allwomenstalk.com/things-you-should-never-tolerate-in-a-relationship/)
+- [giving ultimatums](https://love.allwomenstalk.com/ultimatums-you-should-never-give-in-a-relationship/)
 - [awkward questions to ask someone](https://lifestyle.allwomenstalk.com/awkward-questions-not-to-ask-people/)
+- [things not to tolerate in a relationship](https://love.allwomenstalk.com/things-you-should-never-tolerate-in-a-relationship/)
+- [why dont jobs hire me](https://money.allwomenstalk.com/things-that-shout-dont-hire-me/)
+- [good things to tweet](https://lifestyle.allwomenstalk.com/things-not-to-tweet-about/)
 - [things not to say on a date](https://love.allwomenstalk.com/things-to-never-say-on-a-first-date/)
+- [things to keep in wallet](https://money.allwomenstalk.com/things-never-to-keep-in-your-wallet/)
 - [things flight attendants hate](https://travel.allwomenstalk.com/things-that-piss-off-your-flight-attendant/)
 - [missy dyes her hair](https://hair.allwomenstalk.com/hair-faux-pas-you-shouldnt-allow-yourself-to-do/)
-- [giving ultimatums](https://love.allwomenstalk.com/ultimatums-you-should-never-give-in-a-relationship/)
-- [things to keep in wallet](https://money.allwomenstalk.com/things-never-to-keep-in-your-wallet/)
 - [old wives tale warts](https://lifestyle.allwomenstalk.com/old-wives-tales-you-dont-want-to-be-taking-seriously/)
-- [8 Fashion Faux Pas ...](https://allwomenstalk.com/8-fashion-faux-pas/)
-- [7 Things NOT to Pack in Your Carry-on ...](https://allwomenstalk.com/7-things-not-to-pack-in-your-carry-on/)
+- [8 Fashion Faux Pas](https://allwomenstalk.com/8-fashion-faux-pas/)
+- [7 Things NOT to Pack in Your Carry-on](https://allwomenstalk.com/7-things-not-to-pack-in-your-carry-on/)
 
 ## Site Information
 

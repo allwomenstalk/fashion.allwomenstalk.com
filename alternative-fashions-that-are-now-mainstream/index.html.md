@@ -1,12 +1,12 @@
 ---
-title: "8 Alternative Fashions That Are Now Mainstream ..."
-description: "Dr. Martens; Creepers; Studding; Leather; Colourful Hair"
+title: "8 Alternative Fashions That Are Now Mainstream"
+description: "Alternative fashions are a funny thing."
 url: "https://fashion.allwomenstalk.com/alternative-fashions-that-are-now-mainstream/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Alternative Fashions That Are Now Mainstream ...
+# 8 Alternative Fashions That Are Now Mainstream
 
 Alternative fashions are a funny thing. By the time most of us hear of an ‘alternative’ fashion, it’s usually already made its transition into the mainstream. For a while, things like tattoos and piercings weren’t generally accepted in popular culture and held negative connotations, but now they’re much more commonplace. Take a look at a few alt fashion trends that are now being embraced by mainstream fashion.
 
@@ -60,22 +60,20 @@ This isn’t so much an alternative fashion, since people have been making their
 
 Sometimes it’s hard to pinpoint what exactly counts as alternative fashion. These are just a few fashions from counter-culture that have made their way into mainstream trends. Can you think of any other alternative fashions that are now generally accepted in mainstream fashion?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/27620983)
-
 ## Related Posts
 
-- [fashion trend 2013](https://fashion.allwomenstalk.com/accessories-trends-to-try-out/)
 - [2012 hair trends](https://hair.allwomenstalk.com/radical-trendy-hair-style-changes-to-consider-in/)
 - [trending fashion for teenagers](https://fashion.allwomenstalk.com/fall-fashion-trends-for-teenagers/)
-- [holiday outfit trends](https://fashion.allwomenstalk.com/on-trend-outfit-ideas-for-the-holidays/)
-- [winter fashion 2013](https://fashion.allwomenstalk.com/fashionable-colors-for-winter/)
-- [fall clothing trends women](https://fashion.allwomenstalk.com/fall-fashion-trends-for-short-women/)
-- [man repelling](https://fashion.allwomenstalk.com/man-repelling-fashion-trends/)
 - [fashion trends of 2013](https://fashion.allwomenstalk.com/top-fashion-trends-for-spring/)
+- [fall clothing trends women](https://fashion.allwomenstalk.com/fall-fashion-trends-for-short-women/)
 - [fall floral prints](https://fashion.allwomenstalk.com/trendy-floral-print-pieces-for-fall/)
 - [fall color eyeshadow](https://makeup.allwomenstalk.com/trendy-eyeshadow-colors-to-try-for-fall/)
-- [8 Best Fashion Tips of All Time ...](https://fashion.allwomenstalk.com/best-fashion-tips-of-all-time/)
-- [8 Inspiring Street Fashion Looks ...](https://fashion.allwomenstalk.com/inspiring-street-fashion-looks/)
+- [fashion trend 2013](https://fashion.allwomenstalk.com/accessories-trends-to-try-out/)
+- [man repelling](https://fashion.allwomenstalk.com/man-repelling-fashion-trends/)
+- [holiday outfit trends](https://fashion.allwomenstalk.com/on-trend-outfit-ideas-for-the-holidays/)
+- [winter fashion 2013](https://fashion.allwomenstalk.com/fashionable-colors-for-winter/)
+- [8 Best Fashion Tips of All Time](https://fashion.allwomenstalk.com/best-fashion-tips-of-all-time/)
+- [8 Inspiring Street Fashion Looks](https://fashion.allwomenstalk.com/inspiring-street-fashion-looks/)
 
 ## Site Information
 

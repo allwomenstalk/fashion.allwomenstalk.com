@@ -1,12 +1,12 @@
 ---
-title: "Top 10 Fashion Videos of All Time ..."
-description: "CK One; Lanvin Fall Winter 2011 – 2012 Ad Campaign; Chanel No. 5 with Nicole Kidman; Miss Dior Cherie Commercial; Prada Presents «a Therapy»"
+title: "Top 10 Fashion Videos of All Time"
+description: "The latest trend and craze from your favourite designers and brands are hitting the webosphere in the form of the fashion video."
 url: "https://fashion.allwomenstalk.com/top-fashion-videos-of-all-time/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# Top 10 Fashion Videos of All Time ...
+# Top 10 Fashion Videos of All Time
 
 The latest trend and craze from your favourite designers and brands are hitting the webosphere in the form of the fashion video. Whether it’s an ad campaign or new collaboration, fashion videos have taken over the web and gone media viral. From strong visual concepts and catchy soundtracks to gorgeous models and star-studded celebrity appearances, these are the top 10 fashion videos of all time.
 
@@ -52,22 +52,20 @@ In 2003 a contemporary Japanese artist, Takashi Murakami, began a collaboration 
 
 As technology evolves these fashion films are beginning to go viral and take over the web, so what are your favourite fashion videos online? Or which one of these did you enjoy the most?
 
-Top Image Source: [fashnberry.com](https://goo.gl/Ku8Zet)
-
 ## Related Posts
 
-- [neutral makeup ideas](https://beauty.allwomenstalk.com/beauty-tips-from-new-york-fashion-week/)
-- [best fashion illustrator](https://fashion.allwomenstalk.com/of-the-best-fashion-illustrators/)
-- [trendy fashion house](https://fashion.allwomenstalk.com/top-fashion-houses-and-how-to-tell-them-apart/)
-- [popular fashion photographers](https://fashion.allwomenstalk.com/iconic-fashion-photographers/)
-- [designer collaboration](https://fashion.allwomenstalk.com/current-designer-collaborations-worth-checking-out/)
 - [uniquemovies](https://fashion.allwomenstalk.com/unique-movies-for-fashion-inspiration/)
+- [popular fashion photographers](https://fashion.allwomenstalk.com/iconic-fashion-photographers/)
 - [celebrity collabs](https://celebs.allwomenstalk.com/best-celebrity-fashion-collaborations/)
 - [womens 80s fashion](https://fashion.allwomenstalk.com/horrendous-80s-fashion-disasters/)
-- [fashion insiders](https://fashion.allwomenstalk.com/interesting-fashion-books-from-fashion-insiders/)
 - [designer apparel near me](https://fashion.allwomenstalk.com/best-luxury-stores-in-nyc/)
-- [10 Best Street Fashion Blogs ...](https://fashion.allwomenstalk.com/best-street-fashion-blogs/)
-- [7 Outrageously Beautiful DIY Fashion Videos You Mu...](https://fashion.allwomenstalk.com/outrageously-beautiful-diy-fashion-videos-you-must-see/)
+- [best fashion illustrator](https://fashion.allwomenstalk.com/of-the-best-fashion-illustrators/)
+- [neutral makeup ideas](https://beauty.allwomenstalk.com/beauty-tips-from-new-york-fashion-week/)
+- [trendy fashion house](https://fashion.allwomenstalk.com/top-fashion-houses-and-how-to-tell-them-apart/)
+- [fashion insiders](https://fashion.allwomenstalk.com/interesting-fashion-books-from-fashion-insiders/)
+- [designer collaboration](https://fashion.allwomenstalk.com/current-designer-collaborations-worth-checking-out/)
+- [10 Best Street Fashion Blogs](https://fashion.allwomenstalk.com/best-street-fashion-blogs/)
+- [7 Outrageously Beautiful DIY Fashion Videos You Must See](https://fashion.allwomenstalk.com/outrageously-beautiful-diy-fashion-videos-you-must-see/)
 
 ## Site Information
 

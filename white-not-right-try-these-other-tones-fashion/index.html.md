@@ -1,12 +1,12 @@
 ---
-title: "White Not Right? Try These Other Tones ..."
-description: "Pale Grey; Cream; Champagne; Nude; Metallics"
+title: "White Not Right? Try These Other Tones"
+description: "I'm not fond of white myself; being pale, I don't find it very flattering."
 url: "https://fashion.allwomenstalk.com/white-not-right-try-these-other-tones-fashion/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# White Not Right? Try These Other Tones ...
+# White Not Right? Try These Other Tones
 
 I'm not fond of white myself; being pale, I don't find it very flattering. But if white isn't right for you either, you don't have to steer away from lighter tones altogether, as there are several other light and neutral shades that could work better. They will often be a lot more flattering than pure white. So if white doesn’t work for you, try these other tones …
 
@@ -56,18 +56,18 @@ White may not work for you, or perhaps you just don't like it. But if you don't 
 
 ## Related Posts
 
-- [The Meaning behind These Emojis Might Surprise You...](https://lifestyle.allwomenstalk.com/the-meaning-behind-these-emojis-might-surprise-you/)
-- [10 Websites ⌨️ That'll Teach You a Language You've...](https://lifestyle.allwomenstalk.com/websites-thatll-teach-you-a-language-youve-always-wanted-to-learn/)
-- [paris color riche stylo smoldering](https://lifestyle.allwomenstalk.com/regional-slang-words-that-you-should-really-know/)
-- [Silly Questions to Ask Your Significant Other Just...](https://love.allwomenstalk.com/ask-your-significant-other-these-silly-questions/)
-- [Fire up Your Vocabwith These Awesome Alternative W...](https://inspiration.allwomenstalk.com/cat-got-your-tongue-here-are-some-words-to-use-instead-of-awesome/)
-- [10 Shortcuts to Shed a Stone ...](https://weightloss.allwomenstalk.com/shortcuts-to-shed-a-stone/)
-- [jokes to make you groan](https://funny.allwomenstalk.com/jokes-thatll-either-make-you-giggle-or-groan/)
-- [He Used Text Shorcuts to Prank His Parents. Result...](https://funny.allwomenstalk.com/he-used-text-shorcuts-to-prank-his-parents-results-hilarious/)
-- [13 Expressions No One Knows 🤔 How to Use ...](https://lifestyle.allwomenstalk.com/expressions-no-one-knows-how-to-use/)
+- [Fire up Your Vocabwith These Awesome Alternative Words for Awesome - LOL!](https://inspiration.allwomenstalk.com/cat-got-your-tongue-here-are-some-words-to-use-instead-of-awesome/)
+- [He Used Text Shorcuts to Prank His Parents. Results? Hilarious!](https://funny.allwomenstalk.com/he-used-text-shorcuts-to-prank-his-parents-results-hilarious/)
 - [old fashioned manners](https://lifestyle.allwomenstalk.com/its-time-to-bring-back-these-old-school-manners/)
-- [6 Colours and How They Affect Your Mood ...](https://allwomenstalk.com/6-colours-and-how-they-affect-your-mood/)
-- [8 Songs to Soothe a Bad Mood ...](https://allwomenstalk.com/8-songs-to-soothe-a-bad-mood/)
+- [13 Expressions No One Knows 🤔 How to Use](https://lifestyle.allwomenstalk.com/expressions-no-one-knows-how-to-use/)
+- [10 Websites ⌨️ That'll Teach You a Language You've Always Wanted to Learn](https://lifestyle.allwomenstalk.com/websites-thatll-teach-you-a-language-youve-always-wanted-to-learn/)
+- [jokes to make you groan](https://funny.allwomenstalk.com/jokes-thatll-either-make-you-giggle-or-groan/)
+- [The Meaning behind These Emojis Might Surprise You](https://lifestyle.allwomenstalk.com/the-meaning-behind-these-emojis-might-surprise-you/)
+- [paris color riche stylo smoldering](https://lifestyle.allwomenstalk.com/regional-slang-words-that-you-should-really-know/)
+- [10 Shortcuts to Shed a Stone](https://weightloss.allwomenstalk.com/shortcuts-to-shed-a-stone/)
+- [Silly Questions to Ask Your Significant Other Just for Fun 🤗](https://love.allwomenstalk.com/ask-your-significant-other-these-silly-questions/)
+- [6 Colours and How They Affect Your Mood](https://allwomenstalk.com/6-colours-and-how-they-affect-your-mood/)
+- [8 Songs to Soothe a Bad Mood](https://allwomenstalk.com/8-songs-to-soothe-a-bad-mood/)
 
 ## Site Information
 

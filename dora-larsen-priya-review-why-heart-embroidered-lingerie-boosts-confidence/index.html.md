@@ -1,9 +1,9 @@
 ---
 title: "Dora Larsen Priya Review Why Heart Embroidered Lingerie Boosts Confidence"
-description: "When Confidence Needs a Little Lift, Priya Answers; Priya’s Playful Heart Embroidery—Details That Delight"
+description: "When Confidence Needs a Little Lift, Priya Answers Sometimes, a girl just needs a boost— not just to her mood, but to her whole vibe ."
 url: "https://fashion.allwomenstalk.com/dora-larsen-priya-review-why-heart-embroidered-lingerie-boosts-confidence/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-08-31"
 ---
 
 # Dora Larsen Priya Review Why Heart Embroidered Lingerie Boosts Confidence

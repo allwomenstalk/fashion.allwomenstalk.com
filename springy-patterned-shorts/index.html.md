@@ -1,12 +1,12 @@
 ---
-title: "8 Springy Patterned Shorts ..."
-description: "Joe Fresh™ Print Canvas Shorts; ASOS Culotte Short in Floral Print; Chino Short in Candy Anchor Print"
+title: "8 Springy Patterned Shorts"
+description: "Patterned shorts are absolute spring and summer must-haves!"
 url: "https://fashion.allwomenstalk.com/springy-patterned-shorts/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 8 Springy Patterned Shorts ...
+# 8 Springy Patterned Shorts
 
 Patterned shorts are absolute spring and summer must-haves! Sure, your go-to denim cutoffs work with everything in your wardrobe, but a feminine floral pattern or nautical anchor print can take your Plain Jane tops from drab to fab. Whether you’re planning to hit the Bermuda beaches (if so, I’m officially jealous) or meet your guy (or girl!) for a brunch date, here are 8 pairs of patterned shorts you’ll rock again and again.
 
@@ -60,18 +60,18 @@ These are 8 of my favorite pairs of patterned shorts. Which ones would you wear?
 
 ## Related Posts
 
-- [cool prints clothing](https://fashion.allwomenstalk.com/pants-with-cool-prints-to-rock-this-season/)
-- [9 Excellent Web Sites for plus Size Clothing ...](https://fashion.allwomenstalk.com/excellent-web-sites-for-plus-size-clothing/)
-- [8 Cool and Casual Runner Shorts That You Will Love...](https://fashion.allwomenstalk.com/cool-and-casual-runner-shorts/)
-- [7 Fashion Necessities That Help You out when in a ...](https://fashion.allwomenstalk.com/fashion-necessities-that-help-you-out-when-in-a-pinch/)
-- [7 Styles of Jeans to Put in Your Closet This Fall ...](https://fashion.allwomenstalk.com/styles-of-jeans-to-put-in-your-closet-this-fall/)
-- [curvy girl meaning](https://fashion.allwomenstalk.com/fashion-myths-every-curvy-girl-should-ignore/)
 - [early 60s fashion](https://fashion.allwomenstalk.com/vintage-fashions-i-love/)
+- [8 Cool and Casual Runner Shorts That You Will Love](https://fashion.allwomenstalk.com/cool-and-casual-runner-shorts/)
+- [cool prints clothing](https://fashion.allwomenstalk.com/pants-with-cool-prints-to-rock-this-season/)
 - [clothes to have in your closet](https://fashion.allwomenstalk.com/basic-clothing-items-to-have-in-your-closet/)
-- [7 Amazing Gym Apparel & Accessory Companies to Try...](https://fitene.com/amazing-gym-apparel-accessory-companies-to-try/)
-- [7 Fashionable Must-Haves for School That Your Clos...](https://fashion.allwomenstalk.com/fashionable-must-haves-for-school-that-your-closet-is-incomplete-without/)
-- [8 Great Spring Skirts ...](https://fashion.allwomenstalk.com/great-spring-skirts/)
-- [8 Striped Dresses ...](https://fashion.allwomenstalk.com/striped-dresses/)
+- [7 Amazing Gym Apparel & Accessory Companies to Try](https://fitene.com/amazing-gym-apparel-accessory-companies-to-try/)
+- [7 Fashion Necessities That Help You out when in a Pinch](https://fashion.allwomenstalk.com/fashion-necessities-that-help-you-out-when-in-a-pinch/)
+- [7 Fashionable Must-Haves for School That Your Closet is Incomplete without](https://fashion.allwomenstalk.com/fashionable-must-haves-for-school-that-your-closet-is-incomplete-without/)
+- [7 Styles of Jeans to Put in Your Closet This Fall](https://fashion.allwomenstalk.com/styles-of-jeans-to-put-in-your-closet-this-fall/)
+- [curvy girl meaning](https://fashion.allwomenstalk.com/fashion-myths-every-curvy-girl-should-ignore/)
+- [9 Excellent Web Sites for plus Size Clothing](https://fashion.allwomenstalk.com/excellent-web-sites-for-plus-size-clothing/)
+- [8 Great Spring Skirts](https://fashion.allwomenstalk.com/great-spring-skirts/)
+- [8 Striped Dresses](https://fashion.allwomenstalk.com/striped-dresses/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Fashion Faux Pas That Are Actually OK ..."
-description: "Clashing Prints; Blue Eyeshadow; Top to Toe Colour; Socks and Sandals; Eighties Accessories"
+title: "7 Fashion Faux Pas That Are Actually OK"
+description: "Whenever you read those lists of celebrity fashion faux pas, there are always a few repeat offenders that crop up - but I think that there are some 'faux…"
 url: "https://fashion.allwomenstalk.com/fashion-faux-pas-that-are-actually-ok/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Fashion Faux Pas That Are Actually OK ...
+# 7 Fashion Faux Pas That Are Actually OK
 
 Whenever you read those lists of celebrity fashion faux pas, there are always a few repeat offenders that crop up - but I think that there are some 'faux pas' that can actually look really good. There are some things I personally would never wear - acid wash denim or brown with black, for example - but there are others that are just wrong enough to be right. So, on the days you're feeling brave, here's some fashion faux pas that you can make fabulous.
 
@@ -56,18 +56,18 @@ Not every outfit you put together is going to look amazing - that's the fun of e
 
 ## Related Posts
 
-- [modoth](https://fashion.allwomenstalk.com/shopping-inspiration-from-modcloth/)
-- [football casual girls](https://fashion.allwomenstalk.com/chic-fall-outfits-for-teens/)
-- [update your wardrobe](https://fashion.allwomenstalk.com/ways-to-update-your-wardrobe-without-breaking-the-bank/)
-- [why vintage is better](https://fashion.allwomenstalk.com/reasons-to-buy-vintage-clothing/)
-- [best online women's boutiques](https://fashion.allwomenstalk.com/amazing-online-boutiques-you-should-check-out/)
 - [fall nursing outfits](https://parenting.allwomenstalk.com/fall-outfit-ideas-for-nursing-moms/)
 - [cosplay corpse bride makeup](https://fashion.allwomenstalk.com/outfits-to-incorporate-in-your-cosplay-collection/)
-- [timeless accessories](https://fashion.allwomenstalk.com/timeless-accessories-every-girl-should-add-to-her-wardrobe/)
 - [back to school clothes for kids](https://fashion.allwomenstalk.com/adorable-back-to-school-outfits-for-teens/)
+- [why vintage is better](https://fashion.allwomenstalk.com/reasons-to-buy-vintage-clothing/)
 - [modele de robe pour funerailles](https://fashion.allwomenstalk.com/always-classy-pieces-to-have-in-your-wardrobe/)
-- [7 Must Know Fashion Tips ...](https://allwomenstalk.com/7-must-know-fashion-tips/)
-- [8 Fashion Faux Pas ...](https://allwomenstalk.com/8-fashion-faux-pas/)
+- [football casual girls](https://fashion.allwomenstalk.com/chic-fall-outfits-for-teens/)
+- [update your wardrobe](https://fashion.allwomenstalk.com/ways-to-update-your-wardrobe-without-breaking-the-bank/)
+- [best online women's boutiques](https://fashion.allwomenstalk.com/amazing-online-boutiques-you-should-check-out/)
+- [modoth](https://fashion.allwomenstalk.com/shopping-inspiration-from-modcloth/)
+- [timeless accessories](https://fashion.allwomenstalk.com/timeless-accessories-every-girl-should-add-to-her-wardrobe/)
+- [7 Must Know Fashion Tips](https://allwomenstalk.com/7-must-know-fashion-tips/)
+- [8 Fashion Faux Pas](https://allwomenstalk.com/8-fashion-faux-pas/)
 
 ## Site Information
 

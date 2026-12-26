@@ -1,12 +1,12 @@
 ---
-title: "Trend Tracker: Fall is Mad for Plaid ..."
-description: "Emma Watson; Taylor Swift; Jessica Simpson; Chloe Moretz; Hailee Steinfeld"
+title: "Trend Tracker: Fall is Mad for Plaid"
+description: "The awesome thing about plaid is that it can be worn as a \"grunge\" look or, when paired correctly, it can make for a polished and chic look."
 url: "https://fashion.allwomenstalk.com/trend-tracker-fall-is-mad-for-plaid/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Trend Tracker: Fall is Mad for Plaid ...
+# Trend Tracker: Fall is Mad for Plaid
 
 The awesome thing about plaid is that it can be worn as a "grunge" look or, when paired correctly, it can make for a polished and chic look. This year, celebrities are mad for plaid! Check out who's been wearing the trend lately:
 
@@ -44,18 +44,18 @@ What do you think about the plaid trend?
 
 ## Related Posts
 
-- [technology trends 2015](https://lifestyle.allwomenstalk.com/technology-trends-predicted-for/)
-- [weird high fashion](https://fashion.allwomenstalk.com/weird-fashion-trends-from-history/)
 - [plaid shirt 90s style](https://fashion.allwomenstalk.com/90s-fashion-trends-to-take-you-back/)
-- [trendy eyeglasses 2015](https://fashion.allwomenstalk.com/sexy-eyewear-trends-for/)
-- [popular names 2015](https://parenting.allwomenstalk.com/top-predicted-baby-names-for/)
+- [weird high fashion](https://fashion.allwomenstalk.com/weird-fashion-trends-from-history/)
 - [2014 fashion trends](https://fashion.allwomenstalk.com/worst-fashion-trends-of/)
-- [what is tapas style food](https://food.allwomenstalk.com/of-the-hottest-food-trends-predicted-for/)
-- [wedding trends 2015](https://wedding.allwomenstalk.com/hot-trends-for-weddings-in/)
 - [mila and kia](https://fashion.allwomenstalk.com/fashion-trends-to-steal-from-mila-kunis/)
+- [technology trends 2015](https://lifestyle.allwomenstalk.com/technology-trends-predicted-for/)
+- [what is tapas style food](https://food.allwomenstalk.com/of-the-hottest-food-trends-predicted-for/)
+- [popular names 2015](https://parenting.allwomenstalk.com/top-predicted-baby-names-for/)
+- [wedding trends 2015](https://wedding.allwomenstalk.com/hot-trends-for-weddings-in/)
 - [trending foods](https://food.allwomenstalk.com/foods-that-will-be-so-on-trend-this-year/)
-- [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
-- [Fall Shoe Trends ...](https://allwomenstalk.com/fall-shoe-trends/)
+- [trendy eyeglasses 2015](https://fashion.allwomenstalk.com/sexy-eyewear-trends-for/)
+- [Fall Fashion Trends](https://allwomenstalk.com/fall-fashion-trends/)
+- [Fall Shoe Trends](https://allwomenstalk.com/fall-shoe-trends/)
 
 ## Site Information
 

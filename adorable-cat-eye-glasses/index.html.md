@@ -1,12 +1,12 @@
 ---
-title: "7 Adorable Cat Eye Glasses ..."
-description: "Dior Rounded Cat’s Eye Sunglasses; Asos Oversized Red Cat Eye Sunglasses; Make the Gradient Sunglasses; Tom Ford Nikita; Gucci Metal Cat’s Eye Sunglasses"
+title: "7 Adorable Cat Eye Glasses"
+description: "Vintage inspired cat eye glasses are red-hot this season, and they’re the perfect way to bring your summer look bang up to date."
 url: "https://fashion.allwomenstalk.com/adorable-cat-eye-glasses/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Adorable Cat Eye Glasses ...
+# 7 Adorable Cat Eye Glasses
 
 Vintage inspired cat eye glasses are red-hot this season, and they’re the perfect way to bring your summer look bang up to date. No longer simply the province of sixties screen sirens, today’s designers have really diversified the iconic frame; you’ll find it in it’s pure, curvaceous, upswept form, and re-imagined in a variety of shapes and styles, from the easy-to-wear and toned down, to the dramatically pointy and exaggerated. In short, there is definitely a contemporary version out there to suit your look and your face shape, and to get you on track to finding it, I’ve put together this list of 7 adorable cat eye glasses.
 
@@ -49,18 +49,18 @@ This season’s cat eye is widely varied and surprisingly versatile. You’ll be
 
 ## Related Posts
 
-- [6 Lovely Jewelry Pieces from under a New Light ...](https://fashion.allwomenstalk.com/lovely-jewelry-pieces-from-under-a-new-light/)
-- [reese's jewelry](https://fashion.allwomenstalk.com/reasons-to-love-rambles-with-reese-jewelry/)
-- [6 Gorgeous Jewelry Pieces from Barbara Michelle Ja...](https://fashion.allwomenstalk.com/gorgeous-jewelry-pieces-from-barbara-michelle-jacobs/)
-- [bladewing moth wings](https://fashion.allwomenstalk.com/giveaway-contest-luna-moth-necklace/)
-- [jennifer ouellette hair accessories](https://fashion.allwomenstalk.com/stellar-hair-accessories/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/stunning-waist-belts/)
-- [snake print items](https://fashion.allwomenstalk.com/snake-print-items/)
+- [bladewing moth wings](https://fashion.allwomenstalk.com/giveaway-contest-luna-moth-necklace/)
 - [shopplasticland](https://fashion.allwomenstalk.com/gorgeously-chic-and-vivacious-vintage-accessories/)
+- [reese's jewelry](https://fashion.allwomenstalk.com/reasons-to-love-rambles-with-reese-jewelry/)
+- [6 Lovely Jewelry Pieces from under a New Light](https://fashion.allwomenstalk.com/lovely-jewelry-pieces-from-under-a-new-light/)
 - [feather accessories](https://fashion.allwomenstalk.com/fancy-feather-accessories/)
-- [5 Things You Didn't Know about Chic Therapy Access...](https://fashion.allwomenstalk.com/things-you-didnt-know-about-chic-therapy-accessories/)
-- [7 Brightly Coloured Sunglasses ...](https://fashion.allwomenstalk.com/7-brightly-coloured-sunglasses/)
-- [8 Stylish Prescription Glasses ...](https://fashion.allwomenstalk.com/stylish-prescription-glasses/)
+- [6 Gorgeous Jewelry Pieces from Barbara Michelle Jacobs](https://fashion.allwomenstalk.com/gorgeous-jewelry-pieces-from-barbara-michelle-jacobs/)
+- [snake print items](https://fashion.allwomenstalk.com/snake-print-items/)
+- [jennifer ouellette hair accessories](https://fashion.allwomenstalk.com/stellar-hair-accessories/)
+- [5 Things You Didn't Know about Chic Therapy Accessories](https://fashion.allwomenstalk.com/things-you-didnt-know-about-chic-therapy-accessories/)
+- [7 Brightly Coloured Sunglasses](https://fashion.allwomenstalk.com/7-brightly-coloured-sunglasses/)
+- [8 Stylish Prescription Glasses](https://fashion.allwomenstalk.com/stylish-prescription-glasses/)
 
 ## Site Information
 

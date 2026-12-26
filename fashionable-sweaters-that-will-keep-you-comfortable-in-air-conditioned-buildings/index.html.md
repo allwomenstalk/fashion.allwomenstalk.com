@@ -1,12 +1,12 @@
 ---
-title: "7 Fashionable Sweaters That Will Keep You Comfortable in Air Conditioned Buildings ..."
-description: "Moonrise Cardigan; Storystitch Cardigan; Visionary Backpleat Cardigan; Tea Service Cardigan; Buttercup Circle-Stitch Shrug"
+title: "7 Fashionable Sweaters That Will Keep You Comfortable in Air Conditioned Buildings"
+description: "Even though it is hot outside in the summer, you still need fashionable sweaters on hand to keep from freezing in air conditioned buildings."
 url: "https://fashion.allwomenstalk.com/fashionable-sweaters-that-will-keep-you-comfortable-in-air-conditioned-buildings/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Fashionable Sweaters That Will Keep You Comfortable in Air Conditioned Buildings ...
+# 7 Fashionable Sweaters That Will Keep You Comfortable in Air Conditioned Buildings
 
 Even though it is hot outside in the summer, you still need fashionable sweaters on hand to keep from freezing in air conditioned buildings. Have you ever stepped into a building in the summer and been greeted with a blast of cold air? This happens to me all the time. To deal with the air conditioning, I always carry a sweater with me, which keeps me from freezing. If you need some fashionable sweaters so you can stay comfortable in air conditioned buildings, the following from Anthropologie will keep you from freezing while also keeping you stylish.
 
@@ -56,18 +56,18 @@ If the air conditioning this summer has you shivering, don’t despair. You can 
 
 ## Related Posts
 
-- [small purse essentials](https://bags.allwomenstalk.com/fall-essentials-you-must-have-in-your-purse/)
-- [chunky knit scarves](https://fashion.allwomenstalk.com/must-have-chunky-knit-scarves-to-keep-you-warm/)
-- [caslon cashmere sweater](https://fashion.allwomenstalk.com/adorable-and-cozy-cashmere-sweaters/)
 - [sundress and boots](https://fashion.allwomenstalk.com/great-sundresses-you-can-wear-with-boots-and-a-sweater-come-fall/)
+- [caslon cashmere sweater](https://fashion.allwomenstalk.com/adorable-and-cozy-cashmere-sweaters/)
+- [fall layered outfits](https://streetstyle.allwomenstalk.com/layered-street-style-looks-for-the-fall/)
 - [lovely coats](https://fashion.allwomenstalk.com/lovely-winter-coats-to-keep-you-warm-this-year/)
 - [denim ensemble](https://fashion.allwomenstalk.com/gorgeous-jean-jacket-ensembles-for-fall/)
-- [street style shoes](https://streetstyle.allwomenstalk.com/adorable-street-style-outfits-with-leg-warmers-to-recreate/)
-- [fall layered outfits](https://streetstyle.allwomenstalk.com/layered-street-style-looks-for-the-fall/)
 - [beanie outfits black girl](https://streetstyle.allwomenstalk.com/street-style-outfits-with-beanies-to-recreate-this-fall/)
+- [chunky knit scarves](https://fashion.allwomenstalk.com/must-have-chunky-knit-scarves-to-keep-you-warm/)
+- [small purse essentials](https://bags.allwomenstalk.com/fall-essentials-you-must-have-in-your-purse/)
 - [fashionable cape](https://fashion.allwomenstalk.com/fashionable-capes-to-add-to-your-winter-wardrobe/)
-- [7 Fashionable Cable Knits ...](https://fashion.allwomenstalk.com/7-fashionable-cable-knits/)
-- [7 Cutest Women's Sweaters ...](https://allwomenstalk.com/7-cutest-womens-sweaters/)
+- [street style shoes](https://streetstyle.allwomenstalk.com/adorable-street-style-outfits-with-leg-warmers-to-recreate/)
+- [7 Fashionable Cable Knits](https://fashion.allwomenstalk.com/7-fashionable-cable-knits/)
+- [7 Cutest Women's Sweaters](https://allwomenstalk.com/7-cutest-womens-sweaters/)
 
 ## Site Information
 

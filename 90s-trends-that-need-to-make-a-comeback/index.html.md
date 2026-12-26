@@ -1,12 +1,12 @@
 ---
-title: "9 90s Trends That Need to Make a Comeback ..."
-description: "Capri Pants; JNCO Jeans; Crushed Velvet Baby Doll Dresses; Scrunchies; Platform Mary Janes"
+title: "9 90s Trends That Need to Make a Comeback"
+description: "Is it just me, or are there tons of 90s trends that need to make a comeback?"
 url: "https://fashion.allwomenstalk.com/90s-trends-that-need-to-make-a-comeback/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 90s Trends That Need to Make a Comeback ...
+# 9 90s Trends That Need to Make a Comeback
 
 Is it just me, or are there tons of 90s trends that need to make a comeback? I could be a little biased towards the days of grunge and raves since I grew up during the decade, but it's not too far-fetched to imagine some 90s looks returning since fashion tends to cycle. After all, we revisited bell bottoms, smiley faces, and platform shoes during the 90s. So when it comes to 90s trends that need to make a comeback, here's a look at a few fun fads worth reviving:
 
@@ -69,17 +69,17 @@ Of course not all 90s fashion was so fabulous. Remember see-through plastic purs
 ## Related Posts
 
 - [spring fashion 2014](https://fashion.allwomenstalk.com/truly-fabulous-trends-for-spring/)
+- [2013 mustache trend](https://lifestyle.allwomenstalk.com/fantastic-trends-in-i-cant-help-but-love/)
+- [flashy attire](https://fashion.allwomenstalk.com/flashy-trends-that-wont-make-you-look-tacky/)
+- [terrible 2000s fashion](https://fashion.allwomenstalk.com/worst-fashion-trends-of-the-2000s-we-wish-we-could-erase/)
+- [fall denim trends](https://fashion.allwomenstalk.com/fabulous-denim-trends-to-try-this-fall/)
 - [maroon matching colors](https://fashion.allwomenstalk.com/new-color-combinations-to-try-this-fall/)
+- [make up trends winter](https://makeup.allwomenstalk.com/wicked-winter-makeup-trends-to-look-out-for/)
 - [most fashionable watches](https://fashion.allwomenstalk.com/most-trendy-watches/)
 - [2013 trends](https://fashion.allwomenstalk.com/best-trends-of-that-we-all-loved/)
-- [2013 mustache trend](https://lifestyle.allwomenstalk.com/fantastic-trends-in-i-cant-help-but-love/)
-- [terrible 2000s fashion](https://fashion.allwomenstalk.com/worst-fashion-trends-of-the-2000s-we-wish-we-could-erase/)
 - [food trends 2014](https://food.allwomenstalk.com/food-trends-we-cant-wait-for-in/)
-- [flashy attire](https://fashion.allwomenstalk.com/flashy-trends-that-wont-make-you-look-tacky/)
-- [fall denim trends](https://fashion.allwomenstalk.com/fabulous-denim-trends-to-try-this-fall/)
-- [make up trends winter](https://makeup.allwomenstalk.com/wicked-winter-makeup-trends-to-look-out-for/)
-- [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
-- [9 New Fashion Trends to Try ...](https://fashion.allwomenstalk.com/new-fashion-trends-to-try/)
+- [Fall Fashion Trends](https://allwomenstalk.com/fall-fashion-trends/)
+- [9 New Fashion Trends to Try](https://fashion.allwomenstalk.com/new-fashion-trends-to-try/)
 
 ## Site Information
 

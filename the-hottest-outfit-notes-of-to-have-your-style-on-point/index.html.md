@@ -1,12 +1,12 @@
 ---
-title: "The Hottest Outfit Notes of 2017 to Have Your Style on Point ..."
-description: "Kate Bosworth's Take on the LBD; Alexa Chung's 70's-Inspired Graphic Tee; Kendall Jenner's Proportions; Bella Hadid's Funky Jeans; Selena's Sweater & Jeans"
+title: "The Hottest Outfit Notes of 2017 to Have Your Style on Point"
+description: "It's sort of a chicken and the egg thing, isn't it: does the fashion world take style cues from our fave celebs, or is it the other way round?"
 url: "https://fashion.allwomenstalk.com/the-hottest-outfit-notes-of-to-have-your-style-on-point/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# The Hottest Outfit Notes of 2017 to Have Your Style on Point ...
+# The Hottest Outfit Notes of 2017 to Have Your Style on Point
 
 It's sort of a chicken and the egg thing, isn't it: does the fashion world take style cues from our fave celebs, or is it the other way round? I suppose we'll never know - and really, does it matter? - with so many oh-so-savvy celebs to give us style inspo. Truly, looking at what Olivia Palermo, Selena Gomez, and Bella Hadid have been wearing, and how they've been wearing it, we already know what to wear, and how, right? Here are a few examples fresh for 2017, a few style cues to copy.
 
@@ -168,18 +168,18 @@ See what I mean? Each of these celebs has given us just a little edge in styling
 
 ## Related Posts
 
-- [8 Fashion Items to Drive Your Guy Wild in 2017 ...](https://fashion.allwomenstalk.com/fashion-items-to-drive-your-guy-wild-in/)
-- [10 Must Buy Fashion Essentials to Stay on Trend in...](https://fashion.allwomenstalk.com/fashion-essentials/)
-- [black friday accessories](https://fashion.allwomenstalk.com/best-black-friday-deals-on-accessories/)
-- [Latest Summer Fashion Trends for Women Looking on ...](https://fashion.allwomenstalk.com/latest-summer-fashion-trends/)
-- [Off the Shoulder Style is Still Trendy This Spring...](https://fashion.allwomenstalk.com/off-the-shoulder-style-is-still-trendy-this-spring/)
-- [Video Inspo of Food Trends to Look for in 2018 ...](https://food.allwomenstalk.com/food-trends-of/)
-- [Fashion Resolutions for 2019 for Girls Who Want to...](https://fashion.allwomenstalk.com/fashion-resolutions-for-for-girls-who-want-to-turn-their-look-around/)
-- [The Hottest Fitness Trends Sweeping the World in 2...](https://fitness.allwomenstalk.com/hottest-fitness-trends-for/)
-- [le stylo smoky bottomless java](https://fashion.allwomenstalk.com/new-style-trends-that-arent-new/)
+- [Fashion Resolutions for 2019 for Girls Who Want to Turn Their Look around](https://fashion.allwomenstalk.com/fashion-resolutions-for-for-girls-who-want-to-turn-their-look-around/)
+- [Off the Shoulder Style is Still Trendy This Spring](https://fashion.allwomenstalk.com/off-the-shoulder-style-is-still-trendy-this-spring/)
+- [8 Fashion Items to Drive Your Guy Wild in 2017](https://fashion.allwomenstalk.com/fashion-items-to-drive-your-guy-wild-in/)
 - [summer wedding trends](https://wedding.allwomenstalk.com/summer-wedding-trends-that-are-hot-af-right-now/)
-- [7 Latest Fashion Trends to Try out ...](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
-- [7 Stylish Spring Fashion Trends ...](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
+- [10 Must Buy Fashion Essentials to Stay on Trend in 2017](https://fashion.allwomenstalk.com/fashion-essentials/)
+- [Latest Summer Fashion Trends for Women Looking on Point This Year](https://fashion.allwomenstalk.com/latest-summer-fashion-trends/)
+- [le stylo smoky bottomless java](https://fashion.allwomenstalk.com/new-style-trends-that-arent-new/)
+- [black friday accessories](https://fashion.allwomenstalk.com/best-black-friday-deals-on-accessories/)
+- [The Hottest Fitness Trends Sweeping the World in 2018](https://fitness.allwomenstalk.com/hottest-fitness-trends-for/)
+- [Video Inspo of Food Trends to Look for in 2018](https://food.allwomenstalk.com/food-trends-of/)
+- [7 Latest Fashion Trends to Try out](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
+- [7 Stylish Spring Fashion Trends](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
 
 ## Site Information
 

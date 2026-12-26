@@ -1,12 +1,12 @@
 ---
-title: "7 Items of Clothing to Not Wear to an Interview ..."
-description: "Black Suit; Obviously Pricy Items; Jeans; Inappropriate Skirts; T-Shirts"
+title: "7 Items of Clothing to Not Wear to an Interview"
+description: "Clothing to not wear to an interview, so to speak, was one of the topics Clinton and Stacey love to talk about pretty often."
 url: "https://fashion.allwomenstalk.com/items-of-clothing-to-not-wear-to-an-interview/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Items of Clothing to Not Wear to an Interview ...
+# 7 Items of Clothing to Not Wear to an Interview
 
 Clothing to not wear to an interview, so to speak, was one of the topics Clinton and Stacey love to talk about pretty often. And while I adore What Not to Wear and the way they turn frumpy people into fabulous success stories, I’d really love to see them doing an entire show on dressing up for an interview and making the best first impression. We’ll have to wait for that one, I guess, but that doesn’t mean we can’t trade both well and lesser known tips while we wait. Let me break the ice with a short list of clothing to not wear to an interview all job seekers could find extremely useful:
 
@@ -57,17 +57,17 @@ Did you ever experience problems dressing up for an interview and what fashion t
 ## Related Posts
 
 - [what should be avoided at all cost](https://lifestyle.allwomenstalk.com/supermarket-mistakes-you-should-avoid-at-all-costs/)
-- [9 Things That Piss off Your Photographer ...](https://lifestyle.allwomenstalk.com/things-that-piss-off-your-photographer/)
 - [why you shouldn't text your ex](https://love.allwomenstalk.com/text-messages-you-should-never-send-to-your-ex/)
-- [my boyfriend reminds me of my brother](https://love.allwomenstalk.com/things-guys-hate-to-hear-from-their-girlfriends/)
-- [kissing mistakes](https://love.allwomenstalk.com/mistakes-people-can-make-while-kissing/)
 - [worst things to say to someone with depression](https://inspiration.allwomenstalk.com/worst-things-to-say-to-someone-who-is-depressed/)
 - [worst black friday](https://money.allwomenstalk.com/worst-things-to-buy-on-black-friday/)
 - [piercing vocabulary](https://lifestyle.allwomenstalk.com/words-you-should-erase-from-your-vocabulary/)
-- [results oriented resume](https://lifestyle.allwomenstalk.com/words-to-eliminate-from-your-resume/)
 - [bad things to do to others](https://lifestyle.allwomenstalk.com/worst-things-people-do-when-trying-to-help-others/)
-- [7 Date Outfits Guys Hate ...](https://fashion.allwomenstalk.com/date-outfits-guys-hate/)
-- [7 Things NOT to Pack in Your Carry-on ...](https://allwomenstalk.com/7-things-not-to-pack-in-your-carry-on/)
+- [my boyfriend reminds me of my brother](https://love.allwomenstalk.com/things-guys-hate-to-hear-from-their-girlfriends/)
+- [results oriented resume](https://lifestyle.allwomenstalk.com/words-to-eliminate-from-your-resume/)
+- [kissing mistakes](https://love.allwomenstalk.com/mistakes-people-can-make-while-kissing/)
+- [9 Things That Piss off Your Photographer](https://lifestyle.allwomenstalk.com/things-that-piss-off-your-photographer/)
+- [7 Date Outfits Guys Hate](https://fashion.allwomenstalk.com/date-outfits-guys-hate/)
+- [7 Things NOT to Pack in Your Carry-on](https://allwomenstalk.com/7-things-not-to-pack-in-your-carry-on/)
 
 ## Site Information
 

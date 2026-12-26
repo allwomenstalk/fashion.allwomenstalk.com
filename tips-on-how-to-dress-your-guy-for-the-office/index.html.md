@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on How to Dress Your Guy for the Office ..."
-description: "Comfort is Key; Don’t Overdo It; Know the Three Levels; Consistency is Key; Invest in the Good Stuff"
+title: "7 Tips on How to Dress Your Guy for the Office"
+description: "There’s no one better qualified to help you figure out how to dress your guy for the office than Stefan Loble, avid adventurer and outdoorsman, men’s…"
 url: "https://fashion.allwomenstalk.com/tips-on-how-to-dress-your-guy-for-the-office/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips on How to Dress Your Guy for the Office ...
+# 7 Tips on How to Dress Your Guy for the Office
 
 There’s no one better qualified to help you figure out how to dress your guy for the office than Stefan Loble, avid adventurer and outdoorsman, men’s fashion guru and founder of Bluff Works wrinkle free pants. He’s been pondering fashion and how to integrate it into men’s busy lives for years, becoming something of an expert on what men should wear, and why, in and out of the office. If your guy’s just landed his dream job, and you’re worried about him wearing those ratty pleat-front chinos he’s had since junior high, Stefan can help. Here are his tips on how to dress your guy for the office, and for the world in general.
 
@@ -42,18 +42,18 @@ With Stefan’s sage sartorial advice, your guy ought to be properly prepared an
 
 ## Related Posts
 
-- [8 Ways to Wear the Green Trend ...](https://fashion.allwomenstalk.com/ways-to-wear-the-green-trend/)
-- [8 Tips for when to Make Fashion Investments ...](https://fashion.allwomenstalk.com/tips-for-when-to-make-fashion-investments/)
-- [7 Ways to Dress Better ...](https://fashion.allwomenstalk.com/ways-to-dress-better/)
+- [8 Ways to Wear the Green Trend](https://fashion.allwomenstalk.com/ways-to-wear-the-green-trend/)
+- [9 Ways to Update Your Look for Spring](https://beauty.allwomenstalk.com/ways-to-update-your-look-for-spring/)
+- [7 Tips on Starting Your Own Clothing Line](https://fashion.allwomenstalk.com/tips-on-starting-your-own-clothing-line/)
+- [8 Tips from My Own Fashion Icon](https://fashion.allwomenstalk.com/tips-from-my-own-fashion-icon/)
+- [7 Ways to Transition Your Winter Wardrobe for Spring](https://fashion.allwomenstalk.com/ways-to-transition-your-winter-wardrobe-for-spring/)
 - [how to make your clothes last longer](https://fashion.allwomenstalk.com/tips-to-make-your-clothes-last-longer/)
-- [7 Ways to Transition Your Winter Wardrobe for Spri...](https://fashion.allwomenstalk.com/ways-to-transition-your-winter-wardrobe-for-spring/)
-- [9 Ways to Update Your Look for Spring ...](https://beauty.allwomenstalk.com/ways-to-update-your-look-for-spring/)
-- [8 Tips from My Own Fashion Icon ...](https://fashion.allwomenstalk.com/tips-from-my-own-fashion-icon/)
-- [7 Tips for Full Figured Spring Fashion ...](https://fashion.allwomenstalk.com/tips-for-full-figured-spring-fashion/)
-- [7 Tips on Starting Your Own Clothing Line ...](https://fashion.allwomenstalk.com/tips-on-starting-your-own-clothing-line/)
-- [7 Streetstyle Inspired Ways to Wear Emerald Green ...](https://streetstyle.allwomenstalk.com/streetstyle-inspired-ways-to-wear-emerald-green/)
-- [5 Tips on Dressing for a Successful Job Interview ...](https://allwomenstalk.com/5-tips-on-dressing-for-a-successful-job-interview/)
-- [7 Tips on Being Stylish ...](https://allwomenstalk.com/7-tips-on-being-stylish/)
+- [7 Tips for Full Figured Spring Fashion](https://fashion.allwomenstalk.com/tips-for-full-figured-spring-fashion/)
+- [7 Streetstyle Inspired Ways to Wear Emerald Green](https://streetstyle.allwomenstalk.com/streetstyle-inspired-ways-to-wear-emerald-green/)
+- [7 Ways to Dress Better](https://fashion.allwomenstalk.com/ways-to-dress-better/)
+- [8 Tips for when to Make Fashion Investments](https://fashion.allwomenstalk.com/tips-for-when-to-make-fashion-investments/)
+- [5 Tips on Dressing for a Successful Job Interview](https://allwomenstalk.com/5-tips-on-dressing-for-a-successful-job-interview/)
+- [7 Tips on Being Stylish](https://allwomenstalk.com/7-tips-on-being-stylish/)
 
 ## Site Information
 

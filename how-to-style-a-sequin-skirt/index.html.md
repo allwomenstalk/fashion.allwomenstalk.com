@@ -3,7 +3,7 @@ title: "How to Style a Sequin Skirt for Holiday Parties and Beyond"
 description: "Eight sequin-skirt outfit formulas with knits, shirts, blazers and boots, plus practical choices for work parties, dinner and everyday wear."
 url: "https://fashion.allwomenstalk.com/how-to-style-a-sequin-skirt/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-11-15"
 ---
 
 # How to Style a Sequin Skirt for Holiday Parties and Beyond

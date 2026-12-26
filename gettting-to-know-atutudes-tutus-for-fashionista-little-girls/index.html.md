@@ -1,12 +1,12 @@
 ---
-title: "Gettting to Know Atutudes: Tutu's for Fashionista Little Girls ..."
-description: "Last week I stumbled upon this little Audrey Hepburn fashionista look alike on Pinterest and just had to share her adorable picture with our fans on Facebook…"
+title: "Gettting to Know Atutudes: Tutu's for Fashionista Little Girls"
+description: "Last week I stumbled upon this little Audrey Hepburn fashionista look alike on Pinterest and just had to share her adorable picture with our fans on…"
 url: "https://fashion.allwomenstalk.com/gettting-to-know-atutudes-tutus-for-fashionista-little-girls/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Gettting to Know Atutudes: Tutu's for Fashionista Little Girls ...
+# Gettting to Know Atutudes: Tutu's for Fashionista Little Girls
 
 Last week I stumbled upon this little Audrey Hepburn fashionista look alike on [Pinterest](https://www.pinterest.com/allwomenstalk/)and just had to share her adorable picture with our fans on [Facebook](https://www.facebook.com/#!/Allwomenstalk). Turns out this stylized photo came from the makes of the beautiful tutu, [Atutudes](http://www.etsy.com?ref=allwomenstalk.com), and photographer [Ashley Concillio](https://www.facebook.com/ashleyconcilio.photography#!/ashleyconcilio.photography?sk=wall). I was in love and today we're so excited to share more about [Atutudes](http://www.etsy.com?ref=allwomenstalk.com)lovely little tutus and the woman, Kristal Lee, behind them...
 Atutudes: Tutus for your Little Fashionista...
@@ -30,18 +30,18 @@ Stalkers next time you are having a birthday party for your little girl, dressin
 
 ## Related Posts
 
-- [glasses celebrities](https://fashion.allwomenstalk.com/outrageously-stylish-oversized-sunglasses-celebrities-would-wear/)
-- [celeb style guide](https://fashion.allwomenstalk.com/celeb-looks-to-copy-style-for-cheap-statement-pieces-and-more/)
-- [7 Outrageously Beautiful DIY Fashion Videos You Mu...](https://fashion.allwomenstalk.com/outrageously-beautiful-diy-fashion-videos-you-must-see/)
-- [dress like a celebrity day](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
-- [select the correct answer. identify the place show...](https://fashion.allwomenstalk.com/screen-sirens-to-take-wardrobe-inspiration-from/)
-- [best looking models of all time](https://fashion.allwomenstalk.com/incredibly-gorgeous-top-fashion-models-of-all-time/)
-- [5 Top Picks from Style Pilot for the Alternative G...](https://fashion.allwomenstalk.com/top-picks-from-style-pilot-for-the-alternative-guy/)
-- [most influential designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
-- [best magazine for fashion](https://fashion.allwomenstalk.com/top-fashion-magazines-you-ought-to-read/)
 - [fashionista job](https://fashion.allwomenstalk.com/coolest-careers-in-fashion/)
-- [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
-- [Fashion's Tall Tale ...](https://allwomenstalk.com/fashions-tall-tale/)
+- [glasses celebrities](https://fashion.allwomenstalk.com/outrageously-stylish-oversized-sunglasses-celebrities-would-wear/)
+- [best magazine for fashion](https://fashion.allwomenstalk.com/top-fashion-magazines-you-ought-to-read/)
+- [best looking models of all time](https://fashion.allwomenstalk.com/incredibly-gorgeous-top-fashion-models-of-all-time/)
+- [5 Top Picks from Style Pilot for the Alternative Guy](https://fashion.allwomenstalk.com/top-picks-from-style-pilot-for-the-alternative-guy/)
+- [select the correct answer. identify the place shown in the picture. photograph of a pyramid with the background of mountain and white cloud sky a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://fashion.allwomenstalk.com/screen-sirens-to-take-wardrobe-inspiration-from/)
+- [celeb style guide](https://fashion.allwomenstalk.com/celeb-looks-to-copy-style-for-cheap-statement-pieces-and-more/)
+- [7 Outrageously Beautiful DIY Fashion Videos You Must See](https://fashion.allwomenstalk.com/outrageously-beautiful-diy-fashion-videos-you-must-see/)
+- [most influential designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
+- [dress like a celebrity day](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
+- [Fall Fashion Trends](https://allwomenstalk.com/fall-fashion-trends/)
+- [Fashion's Tall Tale](https://allwomenstalk.com/fashions-tall-tale/)
 
 ## Site Information
 

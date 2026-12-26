@@ -1,12 +1,12 @@
 ---
-title: "Bid Adieu to the Biggest Fashion Failures of the Year ..."
-description: "Man Buns; Drop-crotch Pants (still); Glitter in Your Hair; Glitter in Your Eyebrows; Glitter in Your Armpits"
+title: "Bid Adieu to the Biggest Fashion Failures of the Year"
+description: "Happens every year."
 url: "https://fashion.allwomenstalk.com/bid-adieu-to-the-biggest-fashion-failures-of-the-year/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-01-11"
 ---
 
-# Bid Adieu to the Biggest Fashion Failures of the Year ...
+# Bid Adieu to the Biggest Fashion Failures of the Year
 
 Happens every year. Just like every other year before it, 2015 had a few questionable trends in fashion, beauty, hair, and makeup – trends that fashionistas, makeup gurus, and beauty aficionados don't want to see in 2016. I polled some friends, some readers, some random folks in my neighborhood who now think I'm weird, and these were the overwhelming responses. Do I agree? Well, you'll see – and I hope you'll tell me how you feel about them, too.
 
@@ -126,18 +126,18 @@ So, what do you think? Were these fashion failures or were they wins?
 
 ## Related Posts
 
-- [fashion inspos](https://fashion.allwomenstalk.com/style-and-fashion-inspos-from-a-cool-chick/)
-- [A Century of Fashion in under 3 Minutes ⏱ ...](https://fashion.allwomenstalk.com/a-century-of-fashion-in-under-minutes/)
-- [The Affordable New Fashion Line from a Victoria's ...](https://fashion.allwomenstalk.com/the-affordable-new-fashion-line-from-a-victorias-secret-model/)
-- [48 Stunning Fashion Inspo for Women Who Love to Tr...](https://fashion.allwomenstalk.com/stunning-fashion-inspo-for-women-who-love-to-travel/)
-- [Outrageous #OOTD: Whose Looks Are Slaying on Insta...](https://fashion.allwomenstalk.com/outrageous-ootd-whose-looks-are-slaying-on-instagram/)
+- [A Century of Fashion in under 3 Minutes ⏱](https://fashion.allwomenstalk.com/a-century-of-fashion-in-under-minutes/)
+- [The Affordable New Fashion Line from a Victoria's Secret Model](https://fashion.allwomenstalk.com/the-affordable-new-fashion-line-from-a-victorias-secret-model/)
+- [Outrageous #OOTD: Whose Looks Are Slaying on Instagram?](https://fashion.allwomenstalk.com/outrageous-ootd-whose-looks-are-slaying-on-instagram/)
+- [Prince's Best Looks over the Years Stylish People Will Appreciate!](https://fashion.allwomenstalk.com/princes-best-looks-over-the-years-stylish-people-will-appreciate/)
+- [48 Stunning Fashion Inspo for Women Who Love to Travel](https://fashion.allwomenstalk.com/stunning-fashion-inspo-for-women-who-love-to-travel/)
 - [lustworthy](https://makeup.allwomenstalk.com/lustworthy-fall-beauty-launches-to-drool-over-this-season/)
-- [142 Unbelievable Styles You Must See to Believe .....](https://streetstyle.allwomenstalk.com/unbelievable-styles-you-must-see-to-believe/)
-- [118 Haute Couture Beauty Inspos That Are Jaw Dropp...](https://fashion.allwomenstalk.com/haute-couture-beauty-inspos-that-are-jaw-droppingly-gorgeous/)
-- [Prince's Best Looks over the Years Stylish People ...](https://fashion.allwomenstalk.com/princes-best-looks-over-the-years-stylish-people-will-appreciate/)
-- [Amazing 2 Day Looks & 2 Night Looks Inspiration .....](https://fashion.allwomenstalk.com/amazing-day-looks-2-night-looks-inspiration/)
-- [Pick Worst Dressed at the Chanel Fall/Winter 2010-...](https://celebs.allwomenstalk.com/chanel-fallwinter/)
-- [10 Ugliest Celebrity Fashion Faux Pas of 2011 ...](https://celebs.allwomenstalk.com/ugliest-celebrity-fashion-faux-pas-of/)
+- [118 Haute Couture Beauty Inspos That Are Jaw Droppingly Gorgeous](https://fashion.allwomenstalk.com/haute-couture-beauty-inspos-that-are-jaw-droppingly-gorgeous/)
+- [142 Unbelievable Styles You Must See to Believe](https://streetstyle.allwomenstalk.com/unbelievable-styles-you-must-see-to-believe/)
+- [fashion inspos](https://fashion.allwomenstalk.com/style-and-fashion-inspos-from-a-cool-chick/)
+- [Amazing 2 Day Looks & 2 Night Looks Inspiration](https://fashion.allwomenstalk.com/amazing-day-looks-2-night-looks-inspiration/)
+- [Pick Worst Dressed at the Chanel Fall/Winter 2010-11 Fashion Show](https://celebs.allwomenstalk.com/chanel-fallwinter/)
+- [10 Ugliest Celebrity Fashion Faux Pas of 2011](https://celebs.allwomenstalk.com/ugliest-celebrity-fashion-faux-pas-of/)
 
 ## Site Information
 

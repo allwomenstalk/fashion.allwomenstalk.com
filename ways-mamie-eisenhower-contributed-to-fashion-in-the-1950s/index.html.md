@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Mamie Eisenhower Contributed to Fashion in the 1950s ..."
-description: "Love of Fashion; The New Look; Pink and More Pink; Extravagant Fur; Charm Bracelets"
+title: "7 Ways Mamie Eisenhower Contributed to Fashion in the 1950s"
+description: "I usually think of Jacqueline Kennedy Onassis as the iconic political woman of fashion, but Mamie Eisenhower was also well known for her fashion choices."
 url: "https://fashion.allwomenstalk.com/ways-mamie-eisenhower-contributed-to-fashion-in-the-1950s/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2024-01-08"
 ---
 
-# 7 Ways Mamie Eisenhower Contributed to Fashion in the 1950s ...
+# 7 Ways Mamie Eisenhower Contributed to Fashion in the 1950s
 
 I usually think of Jacqueline Kennedy Onassis as the iconic political woman of fashion, but Mamie Eisenhower was also well known for her fashion choices. Mamie greatly contributed to the fashion of the 1950s by wearing what was in style and, for the most part, wearing pieces that could be duplicated and afforded by the middle class. I have a feeling that people loved seeing what she wore almost as much as I love seeing what Kate Middleton wears. Certainly, her hair style was widely copied! Mamie Eisenhower may not be the first person you think of when you think of fashion, but she certainly does have her place in the fashion history of the 1950s.
 
@@ -45,18 +45,18 @@ Marling, Karal Ann. As Seen on TV -The Visual Culture of Everyday Life in the 19
 
 ## Related Posts
 
-- [fashion runway grand junction](https://fashion.allwomenstalk.com/unconventional-project-runway-outfits-you-have-to-see-to-believe/)
-- [quotes fashion designer](https://inspiration.allwomenstalk.com/best-designer-quotes-this-fashionista-holds-close-to-heart/)
-- [fashion faux paux](https://celebs.allwomenstalk.com/celebrity-fashion-faux-pas-that-you-wont-forget/)
-- [target collaborations fall 2023](https://fashion.allwomenstalk.com/great-designer-collaborations-with-target/)
-- [ahs coven looks](https://fashion.allwomenstalk.com/witchy-fashion-pieces-inspired-by-american-horror-story-coven/)
-- [religion outfits](https://celebs.allwomenstalk.com/quirkiest-paloma-faith-outfits-that-we-adore/)
-- [project runway outfits](https://fashion.allwomenstalk.com/project-runway-outfits-wed-love-to-wear/)
-- [unique looking celebrities](https://fashion.allwomenstalk.com/celebrities-with-a-unique-style-who-wear-fashion-with-no-apologies/)
 - [heavy models](https://fashion.allwomenstalk.com/plus-size-models-that-should-be-on-your-radar/)
+- [target collaborations fall 2023](https://fashion.allwomenstalk.com/great-designer-collaborations-with-target/)
+- [quotes fashion designer](https://inspiration.allwomenstalk.com/best-designer-quotes-this-fashionista-holds-close-to-heart/)
+- [religion outfits](https://celebs.allwomenstalk.com/quirkiest-paloma-faith-outfits-that-we-adore/)
+- [unique looking celebrities](https://fashion.allwomenstalk.com/celebrities-with-a-unique-style-who-wear-fashion-with-no-apologies/)
+- [fashion faux paux](https://celebs.allwomenstalk.com/celebrity-fashion-faux-pas-that-you-wont-forget/)
 - [loreal le smoky hollywood icon](https://celebs.allwomenstalk.com/of-hollywoods-newest-fashion-icons/)
-- [7 Most Fashionable First Ladies ...](https://fashion.allwomenstalk.com/7-most-fashionable-first-ladies/)
-- [5 Hollywood Moms with Great Street Style ...](https://allwomenstalk.com/5-hollywood-moms-with-great-street-style/)
+- [project runway outfits](https://fashion.allwomenstalk.com/project-runway-outfits-wed-love-to-wear/)
+- [ahs coven looks](https://fashion.allwomenstalk.com/witchy-fashion-pieces-inspired-by-american-horror-story-coven/)
+- [fashion runway grand junction](https://fashion.allwomenstalk.com/unconventional-project-runway-outfits-you-have-to-see-to-believe/)
+- [7 Most Fashionable First Ladies](https://fashion.allwomenstalk.com/7-most-fashionable-first-ladies/)
+- [5 Hollywood Moms with Great Street Style](https://allwomenstalk.com/5-hollywood-moms-with-great-street-style/)
 
 ## Site Information
 

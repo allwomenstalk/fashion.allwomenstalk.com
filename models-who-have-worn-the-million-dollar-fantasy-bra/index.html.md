@@ -1,12 +1,12 @@
 ---
-title: "13 Models Who Have Worn the Million Dollar Fantasy Bra ..."
-description: "Candice Swanepoel – 2013; Alessandra Ambrosio – 2012; Miranda Kerr – 2011; Adriana Lima – 2010; Marisa Miller - 2009"
+title: "13 Models Who Have Worn the Million Dollar Fantasy Bra"
+description: "Each year, the Victoria’s Secret models hold a fashion show and one Angel has the honor of wearing the million dollar fantasy bra."
 url: "https://fashion.allwomenstalk.com/models-who-have-worn-the-million-dollar-fantasy-bra/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 13 Models Who Have Worn the Million Dollar Fantasy Bra ...
+# 13 Models Who Have Worn the Million Dollar Fantasy Bra
 
 Each year, the Victoria’s Secret models hold a fashion show and one Angel has the honor of wearing the million dollar fantasy bra. Well, the original fantasy bra worn by Claudia Schiffer was ONLY $1 million, and that wasn’t even in a fashion show. Heidi Klum actually modeled the first million dollar fantasy bra in the runway show in 2001. Read all about it.
 
@@ -94,16 +94,16 @@ After the show, the bras are available for purchase, but no takers since its inc
 
 - [hose for girls](https://diy.allwomenstalk.com/unique-ways-to-use-panty-hose/)
 - [celebrity in lingerie](https://fashion.allwomenstalk.com/beautiful-celebrity-lingerie-ranges/)
-- [underwear showing above jeans trend](https://fashion.allwomenstalk.com/bizarre-underwear-trends-from-the-last-century/)
 - [what is midriff tops](https://fashion.allwomenstalk.com/adorable-crop-tops-to-show-off-your-midriff/)
-- [hand washing bras](https://fashion.allwomenstalk.com/brilliant-bra-hacks-that-your-breasts-will-thank-you-for/)
+- [honeydew intimates reviews](https://fashion.allwomenstalk.com/sexy-and-snuggly-sleepwear-suggestions-from-nordstrom/)
 - [bitter look style](https://fashion.allwomenstalk.com/bitter-lollipop-brings-sweet-style-to-busty-girls/)
+- [exclusively kristen](https://fashion.allwomenstalk.com/exclusively-kristen-is-exclusively-for-bustier-fashionistas/)
 - [not well endowed](https://beauty.allwomenstalk.com/reasons-you-should-love-your-small-boobs/)
 - [underwear women types](https://fashion.allwomenstalk.com/types-of-panties-and-when-to-wear-each-one/)
-- [honeydew intimates reviews](https://fashion.allwomenstalk.com/sexy-and-snuggly-sleepwear-suggestions-from-nordstrom/)
-- [exclusively kristen](https://fashion.allwomenstalk.com/exclusively-kristen-is-exclusively-for-bustier-fashionistas/)
-- [7 Dresses Tyra Banks Shouldn't Have Worn ...](https://celebs.allwomenstalk.com/dresses-tyra-banks-shouldnt-have-worn/)
-- [7 Successful Celebrity Fashion Lines ...](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
+- [hand washing bras](https://fashion.allwomenstalk.com/brilliant-bra-hacks-that-your-breasts-will-thank-you-for/)
+- [underwear showing above jeans trend](https://fashion.allwomenstalk.com/bizarre-underwear-trends-from-the-last-century/)
+- [7 Dresses Tyra Banks Shouldn't Have Worn](https://celebs.allwomenstalk.com/dresses-tyra-banks-shouldnt-have-worn/)
+- [7 Successful Celebrity Fashion Lines](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
 
 ## Site Information
 

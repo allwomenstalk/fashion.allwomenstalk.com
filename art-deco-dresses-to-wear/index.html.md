@@ -1,9 +1,9 @@
 ---
 title: "7 Stunning Art Deco Dresses to Wear for Gatsby Glamour"
-description: "Beaded Art Deco Dress; Geometric Art Deco Dress; Embellished Art Deco Dress; Fringe Art Deco Dress; Graphic Art Deco Dress"
+description: "The ‘20s swung their way back onto the style scene with all that jazz, bringing the hottest art deco dresses to wear from the high-spirited era of the…"
 url: "https://fashion.allwomenstalk.com/art-deco-dresses-to-wear/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-08-07"
 ---
 
 # 7 Stunning Art Deco Dresses to Wear for Gatsby Glamour
@@ -70,18 +70,18 @@ Put the great back into Great Gatsby fashion with modern art deco inspiration fr
 
 ## Related Posts
 
-- [modern vintage bridesmaid dresses](https://wedding.allwomenstalk.com/beautiful-alfred-angelo-bridesmaid-dresses/)
-- [vivienne westwood pink wedding dress](https://wedding.allwomenstalk.com/beautiful-movie-wedding-dresses/)
-- [alfred angelo flower girl dress](https://wedding.allwomenstalk.com/gorgeous-alfred-angelo-wedding-dresses/)
-- [strapless ruffle wedding dress](https://wedding.allwomenstalk.com/playful-ruffle-wedding-dresses/)
 - [modern lace wedding dress](https://wedding.allwomenstalk.com/gorgeous-lace-wedding-gowns/)
-- [cute holiday dresses](https://fashion.allwomenstalk.com/cute-holiday-dresses/)
-- [bridesmaid dresses winter wedding](https://wedding.allwomenstalk.com/lovely-winter-bridesmaids-dresses/)
-- [whats a halter dress](https://fashion.allwomenstalk.com/fashionable-halter-dresses/)
-- [halloween wedding](https://wedding.allwomenstalk.com/unusual-wedding-gowns/)
+- [vivienne westwood pink wedding dress](https://wedding.allwomenstalk.com/beautiful-movie-wedding-dresses/)
 - [red dress names](https://fashion.allwomenstalk.com/stunning-red-dresses-that-make-a-statement/)
-- [7 Jersey Dresses ...](https://fashion.allwomenstalk.com/jersey-dresses/)
-- [7 Tips to Dress for a Wedding ...](https://fashion.allwomenstalk.com/tips-to-dress-for-a-wedding/)
+- [cute holiday dresses](https://fashion.allwomenstalk.com/cute-holiday-dresses/)
+- [halloween wedding](https://wedding.allwomenstalk.com/unusual-wedding-gowns/)
+- [strapless ruffle wedding dress](https://wedding.allwomenstalk.com/playful-ruffle-wedding-dresses/)
+- [bridesmaid dresses winter wedding](https://wedding.allwomenstalk.com/lovely-winter-bridesmaids-dresses/)
+- [modern vintage bridesmaid dresses](https://wedding.allwomenstalk.com/beautiful-alfred-angelo-bridesmaid-dresses/)
+- [alfred angelo flower girl dress](https://wedding.allwomenstalk.com/gorgeous-alfred-angelo-wedding-dresses/)
+- [whats a halter dress](https://fashion.allwomenstalk.com/fashionable-halter-dresses/)
+- [7 Jersey Dresses](https://fashion.allwomenstalk.com/jersey-dresses/)
+- [7 Tips to Dress for a Wedding](https://fashion.allwomenstalk.com/tips-to-dress-for-a-wedding/)
 
 ## Site Information
 

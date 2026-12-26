@@ -1,12 +1,12 @@
 ---
-title: "8 High Waisted Shorts ..."
-description: "Carven High Waisted Wool-Crepe Shorts; Thread Social Jacquard Bow-Belt Shorts; Topshop Peach Pleated Waistband Shorts"
+title: "8 High Waisted Shorts"
+description: "A pair of high waisted shorts is a wardrobe staple these days. Look for shorts that sit at your natural waist and that come in tailored styles."
 url: "https://fashion.allwomenstalk.com/high-waisted-shorts/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 8 High Waisted Shorts ...
+# 8 High Waisted Shorts
 
 A pair of high waisted shorts is a wardrobe staple these days. Look for shorts that sit at your natural waist and that come in tailored styles. These shorts can easily be styled up or down and are versatile pieces to have in your wardrobe. Take a look at a few styles of high waisted shorts below.
 
@@ -69,16 +69,16 @@ When styling high waisted shorts, tuck blouses and shirts into them to accentuat
 
 - [burgundy leather shorts](https://fashion.allwomenstalk.com/luxe-leather-shorts/)
 - [what does pineapple shorts mean](https://fashion.allwomenstalk.com/fun-pineapple-print-clothes-and-accessories/)
-- [clashing clothes](https://fashion.allwomenstalk.com/clothes-with-cool-clashing-prints/)
 - [is paisley out of style](https://fashion.allwomenstalk.com/stylish-paisley-clothes-for-now/)
-- [outfits 2013](https://fashion.allwomenstalk.com/great-glastonbury-outfits-to-recreate/)
-- [cute trendy graphic tees](https://fashion.allwomenstalk.com/cute-and-cool-graphic-tees-thatll-make-you-smile/)
 - [inexpensive clothing catalogs](https://fashion.allwomenstalk.com/inexpensive-places-to-shop-online-that-every-fashion-lover-will-love/)
 - [shorts formal](https://fashion.allwomenstalk.com/formal-shorts-you-wont-be-able-to-resist/)
 - [french autumn style](https://fashion.allwomenstalk.com/french-pieces-your-wardrobe-needs-and-some-great-french-fashion-advice/)
 - [save spend splurge](https://fashion.allwomenstalk.com/items-of-clothing-to-splurge-and-save-on/)
-- [8 Wide Waist Belts ...](https://fashion.allwomenstalk.com/wide-waist-belts/)
-- [8 Great Spring Skirts ...](https://fashion.allwomenstalk.com/great-spring-skirts/)
+- [clashing clothes](https://fashion.allwomenstalk.com/clothes-with-cool-clashing-prints/)
+- [outfits 2013](https://fashion.allwomenstalk.com/great-glastonbury-outfits-to-recreate/)
+- [cute trendy graphic tees](https://fashion.allwomenstalk.com/cute-and-cool-graphic-tees-thatll-make-you-smile/)
+- [8 Wide Waist Belts](https://fashion.allwomenstalk.com/wide-waist-belts/)
+- [8 Great Spring Skirts](https://fashion.allwomenstalk.com/great-spring-skirts/)
 
 ## Site Information
 

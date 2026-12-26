@@ -1,12 +1,12 @@
 ---
-title: "Why You *MUST* Champion Sustainable Fashion ..."
-description: "By its very nature, fashion is not an industry that you would immediately associate with being truly sustainable. The fact that the entire fashion world…"
+title: "Why You *MUST* Champion Sustainable Fashion"
+description: "By its very nature, fashion is not an industry that you would immediately associate with being truly sustainable."
 url: "https://fashion.allwomenstalk.com/why-you-must-champion-sustainable-fashion/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
-# Why You \*MUST\* Champion Sustainable Fashion ...
+# Why You \*MUST\* Champion Sustainable Fashion
 
 By its very nature, fashion is not an industry that you would immediately associate with being truly sustainable. The fact that the entire fashion world revolves around and depends on the ins and outs of the latest trends forces consumers to continually buy new products and throw the other ones out. I think it's fair to say that as the world’s population has begun to become more ethically minded and environmentally conscious as a whole, there has been an increase in interest in the few and far between figures in the fashion world that are making an effort to do something about its issues of non-sustainability. Here are just a few reasons **why you MUST champion sustainable fashion**.
 
@@ -38,18 +38,18 @@ Alternatively, you can make the choice not to add to the supply and demand for f
 
 ## Related Posts
 
-- [17 Facts About Ralph Lauren Fashion Brand That Wil...](https://fashion.allwomenstalk.com/facts-ralph-lauren-fashion-brand/)
-- [10 Major Differences between Fashion and Style …](https://fashion.allwomenstalk.com/major-differences-fashion-style/)
-- [Why We Have a Passion for Guy Fashion ...](https://fashion.allwomenstalk.com/why-we-have-a-passion-for-guy-fashion/)
-- [new york aesthetics](https://allwomenstalk.com/nyc-aesthetic-how-new-yorkers-maintain-appearance/)
-- [20 Must-Know Facts About Hermes Fashion House …](https://fashion.allwomenstalk.com/hermes-fashion-house-facts/)
-- [The Last Empress of Fashion ...](https://bilbr.com/the-last-empress-of-fashion/)
+- [The Last Empress of Fashion](https://bilbr.com/the-last-empress-of-fashion/)
+- [Why We Have a Passion for Guy Fashion](https://fashion.allwomenstalk.com/why-we-have-a-passion-for-guy-fashion/)
 - [Top Fashion Brands Worldwide](https://fashion.allwomenstalk.com/top-fashion-brands-worldwide/)
-- [15 Iconic Fashion Designers Who Redefined the Fash...](https://fashion.allwomenstalk.com/iconic-fashion-designers-who-shaped-industry/)
-- [17 Must-Know Facts about Celine Fashion House …](https://fashion.allwomenstalk.com/celine-fashion-house-facts/)
-- [Wannalooks - Your One-Stop Destination for Inspira...](https://allwomenstalk.com/wannalooks-inspiration-trends-fashion/)
-- [7 Must Know Fashion Tips ...](https://allwomenstalk.com/7-must-know-fashion-tips/)
-- [8 Reasons to Try Making Your Own Clothes ...](https://allwomenstalk.com/8-reasons-to-try-making-your-own-clothes/)
+- [new york aesthetics](https://allwomenstalk.com/nyc-aesthetic-how-new-yorkers-maintain-appearance/)
+- [15 Iconic Fashion Designers Who Redefined the Fashion Industry](https://fashion.allwomenstalk.com/iconic-fashion-designers-who-shaped-industry/)
+- [Wannalooks - Your One-Stop Destination for Inspiration, Trends, and Everything You'll Love](https://allwomenstalk.com/wannalooks-inspiration-trends-fashion/)
+- [17 Must-Know Facts about Celine Fashion House](https://fashion.allwomenstalk.com/celine-fashion-house-facts/)
+- [20 Must-Know Facts About Hermes Fashion House](https://fashion.allwomenstalk.com/hermes-fashion-house-facts/)
+- [10 Major Differences between Fashion and Style](https://fashion.allwomenstalk.com/major-differences-fashion-style/)
+- [17 Facts About Ralph Lauren Fashion Brand That Will Amaze You](https://fashion.allwomenstalk.com/facts-ralph-lauren-fashion-brand/)
+- [7 Must Know Fashion Tips](https://allwomenstalk.com/7-must-know-fashion-tips/)
+- [8 Reasons to Try Making Your Own Clothes](https://allwomenstalk.com/8-reasons-to-try-making-your-own-clothes/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "Celebrating Iconic Women: Coco de Mer and Dame Denise Lewis Campaign"
-description: "Dame Denise Lewis: A Living Icon Reimagined; The Icons Collection: More Than Lingerie; Celebrating Every Stage: Evolution in Motion"
+description: "There’s a certain electricity in the air when you see a woman fully owning her power."
 url: "https://fashion.allwomenstalk.com/icons-collection-coco-de-mer-female-power/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2025-09-25"
 ---
 
 # Celebrating Iconic Women: Coco de Mer and Dame Denise Lewis Campaign

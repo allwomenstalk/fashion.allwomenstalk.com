@@ -1,12 +1,12 @@
 ---
-title: "7 Fashion Myths Every Curvy Girl Should Ignore ..."
-description: "Horizontal Hell…; Boobs and Knits = No…; Black is Best…; Peplums Are Only for the Catwalk…; Plain Pants Slim Your Butt…"
+title: "7 Fashion Myths Every Curvy Girl Should Ignore"
+description: "Last week, the media hit back at fashion myths that have blighted us for years."
 url: "https://fashion.allwomenstalk.com/fashion-myths-every-curvy-girl-should-ignore/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Fashion Myths Every Curvy Girl Should Ignore ...
+# 7 Fashion Myths Every Curvy Girl Should Ignore
 
 Last week, the media hit back at fashion myths that have blighted us for years. After a press release claiming to contain dressing advice for “bigger” girls was circulated, containing a large number of these myths, we decided to take back dressing for everyone. The fashion myths were quickly torn apart, and the PR agency received a few choice words, too. Interested in the myths? Here are the top fashion myths when it comes to dressing curves, and what to do instead.
 
@@ -56,18 +56,18 @@ Fashion myths don’t help anybody: they might be made with the best intentions,
 
 ## Related Posts
 
-- [7 Starry Printed Pieces to Add to Your Wardrobes T...](https://bags.allwomenstalk.com/starry-printed-pieces-to-add-to-your-wardrobes-this-season/)
-- [chic outlet shopping village](https://travel.allwomenstalk.com/chic-outlet-shopping-destinations-that-are-perfect-for-a-shopaholic/)
-- [7 Pieces of Clothing That Will Last You Year in an...](https://fashion.allwomenstalk.com/pieces-of-clothing-that-will-last-you-year-in-and-year-out/)
-- [7 Things Your Clothing Colours Say about You ...](https://fashion.allwomenstalk.com/things-your-clothing-colours-say-about-you/)
-- [7 Designer-Inspired Affordable Printed Sweaters Th...](https://fashion.allwomenstalk.com/designer-inspired-affordable-printed-sweaters-that-wont-break-the-bank/)
+- [9 Excellent Web Sites for plus Size Clothing](https://fashion.allwomenstalk.com/excellent-web-sites-for-plus-size-clothing/)
+- [7 Fashion Staples for plus Size Girls This Fall](https://fashion.allwomenstalk.com/fashion-staples-for-plus-size-girls-this-fall/)
+- [7 Things Your Clothing Colours Say about You](https://fashion.allwomenstalk.com/things-your-clothing-colours-say-about-you/)
+- [7 Starry Printed Pieces to Add to Your Wardrobes This Season](https://bags.allwomenstalk.com/starry-printed-pieces-to-add-to-your-wardrobes-this-season/)
 - [geometric prints fashion](https://fashion.allwomenstalk.com/stunning-geometric-prints-that-make-an-awesome-fashion-statement/)
+- [7 Pieces of Clothing That Will Last You Year in and Year out](https://fashion.allwomenstalk.com/pieces-of-clothing-that-will-last-you-year-in-and-year-out/)
+- [chic outlet shopping village](https://travel.allwomenstalk.com/chic-outlet-shopping-destinations-that-are-perfect-for-a-shopaholic/)
 - [loreal paris eyeshadow mega blinged brilliant](https://parenting.allwomenstalk.com/cool-clothing-shops-for-kids-that-will-not-disappoint/)
-- [7 Fashion Staples for plus Size Girls This Fall .....](https://fashion.allwomenstalk.com/fashion-staples-for-plus-size-girls-this-fall/)
-- [9 Staple Clothing Items for Fall That Your Wardrob...](https://fashion.allwomenstalk.com/staple-clothing-items-for-fall-that-your-wardrobe-is-incomplete-without/)
-- [9 Excellent Web Sites for plus Size Clothing ...](https://fashion.allwomenstalk.com/excellent-web-sites-for-plus-size-clothing/)
-- [8 Style Tips Every Girl Should Know ...](https://allwomenstalk.com/8-style-tips-every-girl-should-know/)
-- [7 Best Fashion Tips for Curvy Teens ...](https://allwomenstalk.com/7-best-fashion-tips-for-curvy-teens/)
+- [7 Designer-Inspired Affordable Printed Sweaters That Won't Break the Bank](https://fashion.allwomenstalk.com/designer-inspired-affordable-printed-sweaters-that-wont-break-the-bank/)
+- [9 Staple Clothing Items for Fall That Your Wardrobe is Incomplete without](https://fashion.allwomenstalk.com/staple-clothing-items-for-fall-that-your-wardrobe-is-incomplete-without/)
+- [8 Style Tips Every Girl Should Know](https://allwomenstalk.com/8-style-tips-every-girl-should-know/)
+- [7 Best Fashion Tips for Curvy Teens](https://allwomenstalk.com/7-best-fashion-tips-for-curvy-teens/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Bitter Lollipop Brings Sweet Style to Busty Girls ..."
-description: "Busty girls have a very special set of problems. Going down the stairs is sometimes scary because you can't see over the swell of your breasts. Running and…"
+title: "Bitter Lollipop Brings Sweet Style to Busty Girls"
+description: "Busty girls have a very special set of problems. Going down the stairs is sometimes scary because you can't see over the swell of your breasts."
 url: "https://fashion.allwomenstalk.com/bitter-lollipop-brings-sweet-style-to-busty-girls/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# Bitter Lollipop Brings Sweet Style to Busty Girls ...
+# Bitter Lollipop Brings Sweet Style to Busty Girls
 
 Busty girls have a very special set of problems. Going down the stairs is sometimes scary because you can't see over the swell of your breasts. Running and jumping are dangerous activities. When eating, you will likely end up with a treasure trove of crumbs down your bra. Buttons pop and bulge, coats and blazers don't fasten, and dresses never fit quite right. In fact, clothing is a huge issue for girls with large busts. There seems to be a distressing lack of fashionable options – but that's a niche that Kelly Roberts, the genius behind [Bitter Lollipop](https://goo.gl/9vlQKH), is filling admirably.
 
@@ -24,18 +24,18 @@ Bitter Lollipop's future is a bright one, with plans to expand into more formal 
 
 ## Related Posts
 
-- [hand washing bras](https://fashion.allwomenstalk.com/brilliant-bra-hacks-that-your-breasts-will-thank-you-for/)
-- [underwear women types](https://fashion.allwomenstalk.com/types-of-panties-and-when-to-wear-each-one/)
-- [not well endowed](https://beauty.allwomenstalk.com/reasons-you-should-love-your-small-boobs/)
-- [rippable lingerie](https://fashion.allwomenstalk.com/adorable-but-affordable-sites-for-buying-lingerie/)
-- [warrior pose](https://fitness.allwomenstalk.com/yoga-poses-thatll-keep-your-breasts-firm-and-fabulous/)
-- [lace babydoll](https://fashion.allwomenstalk.com/pieces-of-babydoll-lingerie-to-tease-and-tempt/)
-- [underwear showing above jeans trend](https://fashion.allwomenstalk.com/bizarre-underwear-trends-from-the-last-century/)
-- [Here Are the 7 Most Common Causes of Saggy Breasts...](https://beauty.allwomenstalk.com/here-are-the-most-common-causes-of-saggy-breasts/)
 - [exclusively kristen](https://fashion.allwomenstalk.com/exclusively-kristen-is-exclusively-for-bustier-fashionistas/)
+- [not well endowed](https://beauty.allwomenstalk.com/reasons-you-should-love-your-small-boobs/)
+- [underwear women types](https://fashion.allwomenstalk.com/types-of-panties-and-when-to-wear-each-one/)
+- [hand washing bras](https://fashion.allwomenstalk.com/brilliant-bra-hacks-that-your-breasts-will-thank-you-for/)
+- [underwear showing above jeans trend](https://fashion.allwomenstalk.com/bizarre-underwear-trends-from-the-last-century/)
 - [lingerie for valentines day](https://fashion.allwomenstalk.com/best-lingerie-options-to-wear-on-valentines-day/)
-- [Beauty Soundbites \[ Lips \] ...](https://allwomenstalk.com/beauty-soundbites-lips/)
-- [Kissably Fresh ...](https://allwomenstalk.com/kissably-fresh/)
+- [rippable lingerie](https://fashion.allwomenstalk.com/adorable-but-affordable-sites-for-buying-lingerie/)
+- [Here Are the 7 Most Common Causes of Saggy Breasts](https://beauty.allwomenstalk.com/here-are-the-most-common-causes-of-saggy-breasts/)
+- [lace babydoll](https://fashion.allwomenstalk.com/pieces-of-babydoll-lingerie-to-tease-and-tempt/)
+- [warrior pose](https://fitness.allwomenstalk.com/yoga-poses-thatll-keep-your-breasts-firm-and-fabulous/)
+- [Beauty Soundbites \[ Lips \]](https://allwomenstalk.com/beauty-soundbites-lips/)
+- [Kissably Fresh](https://allwomenstalk.com/kissably-fresh/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "What's the Buzz About Alo Yoga's Latest Grey Wash Line?"
-description: "The Charm of Elegance; Why Grey Wash?; The Classic Lounge Legging; Versatility at its Best; Bringing It All Together"
+description: "Imagine waking up on a crisp morning, the sun gently peeking through your curtains."
 url: "https://fashion.allwomenstalk.com/alo-yoga-grey-wash-collection/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2025-03-23"
 ---
 
 # What's the Buzz About Alo Yoga's Latest Grey Wash Line?

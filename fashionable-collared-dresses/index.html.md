@@ -1,12 +1,12 @@
 ---
-title: "8 Fashionable Collared Dresses ..."
-description: "Topshop Crochet Shirt Dress; Topshop Pleat Midi Shirt Dress; Dorothy Perkins Nude Pearl Collar Dress; Topshop Crepe Shirt Dress; Carven Pique Polo Dress"
+title: "8 Fashionable Collared Dresses"
+description: "Collared dress styles are becoming increasingly popular. If anything, I think we can put it down to the Alexa Chung effect."
 url: "https://fashion.allwomenstalk.com/fashionable-collared-dresses/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Fashionable Collared Dresses ...
+# 8 Fashionable Collared Dresses
 
 **Collared dress styles are becoming** increasingly popular. If anything, I think we can put it down to the Alexa Chung effect. The look is a little bit preppy and a little bit vintage inspired, and it looks quite charming. The most popular style is the collared shirt dress, but there are a range of different designer interpretations of this trend out there. Take a look at a few examples of collared dresses below.
 
@@ -68,22 +68,20 @@ If really expensive clothes make you want to cry, then avert your eyes now. This
 
 A collared dress can be a great way to add some extra polish to your look. Sleeveless styles are perfect for the warmer months, and can be layered up during autumn and winter. Which of these collared dresses do you like best?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/15094562)
-
 ## Related Posts
 
 - [best stores to buy prom dresses](https://fashion.allwomenstalk.com/top-places-to-buy-prom-dresses/)
+- [9 Trendy Pale Dresses to Own](https://fashion.allwomenstalk.com/trendy-pale-dresses-to-own/)
+- [9 Stylish Dresses to Take You from Beach to Bar](https://fashion.allwomenstalk.com/stylish-dresses-to-take-you-from-beach-to-bar/)
 - [emmy bridal](https://wedding.allwomenstalk.com/amazing-bridal-looks-inspired-by-emmy-dresses/)
-- [party skirts](https://fashion.allwomenstalk.com/fabulous-flared-party-skirts/)
-- [9 Fashionable Party Frocks under $100 ...](https://fashion.allwomenstalk.com/fashionable-party-frocks-under-100/)
-- [8 Party Perfect Dresses under $50 ...](https://fashion.allwomenstalk.com/party-perfect-dresses-under-50/)
-- [9 Trendy Pale Dresses to Own ...](https://fashion.allwomenstalk.com/trendy-pale-dresses-to-own/)
-- [holiday cocktail outfits](https://fashion.allwomenstalk.com/cocktail-dresses-to-wear-for-the-holidays/)
-- [9 Stylish Dresses to Take You from Beach to Bar .....](https://fashion.allwomenstalk.com/stylish-dresses-to-take-you-from-beach-to-bar/)
-- [7 Gorgeous Items to Wear to a Fall Wedding ...](https://wedding.allwomenstalk.com/gorgeous-items-to-wear-to-a-fall-wedding/)
 - [loreal petite blinged brilliant](https://fashion.allwomenstalk.com/stylish-dress-shapes-for-short-women/)
-- [8 Draped Dresses ...](https://fashion.allwomenstalk.com/draped-dresses/)
-- [8 Pretty Fall Dresses ...](https://fashion.allwomenstalk.com/pretty-fall-dresses/)
+- [7 Gorgeous Items to Wear to a Fall Wedding](https://wedding.allwomenstalk.com/gorgeous-items-to-wear-to-a-fall-wedding/)
+- [9 Fashionable Party Frocks under $100](https://fashion.allwomenstalk.com/fashionable-party-frocks-under-100/)
+- [party skirts](https://fashion.allwomenstalk.com/fabulous-flared-party-skirts/)
+- [holiday cocktail outfits](https://fashion.allwomenstalk.com/cocktail-dresses-to-wear-for-the-holidays/)
+- [8 Party Perfect Dresses under $50](https://fashion.allwomenstalk.com/party-perfect-dresses-under-50/)
+- [8 Draped Dresses](https://fashion.allwomenstalk.com/draped-dresses/)
+- [8 Pretty Fall Dresses](https://fashion.allwomenstalk.com/pretty-fall-dresses/)
 
 ## Site Information
 

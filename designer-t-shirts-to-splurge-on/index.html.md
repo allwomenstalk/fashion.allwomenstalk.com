@@ -1,12 +1,12 @@
 ---
-title: "9 Designer T-Shirts to Splurge on ..."
-description: "T by Alexander Wang Classic Jersey T-Shirt; Theysken’s Theory Fiona Cotton T-Shirt; 3.1 Phillip Lim Silk Muscle Tee; Lanvin Chinese Lamé T-Shirt"
+title: "9 Designer T-Shirts to Splurge on"
+description: "Designer T-shirts can be worthwhile investment pieces for your wardrobe. The t-shirt is a wardrobe staple and the basis for so many outfit combinations."
 url: "https://fashion.allwomenstalk.com/designer-t-shirts-to-splurge-on/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 9 Designer T\-Shirts to Splurge on ...
+# 9 Designer T\-Shirts to Splurge on
 
 Designer T-shirts can be worthwhile investment pieces for your wardrobe. The t-shirt is a wardrobe staple and the basis for so many outfit combinations. Really treat yourself and look for designer t-shirts made from superior cottons or silk blends. Interesting details and embellishments are also worthwhile splashing out on. Take a look at a few designer t-shirts below.
 
@@ -75,18 +75,18 @@ From leather to lame, there are a range of designer t-shirts to choose from. A b
 
 ## Related Posts
 
-- [7 Trendy Fall Looks under $100.00 from 365HANGERS ...](https://fashion.allwomenstalk.com/trendy-fall-looks-under-100-from-365hangers/)
-- [7 Style Essentials to Keep Nearby ...](https://fashion.allwomenstalk.com/style-essentials-to-keep-nearby/)
-- [8 Fashion-Forward Sheer Tops ...](https://fashion.allwomenstalk.com/fashion-forward-sheer-tops/)
-- [trendy girl accessories](https://fashion.allwomenstalk.com/trendy-back-to-school-fashion-accessories/)
-- [racy outfit](https://fashion.allwomenstalk.com/items-that-make-any-outfit-sexy/)
-- [7 Fabulously Charming on-Trend Tie-Front Shirts .....](https://fashion.allwomenstalk.com/fabulously-charming-on-trend-tie-front-shirts/)
-- [7 Enticingly Beautiful and Great Consignment Bouti...](https://fashion.allwomenstalk.com/enticingly-beautiful-and-great-consignment-boutiques-to-check-out/)
-- [shops like modcloth](https://fashion.allwomenstalk.com/fab-online-fashion-stores/)
-- [8 of the Best Stores for a Quick Fashion Fix ...](https://fashion.allwomenstalk.com/of-the-best-stores-for-a-quick-fashion-fix/)
 - [i like the gucci the miu miu missoni](https://fashion.allwomenstalk.com/missoni-at-target-review/)
-- [9 Topshop Fabulous Finds ...](https://fashion.allwomenstalk.com/9-topshop-fabulous-finds/)
-- [8 Cute Tees for Fall ...](https://fashion.allwomenstalk.com/cute-tees-for-fall/)
+- [8 of the Best Stores for a Quick Fashion Fix](https://fashion.allwomenstalk.com/of-the-best-stores-for-a-quick-fashion-fix/)
+- [7 Enticingly Beautiful and Great Consignment Boutiques to Check out](https://fashion.allwomenstalk.com/enticingly-beautiful-and-great-consignment-boutiques-to-check-out/)
+- [racy outfit](https://fashion.allwomenstalk.com/items-that-make-any-outfit-sexy/)
+- [7 Style Essentials to Keep Nearby](https://fashion.allwomenstalk.com/style-essentials-to-keep-nearby/)
+- [7 Trendy Fall Looks under $100.00 from 365HANGERS](https://fashion.allwomenstalk.com/trendy-fall-looks-under-100-from-365hangers/)
+- [7 Fabulously Charming on-Trend Tie-Front Shirts](https://fashion.allwomenstalk.com/fabulously-charming-on-trend-tie-front-shirts/)
+- [trendy girl accessories](https://fashion.allwomenstalk.com/trendy-back-to-school-fashion-accessories/)
+- [shops like modcloth](https://fashion.allwomenstalk.com/fab-online-fashion-stores/)
+- [8 Fashion-Forward Sheer Tops](https://fashion.allwomenstalk.com/fashion-forward-sheer-tops/)
+- [9 Topshop Fabulous Finds](https://fashion.allwomenstalk.com/9-topshop-fabulous-finds/)
+- [8 Cute Tees for Fall](https://fashion.allwomenstalk.com/cute-tees-for-fall/)
 
 ## Site Information
 

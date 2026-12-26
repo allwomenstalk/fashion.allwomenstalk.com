@@ -3,7 +3,7 @@ title: "Pantone Color of the Year 2027: Reveal Date and the Aqua Splash Report"
 description: "Pantone’s first 2027 Color of the Year event is December 3. Here’s what the Aqua Splash report says and how to wear blue-green now."
 url: "https://fashion.allwomenstalk.com/pantone-color-of-the-year/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-11-30"
 ---
 
 # Pantone Color of the Year 2027: Reveal Date and the Aqua Splash Report

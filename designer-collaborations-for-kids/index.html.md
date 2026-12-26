@@ -1,12 +1,12 @@
 ---
-title: "8 Designer Collaborations for Kids ..."
-description: "Diane Von Furstenberg for Gap; Karen Walker for Uniqlo; Stella McCartney for Gap; Philip Treacy for Thomson; Missoni for Bugaboo"
+title: "8 Designer Collaborations for Kids"
+description: "Designer collaborations are big business and designer collaborations for kids are a growing market."
 url: "https://fashion.allwomenstalk.com/designer-collaborations-for-kids/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 8 Designer Collaborations for Kids ...
+# 8 Designer Collaborations for Kids
 
 Designer collaborations are big business and designer collaborations for kids are a growing market. When you think about it I guess these collaborations are targeted less at kids and more at their fashion conscious parents. Either way, big name designers like Diane von Furstenberg and Stella McCartney have all collaborated with different brands to create cute and stylish clothing for kids. The following is a list of designer collaborations for kids.
 
@@ -48,16 +48,16 @@ These are just some of the more popular designer clothing collaborations for kid
 
 - [stockholm fashion week](https://inspiration.allwomenstalk.com/fashion-weeks-around-the-world-and-what-to-expect/)
 - [spring street style risk taking over](https://streetstyle.allwomenstalk.com/gorgeous-spring-street-style-looks/)
-- [fashion forward trends](https://fashion.allwomenstalk.com/stunning-fashion-forward-trends-from-classic-films/)
-- [sf street style](https://streetstyle.allwomenstalk.com/most-fabulous-street-style-icons/)
-- [documentary fashion](https://movies.allwomenstalk.com/great-fashion-documentaries-to-watch/)
-- [where do celebrities sell their clothes](https://celebs.allwomenstalk.com/crazy-celebrities-who-make-fashion-sell-out/)
 - [this sporty](https://streetstyle.allwomenstalk.com/great-sporty-street-style-looks/)
+- [documentary fashion](https://movies.allwomenstalk.com/great-fashion-documentaries-to-watch/)
+- [sf street style](https://streetstyle.allwomenstalk.com/most-fabulous-street-style-icons/)
 - [best fashion and beauty websites](https://fashion.allwomenstalk.com/amazing-fashion-and-beauty-websites-you-have-to-check-out/)
-- [lady gaga's dresses](https://fashion.allwomenstalk.com/of-lady-gagas-most-outrageous-outfits-that-will-make-you-gasp/)
+- [where do celebrities sell their clothes](https://celebs.allwomenstalk.com/crazy-celebrities-who-make-fashion-sell-out/)
+- [fashion forward trends](https://fashion.allwomenstalk.com/stunning-fashion-forward-trends-from-classic-films/)
 - [english fashion styles for ladies](https://fashion.allwomenstalk.com/fabulous-british-fashion-icons-to-look-up-to/)
-- [8 Free Craft Items for Kids ...](https://parenting.allwomenstalk.com/8-free-craft-items-for-kids/)
-- [8 Amazingly Creative Family Gift Ideas ...](https://lifestyle.allwomenstalk.com/amazingly-creative-family-gift-ideas/)
+- [lady gaga's dresses](https://fashion.allwomenstalk.com/of-lady-gagas-most-outrageous-outfits-that-will-make-you-gasp/)
+- [8 Free Craft Items for Kids](https://parenting.allwomenstalk.com/8-free-craft-items-for-kids/)
+- [8 Amazingly Creative Family Gift Ideas](https://lifestyle.allwomenstalk.com/amazingly-creative-family-gift-ideas/)
 
 ## Site Information
 

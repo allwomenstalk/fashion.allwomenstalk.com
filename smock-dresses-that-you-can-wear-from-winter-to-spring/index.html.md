@@ -1,12 +1,12 @@
 ---
-title: "7 Smock Dresses That You Can Wear from Winter to Spring ..."
-description: "ASOS Sleeveless Denim Smock Dress; Forever 21 Heathered Smock Dress; Topshop Gingham Smock Dress; ASOS Denim Spot Smock Dress"
+title: "7 Smock Dresses That You Can Wear from Winter to Spring"
+description: "Smock dresses are an easy trend to wear thanks to their relaxed style."
 url: "https://fashion.allwomenstalk.com/smock-dresses-that-you-can-wear-from-winter-to-spring/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Smock Dresses That You Can Wear from Winter to Spring ...
+# 7 Smock Dresses That You Can Wear from Winter to Spring
 
 Smock dresses are an easy trend to wear thanks to their relaxed style. They’re the kind of no-brainer dresses that you can just slip on and walk out the door in. Smock dresses are also quite versatile as they’re perfect for layering in winter but are breezy enough to wear during the spring and summer months. Take a look at these smock dresses that will take you all the way from winter through to spring.
 
@@ -56,18 +56,18 @@ The smock dress is versatile and can be styled to suit anything from preppy to g
 
 ## Related Posts
 
-- [dress sporty](https://fashion.allwomenstalk.com/sporty-dresses-for-working-the-athletic-trend-in-style/)
-- [dresses for older bridesmaids](https://wedding.allwomenstalk.com/tips-for-choosing-dresses-for-bridesmaids-of-different-ages/)
 - [shoes to wear with tea length wedding dress](https://wedding.allwomenstalk.com/tips-to-shine-in-a-short-wedding-dress/)
-- [she's all that laney outfits](https://movies.allwomenstalk.com/memorable-prom-dresses-in-the-movies/)
 - [best sites for prom dresses](https://teen.allwomenstalk.com/places-to-shop-for-prom-dresses/)
 - [quirky wedding outfits](https://wedding.allwomenstalk.com/pretty-wedding-guest-outfits-that-will-get-you-noticed/)
+- [dresses for older bridesmaids](https://wedding.allwomenstalk.com/tips-for-choosing-dresses-for-bridesmaids-of-different-ages/)
+- [best places to get prom dresses](https://teen.allwomenstalk.com/places-to-buy-prom-dresses/)
 - [modcloth pink dress](https://fashion.allwomenstalk.com/beautiful-and-versatile-modcloth-dresses/)
 - [paris le stylo eye skirt](https://fashion.allwomenstalk.com/pretty-pastel-midi-skirts-to-wear-for-spring/)
+- [dress sporty](https://fashion.allwomenstalk.com/sporty-dresses-for-working-the-athletic-trend-in-style/)
 - [soroity initiation](https://teen.allwomenstalk.com/dresses-that-are-perfect-for-sorority-initiation/)
-- [best places to get prom dresses](https://teen.allwomenstalk.com/places-to-buy-prom-dresses/)
-- [7 Slip Dresses ...](https://fashion.allwomenstalk.com/slip-dresses/)
-- [7 Jersey Dresses ...](https://fashion.allwomenstalk.com/jersey-dresses/)
+- [she's all that laney outfits](https://movies.allwomenstalk.com/memorable-prom-dresses-in-the-movies/)
+- [7 Slip Dresses](https://fashion.allwomenstalk.com/slip-dresses/)
+- [7 Jersey Dresses](https://fashion.allwomenstalk.com/jersey-dresses/)
 
 ## Site Information
 

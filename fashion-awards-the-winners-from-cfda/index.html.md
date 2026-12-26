@@ -1,12 +1,12 @@
 ---
-title: "Fashion Awards: the Winners from CFDA 2015 ..."
-description: "Womenswear Designer of the Year – the Row; Menswear Designer of the Year – Tom Ford; Accessories Designer of the Year – Tabitha Simmons"
+title: "Fashion Awards: the Winners from CFDA 2015"
+description: "One of the most hotly-anticipated events in the fashion world is the annual CFDA gala."
 url: "https://fashion.allwomenstalk.com/fashion-awards-the-winners-from-cfda/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Fashion Awards: the Winners from CFDA 2015 ...
+# Fashion Awards: the Winners from CFDA 2015
 
 One of the most hotly-anticipated events in the fashion world is the annual CFDA gala. The Council of Fashion Designers of America presents prizes that are much coveted by the industry’s movers and shakers. The event has wide appeal – as shown by the choice of British comedian James Cordon as master of ceremonies this year- and naturally, the red carpet is massively reported and a must see for all fashionistas. So who were the 2015 CFDA winners?
 
@@ -62,18 +62,18 @@ Do you admire any of these designers and their creations?
 
 ## Related Posts
 
-- [44 of the Best Dressed at Lollapalooza 2015 Accord...](https://fashion.allwomenstalk.com/of-the-best-dressed-at-lollapalooza-according-to-the-style-gurus/)
-- [The Most Gorgeous Red Carpet Gowns of 2015 ...](https://fashion.allwomenstalk.com/the-most-gorgeous-red-carpet-gowns-of/)
-- [And the Best Dressed Celebrities at the Golden Glo...](https://fashion.allwomenstalk.com/and-the-best-dressed-celebrities-at-the-golden-globes-were/)
-- [The Best Dressed Celebrities at the 2016 Grammys W...](https://celebs.allwomenstalk.com/the-best-dressed-celebrities-at-the-grammys-are/)
-- [10 Stunning Looks from 2016 Oscars to Copy This Sp...](https://celebs.allwomenstalk.com/stunning-looks-from-oscars-to-copy-this-spring/)
-- [How Your Fav Star's Grammy Styles Have Changed ove...](https://fashion.allwomenstalk.com/how-your-fav-stars-grammy-styles-have-changed-over-the-years/)
-- [10 Stunning Looks from 2016 Golden Globes We Still...](https://celebs.allwomenstalk.com/stunning-looks-from-golden-globes-we-still-can-not-get-over/)
-- [And These Were the Winning Red Carpet Looks at the...](https://celebs.allwomenstalk.com/and-these-were-the-winning-red-carpet-looks-at-the-oscars/)
+- [44 of the Best Dressed at Lollapalooza 2015 According to the Style Gurus ... do You Agree?](https://fashion.allwomenstalk.com/of-the-best-dressed-at-lollapalooza-according-to-the-style-gurus/)
+- [The Most Gorgeous Red Carpet Gowns of 2015](https://fashion.allwomenstalk.com/the-most-gorgeous-red-carpet-gowns-of/)
+- [And the Best Dressed Celebrities at the Golden Globes 2016 Were](https://fashion.allwomenstalk.com/and-the-best-dressed-celebrities-at-the-golden-globes-were/)
+- [How Your Fav Star's Grammy Styles Have Changed over the Years](https://fashion.allwomenstalk.com/how-your-fav-stars-grammy-styles-have-changed-over-the-years/)
+- [And These Were the Winning Red Carpet Looks at the Oscars 2016](https://celebs.allwomenstalk.com/and-these-were-the-winning-red-carpet-looks-at-the-oscars/)
+- [The Best Celeb Instagram Photos from the 2016 Grammys](https://celebs.allwomenstalk.com/the-best-celeb-instagram-photos-from-the-grammys/)
+- [The Best Dressed Celebrities at the 2016 Grammys Were](https://celebs.allwomenstalk.com/the-best-dressed-celebrities-at-the-grammys-are/)
+- [10 Stunning Looks from 2016 Oscars to Copy This Spring](https://celebs.allwomenstalk.com/stunning-looks-from-oscars-to-copy-this-spring/)
+- [10 Stunning Looks from 2016 Golden Globes We Still Can Not Get over](https://celebs.allwomenstalk.com/stunning-looks-from-golden-globes-we-still-can-not-get-over/)
 - [These Celebrities Rocked the Met Gala Red Carpet!](https://fashion.allwomenstalk.com/these-celebrities-rocked-the-met-gala-red-carpet/)
-- [The Best Celeb Instagram Photos from the 2016 Gram...](https://celebs.allwomenstalk.com/the-best-celeb-instagram-photos-from-the-grammys/)
-- [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
-- [2010 Hollywood Style Awards ...](https://celebs.allwomenstalk.com/hollywood-style-awards/)
+- [The Best Dressed Women of 2010](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
+- [2010 Hollywood Style Awards](https://celebs.allwomenstalk.com/hollywood-style-awards/)
 
 ## Site Information
 

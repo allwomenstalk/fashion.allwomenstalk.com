@@ -1,12 +1,12 @@
 ---
-title: "7 '60s Fashion Trends You Can Still Wear Today ..."
-description: "Peter Pan Collars; Pelmets; Box Jackets; Bell Bottoms; False Eyelashes"
+title: "7 '60s Fashion Trends You Can Still Wear Today"
+description: "There is no denying that '60s fashion trends set the bar for risqué clothing for years to come."
 url: "https://fashion.allwomenstalk.com/60s-fashion-trends-you-can-still-wear-today/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 '60s Fashion Trends You Can Still Wear Today ...
+# 7 '60s Fashion Trends You Can Still Wear Today
 
 There is no denying that '60s fashion trends set the bar for risqué clothing for years to come. While we are long past the era that saw the sexual revolution explode, '60s fashion trends are still highly influential today. From the ultra racy pelmets to Peter Pan collars, fashion from our parents' and grandparents' era still looks fantastic. Here are seven you can give a whirl:
 
@@ -56,18 +56,18 @@ The 1960s era saw fashion become less stiff and more free. There are still eleme
 
 ## Related Posts
 
-- [gama naif](https://makeup.allwomenstalk.com/big-makeup-trends-for-spring/)
-- [spring 2014 fashion trends](https://fashion.allwomenstalk.com/spring-trends-you-can-start-wearing-now/)
-- [seventies fashion trends](https://fashion.allwomenstalk.com/fabulous-fashion-trends-from-the-70s-that-you-can-rock-today/)
-- [padlock necklace trend](https://jewelry.allwomenstalk.com/spring-jewelry-trends-you-can-rock/)
-- [contrast in fashion](https://fashion.allwomenstalk.com/unexpected-fashion-week-trends-and-how-to-wear-them/)
 - [we're of course trend](https://fashion.allwomenstalk.com/recurring-fashion-trends-from-my-childhood-and-yours/)
-- [english shoe designers](https://shoes.allwomenstalk.com/british-shoe-designers-that-are-on-trend-in/)
 - [overall trends](https://fashion.allwomenstalk.com/overall-trends-that-you-can-rock-this-year/)
+- [seventies fashion trends](https://fashion.allwomenstalk.com/fabulous-fashion-trends-from-the-70s-that-you-can-rock-today/)
+- [spring 2014 fashion trends](https://fashion.allwomenstalk.com/spring-trends-you-can-start-wearing-now/)
 - [lfw trends](https://fashion.allwomenstalk.com/lfw-trends-that-you-should-embrace-now/)
+- [english shoe designers](https://shoes.allwomenstalk.com/british-shoe-designers-that-are-on-trend-in/)
+- [padlock necklace trend](https://jewelry.allwomenstalk.com/spring-jewelry-trends-you-can-rock/)
+- [gama naif](https://makeup.allwomenstalk.com/big-makeup-trends-for-spring/)
+- [contrast in fashion](https://fashion.allwomenstalk.com/unexpected-fashion-week-trends-and-how-to-wear-them/)
 - [paris color riche stylo eye bottomless](https://makeup.allwomenstalk.com/spring-makeup-trends-that-every-woman-can-follow/)
-- [7 Stylish Spring Fashion Trends ...](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
-- [10 Autumn Trends You Can Wear Now ...](https://allwomenstalk.com/10-autumn-trends-you-can-wear-now/)
+- [7 Stylish Spring Fashion Trends](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
+- [10 Autumn Trends You Can Wear Now](https://allwomenstalk.com/10-autumn-trends-you-can-wear-now/)
 
 ## Site Information
 

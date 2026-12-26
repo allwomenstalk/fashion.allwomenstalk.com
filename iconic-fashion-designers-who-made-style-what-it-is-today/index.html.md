@@ -1,12 +1,12 @@
 ---
-title: "7 Iconic Fashion Designers Who Made Style What It is Today ..."
-description: "Charles Frederick Worth; Coco Chanel; Mainbocher; Christian Dior; Vivienne Westwood"
+title: "7 Iconic Fashion Designers Who Made Style What It is Today"
+description: "Fashion fades but style is eternal, and it is thanks to certain iconic fashion designers that we have consistent fashion patterns to follow."
 url: "https://fashion.allwomenstalk.com/iconic-fashion-designers-who-made-style-what-it-is-today/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 7 Iconic Fashion Designers Who Made Style What It is Today ...
+# 7 Iconic Fashion Designers Who Made Style What It is Today
 
 Fashion fades but style is eternal, and it is thanks to certain iconic fashion designers that we have consistent fashion patterns to follow. Now fashion isn't exactly a new creation. Look back to almost any point in history and you can see trends slipping in and out of obscurity. However, the ideas that we have of fashion as it is today are a sort of new phenomenon! Male and female iconic fashion designers have given rise to the catwalk cults that millions worship each year. Here is seven of history's finest:
 
@@ -54,18 +54,18 @@ There are almost too many iconic fashion designers to list here. Donna Karen, Ve
 
 ## Related Posts
 
-- [paris riche stylo icon](https://celebs.allwomenstalk.com/fashion-icons-and-where-you-should-shop-to-look-like-them/)
-- [riche le stylo eye hollywood icon](https://celebs.allwomenstalk.com/best-celebrity-designers-who-will-blow-your-mind/)
-- [celebrities at fashion week](https://celebs.allwomenstalk.com/celebrities-at-fashion-week-who-looked-amazing/)
-- [9 Spring Fashion Collections We Absolutely Love .....](https://fashion.allwomenstalk.com/spring-fashion-collections-we-absolutely-love/)
-- [9 Fashion Editors on Instagram Worth following ...](https://fashion.allwomenstalk.com/fashion-editors-on-instagram-worth-following/)
-- [green sweater matching pants](https://streetstyle.allwomenstalk.com/spring-street-style-looks-to-recreate-for/)
-- [7 Amazing Street Style Looks from LFW ...](https://streetstyle.allwomenstalk.com/amazing-street-style-looks-from-lfw/)
-- [7 Best Celebrity Styles You Need to Steal ...](https://celebs.allwomenstalk.com/best-celebrity-styles-you-need-to-steal/)
+- [7 Things Tommy Ton Taught Us about Street Style](https://streetstyle.allwomenstalk.com/things-tommy-ton-taught-us-about-street-style/)
 - [cecilia cassini clothing line](https://fashion.allwomenstalk.com/fabulous-young-designers-who-rock/)
-- [7 Things Tommy Ton Taught Us about Street Style .....](https://streetstyle.allwomenstalk.com/things-tommy-ton-taught-us-about-street-style/)
-- [10 Highly Influential and Most Famous Fashion Desi...](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
-- [7 Successful Celebrity Fashion Lines ...](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
+- [riche le stylo eye hollywood icon](https://celebs.allwomenstalk.com/best-celebrity-designers-who-will-blow-your-mind/)
+- [paris riche stylo icon](https://celebs.allwomenstalk.com/fashion-icons-and-where-you-should-shop-to-look-like-them/)
+- [7 Amazing Street Style Looks from LFW](https://streetstyle.allwomenstalk.com/amazing-street-style-looks-from-lfw/)
+- [celebrities at fashion week](https://celebs.allwomenstalk.com/celebrities-at-fashion-week-who-looked-amazing/)
+- [9 Spring Fashion Collections We Absolutely Love](https://fashion.allwomenstalk.com/spring-fashion-collections-we-absolutely-love/)
+- [9 Fashion Editors on Instagram Worth following](https://fashion.allwomenstalk.com/fashion-editors-on-instagram-worth-following/)
+- [green sweater matching pants](https://streetstyle.allwomenstalk.com/spring-street-style-looks-to-recreate-for/)
+- [7 Best Celebrity Styles You Need to Steal](https://celebs.allwomenstalk.com/best-celebrity-styles-you-need-to-steal/)
+- [10 Highly Influential and Most Famous Fashion Designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
+- [7 Successful Celebrity Fashion Lines](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
 
 ## Site Information
 

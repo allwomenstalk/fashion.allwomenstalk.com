@@ -1,9 +1,9 @@
 ---
 title: "Prince's Best Looks over the Years Stylish People Will Appreciate!"
-description: "This Statement Two Piece Suit from 1985; He Sure Loved (and Rocked) Purple!; Love the Print and the Headscarf; Fabulous Even in Black and White"
+description: "It goes without saying that the world will miss Prince dearly."
 url: "https://fashion.allwomenstalk.com/princes-best-looks-over-the-years-stylish-people-will-appreciate/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2016-04-23"
 ---
 
 # Prince's Best Looks over the Years Stylish People Will Appreciate!
@@ -118,16 +118,16 @@ Prince! It's impossible to pick a favorite, considering each one of these is so 
 
 ## Related Posts
 
-- [In the Name of All Things Love ,Fashion and Travel...](https://fashion.allwomenstalk.com/in-the-name-of-all-things-love-and-fashion/)
-- [Bold Girls Have Got to Try These 80 Statement Look...](https://makeup.allwomenstalk.com/bold-girls-have-got-to-try-these-statement-looks/)
-- [Amazing 2 Day Looks & 2 Night Looks Inspiration .....](https://fashion.allwomenstalk.com/amazing-day-looks-2-night-looks-inspiration/)
-- [fashion inspos](https://fashion.allwomenstalk.com/style-and-fashion-inspos-from-a-cool-chick/)
-- [142 Unbelievable Styles You Must See to Believe .....](https://streetstyle.allwomenstalk.com/unbelievable-styles-you-must-see-to-believe/)
-- [149 Style Inspirations Fit for a Queen ...](https://fashion.allwomenstalk.com/style-inspirations-fit-for-a-queen/)
-- [118 Haute Couture Beauty Inspos That Are Jaw Dropp...](https://fashion.allwomenstalk.com/haute-couture-beauty-inspos-that-are-jaw-droppingly-gorgeous/)
+- [48 Stunning Fashion Inspo for Women Who Love to Travel](https://fashion.allwomenstalk.com/stunning-fashion-inspo-for-women-who-love-to-travel/)
 - [lustworthy](https://makeup.allwomenstalk.com/lustworthy-fall-beauty-launches-to-drool-over-this-season/)
-- [139 Absolutely Stunning Style Looks to Envy (or Co...](https://fashion.allwomenstalk.com/absolutely-stunning-style-looks-to-envy-or-copy/)
-- [48 Stunning Fashion Inspo for Women Who Love to Tr...](https://fashion.allwomenstalk.com/stunning-fashion-inspo-for-women-who-love-to-travel/)
+- [118 Haute Couture Beauty Inspos That Are Jaw Droppingly Gorgeous](https://fashion.allwomenstalk.com/haute-couture-beauty-inspos-that-are-jaw-droppingly-gorgeous/)
+- [142 Unbelievable Styles You Must See to Believe](https://streetstyle.allwomenstalk.com/unbelievable-styles-you-must-see-to-believe/)
+- [fashion inspos](https://fashion.allwomenstalk.com/style-and-fashion-inspos-from-a-cool-chick/)
+- [Amazing 2 Day Looks & 2 Night Looks Inspiration](https://fashion.allwomenstalk.com/amazing-day-looks-2-night-looks-inspiration/)
+- [Bold Girls Have Got to Try These 80 Statement Looks](https://makeup.allwomenstalk.com/bold-girls-have-got-to-try-these-statement-looks/)
+- [In the Name of All Things Love ,Fashion and Travel](https://fashion.allwomenstalk.com/in-the-name-of-all-things-love-and-fashion/)
+- [139 Absolutely Stunning Style Looks to Envy (or Copy)](https://fashion.allwomenstalk.com/absolutely-stunning-style-looks-to-envy-or-copy/)
+- [149 Style Inspirations Fit for a Queen](https://fashion.allwomenstalk.com/style-inspirations-fit-for-a-queen/)
 - [Fashionable Hair Styles 2006: Eyes on Stars!](https://allwomenstalk.com/fashionable-hair-styles-eyes-on-stars/)
 - [Kate Middleton: New Style Icon](https://allwomenstalk.com/kate-middleton-new-style-icon/)
 

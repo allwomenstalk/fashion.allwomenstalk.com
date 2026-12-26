@@ -1,12 +1,12 @@
 ---
-title: "7 Sunglasses Trends for 2012 ..."
-description: "Cat Eye; Colored Lenses; Medium to Small Lenses; Plastic is Fantastic; Total UV Protection"
+title: "7 Sunglasses Trends for 2012"
+description: "Sunglasses Trends for this spring/summer season are fun, glam, bold, somewhat unexpected – ideal for all of you creative individuals as well as you folks…"
 url: "https://fashion.allwomenstalk.com/sunglasses-trends-for/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Sunglasses Trends for 2012 ...
+# 7 Sunglasses Trends for 2012
 
 **Sunglasses Trends** for this spring/summer season are fun, glam, bold, somewhat unexpected – ideal for all of you creative individuals as well as you folks who like to play it safe while keeping it chic and well put together as always. So many interesting summer trends, so many fabulous sunglasses for 2012… so let’s get started and let’s see which shades, colors and shapes are promising to be super-hot this year:
 
@@ -50,22 +50,20 @@ The last on my list of fabulous **sunglasses trends** are, of course, round shap
 
 Which **sunglasses trends** are you going to follow this year? I absolutely love all of these summer trends and I’m happy to notice that staying unique is going to be a piece of cake this year!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/22698277)
-
 ## Related Posts
 
-- [2012 fashion trends](https://fashion.allwomenstalk.com/top-summer-fashion-color-trends/)
-- [old fashion trends that should come back](https://fashion.allwomenstalk.com/trends-from-childhood-that-are-making-a-comeback/)
-- [old trends that should come back](https://fashion.allwomenstalk.com/good-old-trends-that-have-made-their-comeback/)
-- [maroon orange combination](https://fashion.allwomenstalk.com/most-fashionable-color-combinations-for-fall/)
-- [jersey shore makeup](https://beauty.allwomenstalk.com/beauty-trends-inspired-by-the-jersey-shore/)
-- [color trends 2012](https://wedding.allwomenstalk.com/wedding-color-trends-for/)
-- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/wardrobe-must-haves/)
 - [spring accessory trends](https://fashion.allwomenstalk.com/spring-accessory-trends/)
+- [jersey shore makeup](https://beauty.allwomenstalk.com/beauty-trends-inspired-by-the-jersey-shore/)
+- [old fashion trends that should come back](https://fashion.allwomenstalk.com/trends-from-childhood-that-are-making-a-comeback/)
+- [2012 fashion trends](https://fashion.allwomenstalk.com/top-summer-fashion-color-trends/)
+- [color trends 2012](https://wedding.allwomenstalk.com/wedding-color-trends-for/)
+- [maroon orange combination](https://fashion.allwomenstalk.com/most-fashionable-color-combinations-for-fall/)
+- [old trends that should come back](https://fashion.allwomenstalk.com/good-old-trends-that-have-made-their-comeback/)
+- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/wardrobe-must-haves/)
 - [celebrity hair colors](https://celebs.allwomenstalk.com/most-popular-celebrity-hair-colors-of/)
 - [mainstream fashions](https://fashion.allwomenstalk.com/alternative-fashions-that-are-now-mainstream/)
-- [7 Must- do Trends for 2012 ...](https://fashion.allwomenstalk.com/must-do-trends-for/)
-- [7 Food Trends That Will Feature Big in 2012 ...](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
+- [7 Must- do Trends for 2012](https://fashion.allwomenstalk.com/must-do-trends-for/)
+- [7 Food Trends That Will Feature Big in 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
 
 ## Site Information
 

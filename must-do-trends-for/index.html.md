@@ -28,7 +28,7 @@ Big fashion names such as Lanvin and Miu Miu agree on at least one thing – sat
 
 ## 5. Citrus Shades
 
-Hope you’ve invested in some good quality yellow and orange clothes and accessories last year because you’ll need them again soon! Yup, you heard well, citrus shades are still smoking hot which means they weren��t just a 2011 must-do but one of the **2012 trends** you’ll be glad to rock again and again and again!
+Hope you’ve invested in some good quality yellow and orange clothes and accessories last year because you’ll need them again soon! Yup, you heard well, citrus shades are still smoking hot which means they weren’t just a 2011 must-do but one of the **2012 trends** you’ll be glad to rock again and again and again!
 
 ## 6. Peplum
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Special Occasion Dresses for Women with an Hourglass Shape ..."
-description: "Pretty in Polka Dots; Sizzling under the Sea; Little Red Dress; Of Burgundy and Bows; Fun with Floral"
+title: "9 Special Occasion Dresses for Women with an Hourglass Shape"
+description: "People say that there are not a lot of nice dresses for women with an hourglass shape."
 url: "https://fashion.allwomenstalk.com/special-occasion-dresses-for-women-with-an-hourglass-shape/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 9 Special Occasion Dresses for Women with an Hourglass Shape ...
+# 9 Special Occasion Dresses for Women with an Hourglass Shape
 
 People say that there are not a lot of nice dresses for women with an hourglass shape. And it might be easy to feel the same, especially you’re traipsing from store to store, trying unsuccessfully to find the perfect dress for that old friend’s wedding/work party/date-with-the-flirty-barista-who-drew-hearts-in-your-coffee-for-six-weeks-before-asking-you-out. But never fear! I am here, I am also an hourglass, and I will stand with you in feminine solidarity! I have looked around for a bunch of dresses for women with an hourglass shape. Some are more formal than others, but all of them can be worn to special occasions where you want to look so good that you increase the general attractiveness of any room just by walking into it.
 
@@ -68,18 +68,18 @@ And there you have it! My grand parade of special occasion dresses for women wit
 
 ## Related Posts
 
-- [types of frocks](https://fashion.allwomenstalk.com/different-types-of-dresses-for-different-body-types/)
-- [what to wear to oscars themed party](https://fashion.allwomenstalk.com/dresses-to-wear-to-an-oscar-theme-party/)
 - [unique print dresses](https://fashion.allwomenstalk.com/cute-dresses-with-unique-prints-to-wear-this-fall/)
 - [modcloth refer a friend](https://fashion.allwomenstalk.com/fabulous-dresses-from-modcloth-for-the-holiday-season/)
-- [shoes to wear with tea length wedding dress](https://wedding.allwomenstalk.com/tips-to-shine-in-a-short-wedding-dress/)
-- [winter smocked dress](https://fashion.allwomenstalk.com/smock-dresses-that-you-can-wear-from-winter-to-spring/)
-- [dress creative](https://fashion.allwomenstalk.com/fantastically-creative-dresses-that-will-blow-your-mind/)
 - [jenny packham dresses wedding](https://wedding.allwomenstalk.com/gorgeous-wedding-dresses-from-jenny-packham/)
-- [skater dresses for women](https://fashion.allwomenstalk.com/cute-skater-dresses-for-spring/)
 - [most amazing wedding dresses](https://wedding.allwomenstalk.com/most-gorgeous-backs-of-wedding-dresses/)
-- [9 Amazing Celebrity Wedding Dresses ...](https://celebs.allwomenstalk.com/amazing-celebrity-wedding-dresses/)
-- [9 Stylish Swimsuits for plus-Sized Girls ...](https://fashion.allwomenstalk.com/stylish-swimsuits-for-plus-sized-girls/)
+- [types of frocks](https://fashion.allwomenstalk.com/different-types-of-dresses-for-different-body-types/)
+- [dress creative](https://fashion.allwomenstalk.com/fantastically-creative-dresses-that-will-blow-your-mind/)
+- [what to wear to oscars themed party](https://fashion.allwomenstalk.com/dresses-to-wear-to-an-oscar-theme-party/)
+- [skater dresses for women](https://fashion.allwomenstalk.com/cute-skater-dresses-for-spring/)
+- [winter smocked dress](https://fashion.allwomenstalk.com/smock-dresses-that-you-can-wear-from-winter-to-spring/)
+- [shoes to wear with tea length wedding dress](https://wedding.allwomenstalk.com/tips-to-shine-in-a-short-wedding-dress/)
+- [9 Amazing Celebrity Wedding Dresses](https://celebs.allwomenstalk.com/amazing-celebrity-wedding-dresses/)
+- [9 Stylish Swimsuits for plus-Sized Girls](https://fashion.allwomenstalk.com/stylish-swimsuits-for-plus-sized-girls/)
 
 ## Site Information
 

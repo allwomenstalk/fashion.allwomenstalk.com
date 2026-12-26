@@ -1,12 +1,12 @@
 ---
-title: "Remembering Karl Lagerfeld: a TRUE Fashion Icon in Every Sense ..."
-description: "Kendall Jenner; Cara Delevingne; Ines De La Fressange; Gemma Ward; Stella Tennant"
+title: "Remembering Karl Lagerfeld: a TRUE Fashion Icon in Every Sense"
+description: "The world of fashion is mourning one it’s greatest stars today, February 19, 2019, as news broke of the death of Karl Lagerfeld."
 url: "https://fashion.allwomenstalk.com/remembering-karl-lagerfeld-a-true-fashion-icon-in-every-sense/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Remembering Karl Lagerfeld: a TRUE Fashion Icon in Every Sense ...
+# Remembering Karl Lagerfeld: a TRUE Fashion Icon in Every Sense
 
 The world of fashion is mourning one it’s greatest stars today, February 19, 2019, as news broke of the death of Karl Lagerfeld. The German designer has passed away at the age of 85, but his impact on the industry will continue to be felt for ten times that. After emigrating to Paris from Germany as a young teen, Lagerfeld first became a design assistant for Pierre Balmain before going on to work for Chloe and Fendi in the 1960s. However, it is through his work with Chanel that the designer is most well known. His long career with iconic fashion house began in 1983, and his designs breathed new life into the label that was still suffering from the death of Coco Chanel ten years before. As Chanel’s creative director, Karl Lagerfeld secured his place in fashion history.
 
@@ -107,17 +107,17 @@ We’ve seen the women who this iconic fashion legend found inspiration in, and 
 ## Related Posts
 
 - [riche stylo timeless](https://fashion.allwomenstalk.com/secrets-to-timeless-style-revealed-by-los-angeles-tailor-and-designer-saverio-pisano/)
-- [gold by giles](https://allwomenstalk.com/going-for-gold-cq-checks-out-the-giles-deacon-for-new-look-collection/)
-- [the dark side of fashion](https://allwomenstalk.com/from-the-fringes-of-fashion-isabelle-explores-the-dark-side-of-charity-shopping/)
-- [Get 'in' with Tube Fashion](https://allwomenstalk.com/get-in-with-tube-fashion/)
-- [Fashion Misfit](https://allwomenstalk.com/fashion-misfit-catwalk-queen/)
 - [aoc suits](https://allwomenstalk.com/future-of-power-dressing-how-aoc-uses-fashion-to-empower-generation/)
-- [his/hers boutique](https://allwomenstalk.com/standard-style-his-and-hers-fashion-forward-boutique-couture-in-the-city-fashion-blog/)
-- [Colorforms for Fashionistas ...](https://allwomenstalk.com/colorforms-for-fashionistas/)
-- [From Trampy to Trendy](https://allwomenstalk.com/from-trampy-to-trendy/)
 - [minna fashion fotos](https://allwomenstalk.com/haute-couture-minna-fashion/)
-- [Fashion Week: Marc Bouwer ...](https://allwomenstalk.com/fashion-week-marc-bouwer/)
-- [Fashion Week: Diane Von Furstenberg ...](https://allwomenstalk.com/fashion-week-diane-von-furstenberg/)
+- [Colorforms for Fashionistas](https://allwomenstalk.com/colorforms-for-fashionistas/)
+- [From Trampy to Trendy](https://allwomenstalk.com/from-trampy-to-trendy/)
+- [his/hers boutique](https://allwomenstalk.com/standard-style-his-and-hers-fashion-forward-boutique-couture-in-the-city-fashion-blog/)
+- [Fashion Misfit](https://allwomenstalk.com/fashion-misfit-catwalk-queen/)
+- [gold by giles](https://allwomenstalk.com/going-for-gold-cq-checks-out-the-giles-deacon-for-new-look-collection/)
+- [Get 'in' with Tube Fashion](https://allwomenstalk.com/get-in-with-tube-fashion/)
+- [the dark side of fashion](https://allwomenstalk.com/from-the-fringes-of-fashion-isabelle-explores-the-dark-side-of-charity-shopping/)
+- [Fashion Week: Marc Bouwer](https://allwomenstalk.com/fashion-week-marc-bouwer/)
+- [Fashion Week: Diane Von Furstenberg](https://allwomenstalk.com/fashion-week-diane-von-furstenberg/)
 
 ## Site Information
 

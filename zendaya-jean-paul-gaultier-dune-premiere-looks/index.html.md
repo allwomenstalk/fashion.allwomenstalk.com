@@ -3,7 +3,7 @@ title: "Zendaya Wore Two Custom Gaultier Looks to the Dune Premiere"
 description: "Law Roach styled a sculptural sand-colored gown and a hooded bodysuit that brought Arrakis to the Los Angeles carpet."
 url: "https://fashion.allwomenstalk.com/zendaya-jean-paul-gaultier-dune-premiere-looks/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-03"
 ---
 
 # Zendaya Wore Two Custom Gaultier Looks to the Dune Premiere

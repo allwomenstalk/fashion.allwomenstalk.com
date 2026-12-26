@@ -1,12 +1,12 @@
 ---
-title: "AmfAR LA Inspiration Gala 2014: Best Dressed Celebs ..."
-description: "Lea Michele; ALESSANDRA AMBROSIO; Gwyneth Paltrow; January Jones; Dita Von Teese"
+title: "AmfAR LA Inspiration Gala 2014: Best Dressed Celebs"
+description: "At the 2014 amfAR LA Inspiration Gala, Tom Ford ruled the night."
 url: "https://fashion.allwomenstalk.com/amfar-la-inspiration-gala-best-dressed-celebs/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# AmfAR LA Inspiration Gala 2014: Best Dressed Celebs ...
+# AmfAR LA Inspiration Gala 2014: Best Dressed Celebs
 
 At the 2014 amfAR LA Inspiration Gala, Tom Ford ruled the night. Inside the incredible event, Gwyneth Paltrow hosted, Justin Timberlake and Coldplay put on amazing performances, and stars like Miley Cyrus and Rihanna honored the American designer with moving speeches. Some of those stars decided the best way to honor Tom Ford was by wearing his creations. Check out the best dressed:
 
@@ -56,18 +56,18 @@ Who do you think looked the best?
 
 ## Related Posts
 
-- [The Hunger Games: Mockingjay Premiere - What the S...](https://fashion.allwomenstalk.com/the-hunger-games-mockingjay-premiere-what-the-stars-wore-in-london/)
-- [Who Was Nominated for the 2015 Golden Globes? Full...](https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/)
-- [Here Are the Best Dressed Celebrities at the 2015 ...](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
-- [Who is 2014's Sexiest Man Alive? Find out Who Peop...](https://celebs.allwomenstalk.com/who-is-2014s-sexiest-man-alive-find-out-who-people-magazine-chose/)
-- [Critics' Choice Nominations Announced for 2015 Awa...](https://movies.allwomenstalk.com/critics-choice-nominations-announced-for-award-show/)
-- [Relive the Best Red Carpet Fashion from the Latin ...](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-latin-grammys/)
-- [MTV EMAs Recap: List of Winners & Red Carpet Fashi...](https://fashion.allwomenstalk.com/mtv-emas-recap-list-of-winners-red-carpet-fashion/)
-- [Beyonce, Sam Smith & Pharrell Lead in Grammy Nods ...](https://music.allwomenstalk.com/beyonce-sam-smith-pharrell-lead-in-grammy-nods-see-all-nominees-here/)
-- [Country Music Awards 2014 Recap: Red Carpet Arriva...](https://fashion.allwomenstalk.com/country-music-awards-recap-red-carpet-arrivals-winners/)
-- [Relive the Best Red Carpet Fashion from the Hollyw...](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-hollywood-film-awards/)
-- [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
-- [10 Best Dressed Celebrities of 2011 ...](https://fashion.allwomenstalk.com/best-dressed-celebrities-of/)
+- [Country Music Awards 2014 Recap: Red Carpet Arrivals & Winners](https://fashion.allwomenstalk.com/country-music-awards-recap-red-carpet-arrivals-winners/)
+- [The Hunger Games: Mockingjay Premiere - What the Stars Wore in London](https://fashion.allwomenstalk.com/the-hunger-games-mockingjay-premiere-what-the-stars-wore-in-london/)
+- [Relive the Best Red Carpet Fashion from the Hollywood Film Awards](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-hollywood-film-awards/)
+- [MTV EMAs Recap: List of Winners & Red Carpet Fashion](https://fashion.allwomenstalk.com/mtv-emas-recap-list-of-winners-red-carpet-fashion/)
+- [Who is 2014's Sexiest Man Alive? Find out Who People Magazine Chose!](https://celebs.allwomenstalk.com/who-is-2014s-sexiest-man-alive-find-out-who-people-magazine-chose/)
+- [Relive the Best Red Carpet Fashion from the Latin Grammys 2014](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-latin-grammys/)
+- [Beyonce, Sam Smith & Pharrell Lead in Grammy Nods - See All Nominees Here](https://music.allwomenstalk.com/beyonce-sam-smith-pharrell-lead-in-grammy-nods-see-all-nominees-here/)
+- [Who Was Nominated for the 2015 Golden Globes? Full List Here!](https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/)
+- [Critics' Choice Nominations Announced for 2015 Award Show](https://movies.allwomenstalk.com/critics-choice-nominations-announced-for-award-show/)
+- [Here Are the Best Dressed Celebrities at the 2015 Golden Globes](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
+- [The Best Dressed Women of 2010](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
+- [10 Best Dressed Celebrities of 2011](https://fashion.allwomenstalk.com/best-dressed-celebrities-of/)
 
 ## Site Information
 

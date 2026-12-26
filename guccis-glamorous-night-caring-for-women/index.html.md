@@ -1,12 +1,12 @@
 ---
-title: "Gucci's Fashion-Forward Looks Shine at Caring for Women Dinner ..."
-description: "A Night of Elegance and Purpose...; Kirsten Dunst's Timeless Grace...; Fashion with a Cause..."
+title: "Gucci's Fashion-Forward Looks Shine at Caring for Women Dinner"
+description: "A Night of Elegance and Purpose... The annual Kering Foundation’s Caring for Women Dinner in New York is not just another glamorous event."
 url: "https://fashion.allwomenstalk.com/guccis-glamorous-night-caring-for-women/"
 category: "accessories"
-last_updated: "2026-12-21"
+last_updated: "2025-09-22"
 ---
 
-# Gucci's Fashion\-Forward Looks Shine at Caring for Women Dinner ...
+# Gucci's Fashion\-Forward Looks Shine at Caring for Women Dinner
 
 ## A Night of Elegance and Purpose...
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Weird Fashion Trends from History ..."
-description: "Powdered Wigs; Foot-binding; High Hairlines; No Eyebrows; Chopines"
+title: "7 Weird Fashion Trends from History"
+description: "There are trends that exist today, like those really clumpy shoes that are popular at the moment - which I'll never see the appeal of - that seem faintly…"
 url: "https://fashion.allwomenstalk.com/weird-fashion-trends-from-history/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# 7 Weird Fashion Trends from History ...
+# 7 Weird Fashion Trends from History
 
 There are trends that exist today, like those really clumpy shoes that are popular at the moment - which I'll never see the appeal of - that seem faintly ridiculous, and this is true of most (if not all) historical fashion trends. They're so popular but not, in any conventional sense of the word, nice to look at or elegant. But weird fashion and beauty trends have always existed – they used to be even more extreme than they are now and, what's more, the extreme used to be the norm. To me, the fashion of a time is a unique insight into what the wider world was probably like; it was dictated by class, social conventions, gender roles, places – and fashion brings those people in history alive much more than facts and events can. If you think we have a rough time of things now, take a look at these weird historical fashion trends.
 
@@ -60,7 +60,6 @@ There are so many more weird and wonderful trends I could have included on this 
 
 - [2014 fashion trends](https://fashion.allwomenstalk.com/worst-fashion-trends-of/)
 - [mila and kia](https://fashion.allwomenstalk.com/fashion-trends-to-steal-from-mila-kunis/)
-- [2015 makeup looks](https://makeup.allwomenstalk.com/spring-makeup-trends-you-can-start-enjoying-now/)
 - [technology trends 2015](https://lifestyle.allwomenstalk.com/technology-trends-predicted-for/)
 - [what is tapas style food](https://food.allwomenstalk.com/of-the-hottest-food-trends-predicted-for/)
 - [popular names 2015](https://parenting.allwomenstalk.com/top-predicted-baby-names-for/)
@@ -68,8 +67,9 @@ There are so many more weird and wonderful trends I could have included on this 
 - [trending foods](https://food.allwomenstalk.com/foods-that-will-be-so-on-trend-this-year/)
 - [trendy eyeglasses 2015](https://fashion.allwomenstalk.com/sexy-eyewear-trends-for/)
 - [hot fashion trends](https://fashion.allwomenstalk.com/hot-fashion-trends-plus-size-girls-will-rock-this-spring/)
-- [2007 Fashion Trends ...](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
-- [7 Latest Fashion Trends to Try out ...](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
+- [2015 makeup looks](https://makeup.allwomenstalk.com/spring-makeup-trends-you-can-start-enjoying-now/)
+- [2007 Fashion Trends](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
+- [7 Latest Fashion Trends to Try out](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
 
 ## Site Information
 

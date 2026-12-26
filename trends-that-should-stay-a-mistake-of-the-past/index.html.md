@@ -1,12 +1,12 @@
 ---
-title: "7 Trends That Should Stay a Mistake of the past ..."
-description: "Shoulder Pads; Tie-Dye; Harem Pants; Overalls; Crocs"
+title: "7 Trends That Should Stay a Mistake of the past"
+description: "Worst trends to hit our wardrobes since the 70’s. I know you all wore at least 1 or 2 of these worst trends… whether you’ll admit it or not."
 url: "https://fashion.allwomenstalk.com/trends-that-should-stay-a-mistake-of-the-past/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Trends That Should Stay a Mistake of the past ...
+# 7 Trends That Should Stay a Mistake of the past
 
 **Worst trends** to hit our wardrobes since the 70’s. I know you all wore at least 1 or 2 of these worst trends… whether you’ll admit it or not. We could be forgiven for these horrible fashion sins once they departed our closets. However, if you sported any 3 of these worst trends together, you still have some serious community service to do. No white after Labor Day, sticking with current trends and never taking fashion advice from Lady Gaga. Fashion's worst trends can’t be nailed down to a list of seven, but these are at the top of my list.
 
@@ -54,22 +54,20 @@ Similar effect to the tie-dye shirt, and just as irritating for the eyes. The ac
 
 Don’t you think we should make a law, that once a decade has concluded, so does those **worst trends**? What do you think, which of these worst trends do you wish died with the 80’s?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/22558982)
-
 ## Related Posts
 
-- [7 Running Mistakes to Avoid ...](https://health.allwomenstalk.com/running-mistakes-to-avoid/)
-- [7 Main Headache Triggers to Avoid ...](https://health.allwomenstalk.com/main-headache-triggers-to-avoid/)
-- [8 Dirtiest Things You Touch Every Day ...](https://health.allwomenstalk.com/dirtiest-things-you-touch-every-day/)
-- [7 Things You Should Never Pay Full Price for ...](https://money.allwomenstalk.com/things-you-should-never-pay-full-price-for/)
-- [10 Things to Never Put on Facebook ...](https://lifestyle.allwomenstalk.com/things-to-never-put-on-facebook/)
+- [7 Running Mistakes to Avoid](https://health.allwomenstalk.com/running-mistakes-to-avoid/)
+- [10 Things to Never Put on Facebook](https://lifestyle.allwomenstalk.com/things-to-never-put-on-facebook/)
 - [things to never say to your boyfriend](https://love.allwomenstalk.com/things-to-never-say-to-his-parents/)
-- [10 Money Tips You Should NOT Follow ...](https://money.allwomenstalk.com/money-tips-you-should-not-follow/)
-- [9 Things to Never Put on Your Skin ...](https://skincare.allwomenstalk.com/things-to-never-put-on-your-skin/)
-- [8 Things You Should Stop Doing to Yourself ...](https://lifestyle.allwomenstalk.com/things-you-should-stop-doing-to-yourself/)
+- [10 Money Tips You Should NOT Follow](https://money.allwomenstalk.com/money-tips-you-should-not-follow/)
+- [9 Things to Never Put on Your Skin](https://skincare.allwomenstalk.com/things-to-never-put-on-your-skin/)
+- [8 Things You Should Stop Doing to Yourself](https://lifestyle.allwomenstalk.com/things-you-should-stop-doing-to-yourself/)
+- [7 Main Headache Triggers to Avoid](https://health.allwomenstalk.com/main-headache-triggers-to-avoid/)
 - [flirting faux pas](https://love.allwomenstalk.com/flirting-mistakes-you-dont-want-to-make/)
-- [10 Words That Need to Go Away ...](https://allwomenstalk.com/10-words-that-need-to-go-away/)
-- [5 Things You Want to Avoid ...](https://allwomenstalk.com/5-things-you-want-to-avoid/)
+- [8 Dirtiest Things You Touch Every Day](https://health.allwomenstalk.com/dirtiest-things-you-touch-every-day/)
+- [7 Things You Should Never Pay Full Price for](https://money.allwomenstalk.com/things-you-should-never-pay-full-price-for/)
+- [10 Words That Need to Go Away](https://allwomenstalk.com/10-words-that-need-to-go-away/)
+- [5 Things You Want to Avoid](https://allwomenstalk.com/5-things-you-want-to-avoid/)
 
 ## Site Information
 

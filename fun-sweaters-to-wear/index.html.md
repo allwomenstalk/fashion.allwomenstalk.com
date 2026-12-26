@@ -1,12 +1,12 @@
 ---
-title: "11 Fun Sweaters to Cosy up in ..."
-description: "Sheer Sleeve Sweater; ‘Modern Art’ Geometric Open Knit Pullover; Ted Baker London ‘Sugar Sweet’ Print Sweater; Valentino Bow Detail Pointelle Sweater"
+title: "11 Fun Sweaters to Cosy up in"
+description: "I know spring is here, but that does not mean that you can’t wear a few fun sweaters!"
 url: "https://fashion.allwomenstalk.com/fun-sweaters-to-wear/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-12-14"
 ---
 
-# 11 Fun Sweaters to Cosy up in ...
+# 11 Fun Sweaters to Cosy up in
 
 I know spring is here, but that does not mean that you can’t wear a few fun sweaters! The weather has not warmed up much on the East Coast, so spring is our (light) sweater weather! Here are some fun sweaters you can (and would want to) slip on during one of those chillier spring nights:
 
@@ -81,17 +81,17 @@ Which one of these sweaters would you wear? Where do you like to look for fun sp
 ## Related Posts
 
 - [fashionable sweaters](https://fashion.allwomenstalk.com/fashionable-sweaters-that-will-keep-you-comfortable-in-air-conditioned-buildings/)
-- [fashionable cape](https://fashion.allwomenstalk.com/fashionable-capes-to-add-to-your-winter-wardrobe/)
 - [sundress and boots](https://fashion.allwomenstalk.com/great-sundresses-you-can-wear-with-boots-and-a-sweater-come-fall/)
-- [chunky knit scarves](https://fashion.allwomenstalk.com/must-have-chunky-knit-scarves-to-keep-you-warm/)
-- [denim ensemble](https://fashion.allwomenstalk.com/gorgeous-jean-jacket-ensembles-for-fall/)
 - [caslon cashmere sweater](https://fashion.allwomenstalk.com/adorable-and-cozy-cashmere-sweaters/)
-- [small purse essentials](https://bags.allwomenstalk.com/fall-essentials-you-must-have-in-your-purse/)
 - [fall layered outfits](https://streetstyle.allwomenstalk.com/layered-street-style-looks-for-the-fall/)
 - [lovely coats](https://fashion.allwomenstalk.com/lovely-winter-coats-to-keep-you-warm-this-year/)
+- [denim ensemble](https://fashion.allwomenstalk.com/gorgeous-jean-jacket-ensembles-for-fall/)
 - [beanie outfits black girl](https://streetstyle.allwomenstalk.com/street-style-outfits-with-beanies-to-recreate-this-fall/)
-- [9 Warm but Seriously Sexy Sweaters ...](https://fashion.allwomenstalk.com/warm-but-seriously-sexy-sweaters/)
-- [7 Cutest Women's Sweaters ...](https://allwomenstalk.com/7-cutest-womens-sweaters/)
+- [chunky knit scarves](https://fashion.allwomenstalk.com/must-have-chunky-knit-scarves-to-keep-you-warm/)
+- [small purse essentials](https://bags.allwomenstalk.com/fall-essentials-you-must-have-in-your-purse/)
+- [fashionable cape](https://fashion.allwomenstalk.com/fashionable-capes-to-add-to-your-winter-wardrobe/)
+- [9 Warm but Seriously Sexy Sweaters](https://fashion.allwomenstalk.com/warm-but-seriously-sexy-sweaters/)
+- [7 Cutest Women's Sweaters](https://allwomenstalk.com/7-cutest-womens-sweaters/)
 
 ## Site Information
 

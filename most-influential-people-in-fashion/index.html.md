@@ -1,12 +1,12 @@
 ---
-title: "7 Most Influential People in Fashion ..."
-description: "Tory Burch; Cara Delevingne; Taylor Swift; Jenna Lyons; Michael Kors"
+title: "7 Most Influential People in Fashion"
+description: "Although the most influential people in fashion are constantly changing, this year was an important one for the fashion world."
 url: "https://fashion.allwomenstalk.com/most-influential-people-in-fashion/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-02-14"
 ---
 
-# 7 Most Influential People in Fashion ...
+# 7 Most Influential People in Fashion
 
 Although the most influential people in fashion are constantly changing, this year was an important one for the fashion world. Some of the biggest stars truly became fashion icons, we lost some of the most important designers of our time, but most importantly, designers made clothes that we loved. Whether these people are designers, models, stars, or something in between, these are the most influential people in fashion, or at least for this year, that is!
 
@@ -56,18 +56,18 @@ Who do you think is the most influential person in fashion of all-time? Who do y
 
 ## Related Posts
 
-- [rachel talbott](https://fashion.allwomenstalk.com/vloggers-with-gorgeous-fashion-sense/)
-- [jennifer lawrence style](https://celebs.allwomenstalk.com/i-want-her-style-jennifer-lawrence-looks-for-fashion-inspo/)
 - [fall magazine covers](https://fashion.allwomenstalk.com/these-controversial-fashion-magazine-covers-will-make-you-gasp/)
-- [coco chanel jewelry quotes](https://fashion.allwomenstalk.com/pieces-of-fashion-advice-from-your-favorite-designers/)
-- [weird runway outfits](https://fashion.allwomenstalk.com/wait-till-you-see-these-bizarre-runway-pictures/)
-- [kim kardashian classy](https://fashion.allwomenstalk.com/times-we-loved-kim-kardashian-wests-evolving-style/)
-- [taylor swift easy outfits](https://celebs.allwomenstalk.com/times-we-wanted-to-copy-taylor-swifts-outfits/)
+- [rachel talbott](https://fashion.allwomenstalk.com/vloggers-with-gorgeous-fashion-sense/)
 - [fashion memoirs](https://fashion.allwomenstalk.com/important-people-in-fashion-who-wrote-memoirs-worth-reading/)
-- [cate blanchett street style](https://celebs.allwomenstalk.com/all-hail-the-style-queen-lets-study-cate-blanchetts-lookbook/)
+- [kim kardashian classy](https://fashion.allwomenstalk.com/times-we-loved-kim-kardashian-wests-evolving-style/)
 - [lily collins audrey hepburn photoshoot](https://fashion.allwomenstalk.com/times-you-wanted-to-steal-lily-collinss-style/)
-- [10 Highly Influential and Most Famous Fashion Desi...](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
-- [7 Successful Celebrity Fashion Lines ...](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
+- [weird runway outfits](https://fashion.allwomenstalk.com/wait-till-you-see-these-bizarre-runway-pictures/)
+- [taylor swift easy outfits](https://celebs.allwomenstalk.com/times-we-wanted-to-copy-taylor-swifts-outfits/)
+- [jennifer lawrence style](https://celebs.allwomenstalk.com/i-want-her-style-jennifer-lawrence-looks-for-fashion-inspo/)
+- [cate blanchett street style](https://celebs.allwomenstalk.com/all-hail-the-style-queen-lets-study-cate-blanchetts-lookbook/)
+- [coco chanel jewelry quotes](https://fashion.allwomenstalk.com/pieces-of-fashion-advice-from-your-favorite-designers/)
+- [10 Highly Influential and Most Famous Fashion Designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
+- [7 Successful Celebrity Fashion Lines](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Fabulous Clothing Finds Featuring Peter Pan Collars ..."
-description: "Modcloth – Stop and Say High Seas Top; Modcloth – Lace Share Top; ASOS – Pearl Peter Pan Collar Necklace; ROMWE – Hollowed Carving Detachable Collar"
+title: "9 Fabulous Clothing Finds Featuring Peter Pan Collars"
+description: "Peter Pan collars have been one of the biggest trends of the 2013 fashion scene."
 url: "https://fashion.allwomenstalk.com/fabulous-clothing-finds-featuring-peter-pan-collars/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Fabulous Clothing Finds Featuring Peter Pan Collars ...
+# 9 Fabulous Clothing Finds Featuring Peter Pan Collars
 
 Peter Pan collars have been one of the biggest trends of the 2013 fashion scene. This retro-inspired look is said to originate from the 1905 production of its namesake where Maude Adams appeared in the role of Peter Pan. A similar look also debuted in the French novel “Claudine à l'école” at an earlier time, but the exact place and date of origin is not fully known. Who knew that this look would one day influence the wardrobe of numerous fashionistas? While this trend often receives backlash because of the child-like intonations associated with it, these fabulous finds featuring Peter Pan collars will show you just how amazing this look truly is.
 
@@ -70,18 +70,18 @@ For more ways to style a rounded collar, see our [five Plazacore outfit ideas](h
 
 ## Related Posts
 
+- [kelly brooks yoga](https://fashion.allwomenstalk.com/gorgeous-yoga-pants-that-are-appropriate-for-exercise-and-lounging/)
+- [best shirt color for tan skin](https://fashion.allwomenstalk.com/wardrobe-colours-that-show-off-your-tan/)
+- [awesome skirts](https://fashion.allwomenstalk.com/awesome-denim-skirts-that-will-become-staples-in-your-wardrobe/)
 - [boutiques in auburn al](https://fashion.allwomenstalk.com/fabulous-underrated-boutiques-in-the-south/)
+- [frosh week jacket](https://fashion.allwomenstalk.com/brilliant-outfit-ideas-for-frosh-week-in-college/)
+- [animal print items](https://fashion.allwomenstalk.com/awesome-animal-print-items-to-unleash-your-wild-side/)
 - [zoe karssen stockists](https://fashion.allwomenstalk.com/tongue-in-cheek-t-shirts-to-show-off-your-street-cred/)
+- [expensive clothes cheap](https://fashion.allwomenstalk.com/reasons-to-invest-in-one-expensive-item-of-clothing/)
 - [trend tartan](https://streetstyle.allwomenstalk.com/tartan-street-style-looks-to-inspire-your-fall-wardrobe/)
 - [what to wear at a football game](https://fashion.allwomenstalk.com/must-have-pieces-of-clothing-accessories-to-wear-to-a-football-game/)
-- [kelly brooks yoga](https://fashion.allwomenstalk.com/gorgeous-yoga-pants-that-are-appropriate-for-exercise-and-lounging/)
-- [animal print items](https://fashion.allwomenstalk.com/awesome-animal-print-items-to-unleash-your-wild-side/)
-- [best shirt color for tan skin](https://fashion.allwomenstalk.com/wardrobe-colours-that-show-off-your-tan/)
-- [expensive clothes cheap](https://fashion.allwomenstalk.com/reasons-to-invest-in-one-expensive-item-of-clothing/)
-- [awesome skirts](https://fashion.allwomenstalk.com/awesome-denim-skirts-that-will-become-staples-in-your-wardrobe/)
-- [frosh week jacket](https://fashion.allwomenstalk.com/brilliant-outfit-ideas-for-frosh-week-in-college/)
-- [7 Adorable Designer Clothes for Kids ...](https://parenting.allwomenstalk.com/adorable-designer-clothes-for-kids-2/)
-- [9 Topshop Fabulous Finds ...](https://fashion.allwomenstalk.com/9-topshop-fabulous-finds/)
+- [7 Adorable Designer Clothes for Kids](https://parenting.allwomenstalk.com/adorable-designer-clothes-for-kids-2/)
+- [9 Topshop Fabulous Finds](https://fashion.allwomenstalk.com/9-topshop-fabulous-finds/)
 
 ## Site Information
 

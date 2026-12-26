@@ -1,12 +1,12 @@
 ---
-title: "11 Fashionable Christmas Gifts Your Guy Will Love ..."
-description: "A Weekend Holdall Bag; Polo Shirt; Banana Republic Extra Fine Merino Wool V-Neck; Uniqlo Duffele Coat; Jack Spade Googly Eyes Cufflinks"
+title: "11 Fashionable Christmas Gifts Your Guy Will Love"
+description: "Finding the right fashionable Christmas gifts your guy will love is never, ever easy, especially if you are shopping last minute!"
 url: "https://fashion.allwomenstalk.com/fashionable-christmas-gifts-your-guy-will-love/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 11 Fashionable Christmas Gifts Your Guy Will Love ...
+# 11 Fashionable Christmas Gifts Your Guy Will Love
 
 Finding the right fashionable Christmas gifts your guy will love is never, ever easy, especially if you are shopping last minute! Guys are never easy to buy for, but did you know that we’ve come up with a list of the top fashionable christmas gifts your guy will love below? I’ve got the top 11 fashionable Christmas gifts that will light up his face no matter what!
 
@@ -101,18 +101,18 @@ This post was written in collaboration with editor Heather Jensen.
 
 ## Related Posts
 
+- [Valentine's Day Gift Ideas for Her](https://allwomenstalk.com/valentines-day-gift-ideas-for-her/)
+- [Gifts for the Guys](https://allwomenstalk.com/gifts-for-the-guys/)
 - [super bowl gift baskets](https://allwomenstalk.com/super-super-bowl-gift-baskets/)
-- [TB Introducing B-Glowing Gift Guide](https://allwomenstalk.com/tb-introducing-b-glowing-gift-guide/)
-- [father's day gifts for new dad](https://allwomenstalk.com/fathers-day-gift-ideas-for-the-new-dad/)
-- [conscious mom](https://allwomenstalk.com/gift-ideas-for-the-fashion-conscious-mom/)
-- [Gifts for the Guys ...](https://allwomenstalk.com/gifts-for-the-guys/)
-- [Valentine's Day Gift Ideas for Her ...](https://allwomenstalk.com/valentines-day-gift-ideas-for-her/)
-- [ipod accessories best buy](https://allwomenstalk.com/best-buys-ipod-gift-set-for-mom/)
 - [A Few More Valentine's Day Gift Ideas](https://allwomenstalk.com/a-few-more-valentines-day-gift-ideas/)
-- [best pop culture fathers day gifts](https://allwomenstalk.com/fathers-day-gift-ideas-for-the-pop-culture-dad/)
+- [TB Introducing B-Glowing Gift Guide](https://allwomenstalk.com/tb-introducing-b-glowing-gift-guide/)
 - [tech mothers day gifts](https://allwomenstalk.com/affordable-mothers-day-gifts-for-tech-savvy-moms/)
-- [Top 10 Christmas Gifts for Men ...](https://allwomenstalk.com/top-10-christmas-gifts-for-men/)
-- [16 Best Christmas Gifts for Men ...](https://gifts.allwomenstalk.com/12-best-christmas-gifts-for-men/)
+- [ipod accessories best buy](https://allwomenstalk.com/best-buys-ipod-gift-set-for-mom/)
+- [conscious mom](https://allwomenstalk.com/gift-ideas-for-the-fashion-conscious-mom/)
+- [best pop culture fathers day gifts](https://allwomenstalk.com/fathers-day-gift-ideas-for-the-pop-culture-dad/)
+- [father's day gifts for new dad](https://allwomenstalk.com/fathers-day-gift-ideas-for-the-new-dad/)
+- [Top 10 Christmas Gifts for Men](https://allwomenstalk.com/top-10-christmas-gifts-for-men/)
+- [16 Best Christmas Gifts for Men](https://gifts.allwomenstalk.com/12-best-christmas-gifts-for-men/)
 
 ## Site Information
 

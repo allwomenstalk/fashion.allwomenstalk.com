@@ -1,12 +1,12 @@
 ---
-title: "Geeky Chic Beanies for Your Fellow Nerd to Wear ..."
-description: "DC Comics Batman Beanie; Adventure Time Beemo Beanie; Pokemon Pokeball Beanie; Doctor Who Tardis Beanie; Assassin’s Creed Unity Logo Beanie"
+title: "Geeky Chic Beanies for Your Fellow Nerd to Wear"
+description: "These geeky beanies are perfect for the chilly weather that is upon many of us."
 url: "https://fashion.allwomenstalk.com/geeky-beanies-for-your-fellow-nerd-to-wear-this-fall/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-29"
 ---
 
-# Geeky Chic Beanies for Your Fellow Nerd to Wear ...
+# Geeky Chic Beanies for Your Fellow Nerd to Wear
 
 These geeky beanies are perfect for the chilly weather that is upon many of us. We all know beanies are cozy, but these particular geeky beanies will allow you or your nerdy friends to show their love for nerd culture – whether that’s from a video game, comic book, movie, or cartoon show. I personally consider myself a fairly geeky person (which is a good thing!), so I know from experience that these beanies would make the perfect gift for the geek in your life. Plus, they are all under $20, so you can’t beat that price!
 
@@ -69,18 +69,18 @@ These geeky beanies are perfect options to wear in cold weather. If you or a fri
 
 ## Related Posts
 
-- [grey sweater dresses](https://fashion.allwomenstalk.com/feeling-the-cold-cozy-up-in-one-of-these-sweater-dresses/)
-- [look winter](https://streetstyle.allwomenstalk.com/street-style-ways-to-look-cozy-and-chic-this-winter/)
-- [slavic winter coat](https://streetstyle.allwomenstalk.com/bits-of-winter-street-style-inspiration-from-chilly-russia/)
+- [bridesmaid shawl fall](https://wedding.allwomenstalk.com/comfy-cover-ups-to-wear-to-a-winter-wedding/)
 - [street style accessories](https://streetstyle.allwomenstalk.com/must-have-street-style-accessories-this-winter/)
+- [slavic winter coat](https://streetstyle.allwomenstalk.com/bits-of-winter-street-style-inspiration-from-chilly-russia/)
+- [look winter](https://streetstyle.allwomenstalk.com/street-style-ways-to-look-cozy-and-chic-this-winter/)
 - [snuggle coat](https://fashion.allwomenstalk.com/puffer-coats-to-snuggle-up-in-when-the-weather-outside-is-frightful/)
 - [furry bags](https://bags.allwomenstalk.com/furry-bags-that-will-warm-up-your-winter-outfits/)
-- [are infinity scarves out of style](https://fashion.allwomenstalk.com/infinity-scarves-for-all-seasons/)
+- [grey sweater dresses](https://fashion.allwomenstalk.com/feeling-the-cold-cozy-up-in-one-of-these-sweater-dresses/)
 - [teal faux fur coat](https://fashion.allwomenstalk.com/faux-fur-jackets-you-need-to-add-to-your-closet/)
+- [are infinity scarves out of style](https://fashion.allwomenstalk.com/infinity-scarves-for-all-seasons/)
 - [cool wall coat rack](https://diy.allwomenstalk.com/here-are-the-coolest-coat-racks-ever/)
-- [bridesmaid shawl fall](https://wedding.allwomenstalk.com/comfy-cover-ups-to-wear-to-a-winter-wedding/)
-- [6 Adorable Handmade Crocheted Hats for Kids ...](https://fashion.allwomenstalk.com/adorable-handmade-crocheted-hats-for-kids/)
-- [Stylish Stocking Stuffers for Her ...](https://allwomenstalk.com/stylish-stocking-stuffers-for-her/)
+- [6 Adorable Handmade Crocheted Hats for Kids](https://fashion.allwomenstalk.com/adorable-handmade-crocheted-hats-for-kids/)
+- [Stylish Stocking Stuffers for Her](https://allwomenstalk.com/stylish-stocking-stuffers-for-her/)
 
 ## Site Information
 

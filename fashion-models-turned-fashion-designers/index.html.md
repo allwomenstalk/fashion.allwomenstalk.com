@@ -1,12 +1,12 @@
 ---
-title: "9 Fashion Models Turned Fashion Designers ..."
-description: "Alessandra Ambrosio; Lily Aldridge; Kate Moss; Freja Beha Erichsen; Sophie Dahl"
+title: "9 Fashion Models Turned Fashion Designers"
+description: "Models have a reputation for being ‘slashies’ (as in model-slash-actress or whatever) and lately we’ve seen a number of models turned fashion designers."
 url: "https://fashion.allwomenstalk.com/fashion-models-turned-fashion-designers/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 9 Fashion Models Turned Fashion Designers ...
+# 9 Fashion Models Turned Fashion Designers
 
 Models have a reputation for being ‘slashies’ (as in model-slash-actress or whatever) and lately we’ve seen a number of models turned fashion designers. Off the runway, models are becoming increasingly well-known for their signature styles and many are seizing the opportunity to build upon their personal brands. Being so immersed in the fashion industry, it’s no surprise that some models are taking their careers to the next level by turning to design. These are just some examples of models turned fashion designers.
 
@@ -68,18 +68,18 @@ These are just some models who have taken a turn at designing their own fashion 
 
 ## Related Posts
 
-- [emma watson everyday style](https://celebs.allwomenstalk.com/incredible-street-style-looks-from-emma-watson/)
-- [vanessa hudgens looks](https://streetstyle.allwomenstalk.com/delightful-street-style-looks-from-vanessa-hudgens/)
-- [kate middleton best outfits](https://fashion.allwomenstalk.com/of-kate-middletons-best-outfits-from-the-royal-tour/)
-- [ashley benson look alike](https://streetstyle.allwomenstalk.com/street-style-looks-from-ashley-benson-that-are-totally-fab/)
 - [easy taylor swift outfits](https://streetstyle.allwomenstalk.com/fab-street-style-looks-from-taylor-swift-to-recreate-this-spring/)
-- [emma roberts look](https://streetstyle.allwomenstalk.com/fab-street-style-looks-from-emma-roberts/)
-- [lauren conrad voice change](https://streetstyle.allwomenstalk.com/awesome-street-style-looks-from-lauren-conrad/)
-- [jessica alba body type](https://streetstyle.allwomenstalk.com/fab-street-style-looks-from-jessica-alba/)
-- [elle fanning clothes](https://streetstyle.allwomenstalk.com/delightful-street-style-looks-from-elle-fanning/)
+- [vanessa hudgens looks](https://streetstyle.allwomenstalk.com/delightful-street-style-looks-from-vanessa-hudgens/)
 - [preppy tv shows](https://movies.allwomenstalk.com/fashionable-tv-shows-every-fashionista-needs-to-be-watching/)
-- [9 Fall Fashion Trends of 2011 ...](https://fashion.allwomenstalk.com/fall-fashion-trends-of/)
-- [8 Incredibly Gorgeous Top Fashion Models of All Ti...](https://fashion.allwomenstalk.com/incredibly-gorgeous-top-fashion-models-of-all-time/)
+- [jessica alba body type](https://streetstyle.allwomenstalk.com/fab-street-style-looks-from-jessica-alba/)
+- [kate middleton best outfits](https://fashion.allwomenstalk.com/of-kate-middletons-best-outfits-from-the-royal-tour/)
+- [emma roberts look](https://streetstyle.allwomenstalk.com/fab-street-style-looks-from-emma-roberts/)
+- [ashley benson look alike](https://streetstyle.allwomenstalk.com/street-style-looks-from-ashley-benson-that-are-totally-fab/)
+- [elle fanning clothes](https://streetstyle.allwomenstalk.com/delightful-street-style-looks-from-elle-fanning/)
+- [lauren conrad voice change](https://streetstyle.allwomenstalk.com/awesome-street-style-looks-from-lauren-conrad/)
+- [emma watson everyday style](https://celebs.allwomenstalk.com/incredible-street-style-looks-from-emma-watson/)
+- [9 Fall Fashion Trends of 2011](https://fashion.allwomenstalk.com/fall-fashion-trends-of/)
+- [8 Incredibly Gorgeous Top Fashion Models of All Time](https://fashion.allwomenstalk.com/incredibly-gorgeous-top-fashion-models-of-all-time/)
 
 ## Site Information
 

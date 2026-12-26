@@ -1,12 +1,12 @@
 ---
-title: "7 Questions to Ask Yourself before Buying Clothes ..."
-description: "Is the Price Reasonable?; How Often Will I Wear This?; Do I Have Something Similar?; Will This Be out of Style Soon?; Does It Flatter Me?"
+title: "7 Questions to Ask Yourself before Buying Clothes"
+description: "You know, a lot of us are in the habit of buying impulsively instead of stopping to think carefully before buying clothes."
 url: "https://fashion.allwomenstalk.com/questions-to-ask-yourself-before-buying-clothes/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Questions to Ask Yourself before Buying Clothes ...
+# 7 Questions to Ask Yourself before Buying Clothes
 
 You know, a lot of us are in the habit of buying impulsively instead of stopping to think carefully before buying clothes. This is a big part of how buyer’s regret happens. We make purchases thoughtlessly and then realize we should have considered our purchase more carefully. I have come up with a list of questions to ask yourself before buying clothes to prevent this from happening to you.
 
@@ -42,18 +42,18 @@ These are the questions that I ask myself when I am debating a clothing purchase
 
 ## Related Posts
 
-- [stores for petites](https://fashion.allwomenstalk.com/great-stores-to-shop-for-petites/)
 - [affordable kids clothes](https://parenting.allwomenstalk.com/fabulous-places-to-shop-for-kids-clothes-on-the-cheap/)
-- [10 luxury items every woman should own](https://fashion.allwomenstalk.com/fail-safe-clothing-items-every-woman-should-own/)
-- [trending womens items](https://teen.allwomenstalk.com/trending-fashion-items-every-girl-would-like-to-have/)
 - [discount clothing retailers](https://money.allwomenstalk.com/of-the-best-times-to-go-clothing-shopping-throughout-the-year/)
 - [recycled style](https://fashion.allwomenstalk.com/styles-that-have-been-recycled/)
-- [most flattering jeans for wide hips](https://fashion.allwomenstalk.com/tips-for-buying-pants-that-are-perfect/)
-- [school clothes for cheap](https://fashion.allwomenstalk.com/budget-friendly-places-to-shop-for-school-clothes/)
-- [travel inspired clothing](https://fashion.allwomenstalk.com/travel-inspired-clothes-and-accessories/)
+- [stores for petites](https://fashion.allwomenstalk.com/great-stores-to-shop-for-petites/)
 - [genre sportswear](https://fitness.allwomenstalk.com/points-to-consider-while-buying-sports-apparel-for-men/)
-- [7 Things to Consider when Choosing Shoes ...](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
-- [7 Things to Consider when Buying Swimsuits ...](https://fashion.allwomenstalk.com/7-things-to-consider-when-buying-swimsuits/)
+- [trending womens items](https://teen.allwomenstalk.com/trending-fashion-items-every-girl-would-like-to-have/)
+- [travel inspired clothing](https://fashion.allwomenstalk.com/travel-inspired-clothes-and-accessories/)
+- [most flattering jeans for wide hips](https://fashion.allwomenstalk.com/tips-for-buying-pants-that-are-perfect/)
+- [10 luxury items every woman should own](https://fashion.allwomenstalk.com/fail-safe-clothing-items-every-woman-should-own/)
+- [school clothes for cheap](https://fashion.allwomenstalk.com/budget-friendly-places-to-shop-for-school-clothes/)
+- [7 Things to Consider when Choosing Shoes](https://shoes.allwomenstalk.com/7-things-to-consider-when-choosing-shoes/)
+- [7 Things to Consider when Buying Swimsuits](https://fashion.allwomenstalk.com/7-things-to-consider-when-buying-swimsuits/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Trends That Are over and out This Year ..."
-description: "Ankle-breaking Heels…; Lingerie as Outerwear…; Costume Crazy…; UGGs…; Thin Leggings…"
+title: "7 Trends That Are over and out This Year"
+description: "We learnt all about this season's news trends this past week – but we also learnt the trends that are over."
 url: "https://fashion.allwomenstalk.com/trends-that-are-over-and-out-this-year/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Trends That Are over and out This Year ...
+# 7 Trends That Are over and out This Year
 
 We learnt all about this season's news trends this past week – but we also learnt the trends that are over. I mean, nobody wants to get caught in something out-of-date, and knowing that you are rocking the latest looks is a sure-fire way to boost your confidence. So while the shows were telling us that gold is the new black and braids totally can be worn by grown-ups, here are the trends that are over, too.
 
@@ -56,18 +56,18 @@ Other trends that are over? Christos Garkinos, co-owner of the Decades consignme
 
 ## Related Posts
 
-- [Step into the New School Year with These Stylish F...](https://fashion.allwomenstalk.com/stylish-fall-looks-for-the-new-school-year/)
-- [7 Ways to Rock the Tribal Trend This Spring ...](https://fashion.allwomenstalk.com/ways-to-rock-the-tribal-trend-this-spring/)
-- [9 Fall Fashion Essentials to Invest in Today ...](https://fashion.allwomenstalk.com/fall-fashion-essentials-to-invest-in-today/)
-- [9 Travel Trends We're Seeing in 2014 ...](https://travel.allwomenstalk.com/travel-trends-were-seeing-in/)
-- [7 Health Trends to Get on Board with This Year ...](https://vityle.com/health-trends-to-get-on-board-with-this-year/)
-- [7 Streetstyle Ways to Rock the Floral Trend This S...](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-rock-the-floral-trend-this-spring/)
-- [fashion trends summer 2014](https://beauty.allwomenstalk.com/hottest-summer-fashion-and-beauty-trends-for/)
-- [7 Best Dieting Trends of 2014 ...](https://diet.allwomenstalk.com/best-dieting-trends-of/)
+- [7 Health Trends to Get on Board with This Year](https://vityle.com/health-trends-to-get-on-board-with-this-year/)
+- [7 Ways to Rock the Tribal Trend This Spring](https://fashion.allwomenstalk.com/ways-to-rock-the-tribal-trend-this-spring/)
+- [7 Streetstyle Ways to Rock the Floral Trend This Spring](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-rock-the-floral-trend-this-spring/)
 - [lancome bronze show rouge in love lipstick](https://beauty.allwomenstalk.com/pastel-trends-to-try-this-spring/)
-- [7 Beauty Trends for Fall 2014 ...](https://beauty.allwomenstalk.com/beauty-trends-for-fall/)
-- [7 Must- do Trends for 2012 ...](https://fashion.allwomenstalk.com/must-do-trends-for/)
-- [7 Food Trends That Will Feature Big in 2012 ...](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
+- [fashion trends summer 2014](https://beauty.allwomenstalk.com/hottest-summer-fashion-and-beauty-trends-for/)
+- [9 Travel Trends We're Seeing in 2014](https://travel.allwomenstalk.com/travel-trends-were-seeing-in/)
+- [7 Best Dieting Trends of 2014](https://diet.allwomenstalk.com/best-dieting-trends-of/)
+- [Step into the New School Year with These Stylish Fall Looks](https://fashion.allwomenstalk.com/stylish-fall-looks-for-the-new-school-year/)
+- [7 Beauty Trends for Fall 2014](https://beauty.allwomenstalk.com/beauty-trends-for-fall/)
+- [9 Fall Fashion Essentials to Invest in Today](https://fashion.allwomenstalk.com/fall-fashion-essentials-to-invest-in-today/)
+- [7 Must- do Trends for 2012](https://fashion.allwomenstalk.com/must-do-trends-for/)
+- [7 Food Trends That Will Feature Big in 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
 
 ## Site Information
 

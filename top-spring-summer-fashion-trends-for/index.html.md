@@ -1,12 +1,12 @@
 ---
-title: "17 Top Spring-Summer Fashion Trends for 2012 ..."
-description: "The Midriff; Fruity Prints; Monochrome Suit Sets; Peplum Silhouettes; Matte Metallics"
+title: "17 Top Spring-Summer Fashion Trends for 2012"
+description: "Spring-Summer Fashion Trends 2012 are a mixed bunch this year."
 url: "https://fashion.allwomenstalk.com/top-spring-summer-fashion-trends-for/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 17 Top Spring\-Summer Fashion Trends for 2012 ...
+# 17 Top Spring\-Summer Fashion Trends for 2012
 
 **Spring-Summer Fashion Trends 2012** are a mixed bunch this year. From whimsical under-the-sea inspired trends to monochrome minimalism, these **spring-summer fashion trends 2012** can be adapted to suit a range of wardrobes. The look is most definitely a focus on lighter layers and floaty fabrics. Pastel colours are still a favourite as are vibrant aquatic hues. Take a look at some of the top **spring-summer fashion trends 2012** below.
 
@@ -80,22 +80,20 @@ Lace will still reign as a popular fabric, but this time around the lace is larg
 
 These are just a few spring-summer trends to try out this year. As you can see, **spring-summer fashion trends 2012** vary greatly. What do you think of these **spring-summer fashion trends 2012**?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/22083028)
-
 ## Related Posts
 
-- [the hottest accessory](https://allwomenstalk.com/summer-fashion-trends-hottest-accessories-to-blow-you-away/)
-- [trends 2012](https://fashion.allwomenstalk.com/of-the-biggest-fashion-trends-of/)
 - [fashion trends for 2011](https://fashion.allwomenstalk.com/fashion-trends-for-winter/)
-- [dior runway makeup](https://allwomenstalk.com/best-beauty-trends-for-this-fallwinter-right-from-runaway-christian-dior/)
-- [hairstyles in the 2010s](https://allwomenstalk.com/hot-new-hair-style-trends-for/)
+- [trends 2012](https://fashion.allwomenstalk.com/of-the-biggest-fashion-trends-of/)
 - [site:allwomenstalk.com](https://allwomenstalk.com/top-fashion-must-haves-of/)
-- [2011 clothing trends](https://allwomenstalk.com/fashion-fall-winter-trends/)
-- [fashion trends in 2008](https://allwomenstalk.com/spring-summer-fashion-alert-most-fabulous-trends-of/)
 - [2007 fashion trends](https://allwomenstalk.com/top-trends/)
+- [fashion trends in 2008](https://allwomenstalk.com/spring-summer-fashion-alert-most-fabulous-trends-of/)
 - [alexandra neel shoes](https://allwomenstalk.com/summer-fashion-trends-shoes-fetish/)
-- [9 Fall Fashion Trends of 2011 ...](https://fashion.allwomenstalk.com/fall-fashion-trends-of/)
-- [7 Stylish Spring Fashion Trends ...](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
+- [the hottest accessory](https://allwomenstalk.com/summer-fashion-trends-hottest-accessories-to-blow-you-away/)
+- [dior runway makeup](https://allwomenstalk.com/best-beauty-trends-for-this-fallwinter-right-from-runaway-christian-dior/)
+- [2011 clothing trends](https://allwomenstalk.com/fashion-fall-winter-trends/)
+- [hairstyles in the 2010s](https://allwomenstalk.com/hot-new-hair-style-trends-for/)
+- [9 Fall Fashion Trends of 2011](https://fashion.allwomenstalk.com/fall-fashion-trends-of/)
+- [7 Stylish Spring Fashion Trends](https://fashion.allwomenstalk.com/stylish-spring-fashion-trends/)
 
 ## Site Information
 

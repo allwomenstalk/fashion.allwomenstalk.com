@@ -1,9 +1,9 @@
 ---
 title: "PJs 101 : What do Your Pajamas Say about You?"
-description: "Flannel; Boyfriend’s Shirt; Alma Mater Gear; Underwear; Tank and Shorts"
+description: "I could be a psychologist if all it involved was making observations of people, but turning those observations into theories that fit groups would drive…"
 url: "https://fashion.allwomenstalk.com/what-do-your-pajamas-say-about-you/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-03-20"
 ---
 
 # PJs 101 : What do Your Pajamas Say about You?
@@ -63,16 +63,16 @@ Well I sleep naked unless I’m sleeping away from home – but even then I’ll
 ## Related Posts
 
 - [what is an old soul personality](https://lifestyle.allwomenstalk.com/are-you-actually-an-old-soul-in-disguise/)
+- [new person in friend group](https://lifestyle.allwomenstalk.com/are-you-the-brutally-honest-person-in-your-friend-group/)
+- [style quotes in english](https://fashion.allwomenstalk.com/what-does-your-fashion-style-say-about-you/)
+- [finger trampoline tattoo](https://beauty.allwomenstalk.com/questions-girls-thinking-of-getting-their-first-tattoo-should-ask-themselves/)
+- [symptoms of nomofobia](https://lifestyle.allwomenstalk.com/do-you-have-the-symptoms-of-nomophobia/)
+- [cohost snao](https://apps.allwomenstalk.com/you-can-be-our-next-snapchat-co-host-see-how/)
+- [crying watching tv](https://movies.allwomenstalk.com/did-you-know-crying-during-movies-means-youre-a-stronger-person/)
 - [condom etiquette](https://love.allwomenstalk.com/condom-etiquette-101/)
 - [how does a cheater feel](https://love.allwomenstalk.com/how-cheaters-feel-after-being-found-out/)
-- [new person in friend group](https://lifestyle.allwomenstalk.com/are-you-the-brutally-honest-person-in-your-friend-group/)
-- [cohost snao](https://apps.allwomenstalk.com/you-can-be-our-next-snapchat-co-host-see-how/)
-- [finger trampoline tattoo](https://beauty.allwomenstalk.com/questions-girls-thinking-of-getting-their-first-tattoo-should-ask-themselves/)
-- [style quotes in english](https://fashion.allwomenstalk.com/what-does-your-fashion-style-say-about-you/)
 - [how to be a real life superhero](https://inspiration.allwomenstalk.com/who-is-your-real-life-superhero/)
-- [symptoms of nomofobia](https://lifestyle.allwomenstalk.com/do-you-have-the-symptoms-of-nomophobia/)
-- [crying watching tv](https://movies.allwomenstalk.com/did-you-know-crying-during-movies-means-youre-a-stronger-person/)
-- [I Say Pajamas, You Say Pajamas...](https://allwomenstalk.com/i-say-pajamas-you-say-pajamas/)
+- [I Say Pajamas, You Say Pajamas](https://allwomenstalk.com/i-say-pajamas-you-say-pajamas/)
 - [Just How Private Are You?](https://allwomenstalk.com/just-how-private-are-you/)
 
 ## Site Information

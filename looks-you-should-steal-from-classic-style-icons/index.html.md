@@ -1,12 +1,12 @@
 ---
-title: "Looks You Should Steal from Classic Style Icons ..."
-description: "Audrey Hepburn; Marilyn Monroe; Coco Chanel; Kate Moss; Edie Sedgwick"
+title: "Looks You Should Steal from Classic Style Icons"
+description: "When we think of classic style icons, they tend to remain exactly that - as icons, rather than people whose style we can borrow for our own outfits."
 url: "https://fashion.allwomenstalk.com/looks-you-should-steal-from-classic-style-icons/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Looks You Should Steal from Classic Style Icons ...
+# Looks You Should Steal from Classic Style Icons
 
 When we think of classic style icons, they tend to remain exactly that - as icons, rather than people whose style we can borrow for our own outfits. Perhaps because they're so revered, the looks they made famous don't seem achievable - but I don't think that's always true. There are some - Madonna's conical bra, Daphne Guiness' extravagant couture ensembles - that won't translate so well to the day-to-day, but there are others that certainly do.
 
@@ -56,18 +56,18 @@ The images that stay with us most are the ones that exemplify style, not fashion
 
 ## Related Posts
 
-- [silver outfit ideas](https://streetstyle.allwomenstalk.com/these-street-style-outfits-will-inspire-you-to-try-the-metallic-trend/)
-- [denim on denim trend](https://fashion.allwomenstalk.com/this-is-why-you-should-try-the-denim-on-denim-trend/)
 - [cuffing baggy pants](https://fashion.allwomenstalk.com/heres-how-to-cuff-your-jeans-for-a-trendy-look/)
-- [what does a jumper look like](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-a-sweater-dress-in-the-summer/)
 - [ladies necktie](https://fashion.allwomenstalk.com/stylish-ways-to-wear-a-tie-while-still-looking-feminine/)
 - [why are jean shorts so uncomfortable](https://fashion.allwomenstalk.com/tips-for-feeling-comfortable-and-even-confident-in-shorts/)
-- [muffin top workout](https://fitness.allwomenstalk.com/best-ways-to-banish-muffin-top-to-wear-a-crop-top/)
+- [silver outfit ideas](https://streetstyle.allwomenstalk.com/these-street-style-outfits-will-inspire-you-to-try-the-metallic-trend/)
 - [paris riche stylo smoky shadow neon skirt](https://fashion.allwomenstalk.com/heres-how-to-rock-crop-tops-the-right-way/)
+- [what does a jumper look like](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-a-sweater-dress-in-the-summer/)
 - [how to make a jean jacket more fitted](https://fashion.allwomenstalk.com/ways-to-jazz-up-your-jean-jackets/)
+- [denim on denim trend](https://fashion.allwomenstalk.com/this-is-why-you-should-try-the-denim-on-denim-trend/)
 - [tips for buying clothes online](https://fashion.allwomenstalk.com/tips-and-tricks-for-buying-clothes-online/)
-- [9 Most Fabulous Street Style Icons Who Will Inspir...](https://streetstyle.allwomenstalk.com/most-fabulous-street-style-icons/)
-- [15 Fabulous Female Style Icons That the World Love...](https://fashion.allwomenstalk.com/fabulous-female-style-icons-that-the-world-loves/)
+- [muffin top workout](https://fitness.allwomenstalk.com/best-ways-to-banish-muffin-top-to-wear-a-crop-top/)
+- [9 Most Fabulous Street Style Icons Who Will Inspire You](https://streetstyle.allwomenstalk.com/most-fabulous-street-style-icons/)
+- [15 Fabulous Female Style Icons That the World Loves](https://fashion.allwomenstalk.com/fabulous-female-style-icons-that-the-world-loves/)
 
 ## Site Information
 

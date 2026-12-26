@@ -1,12 +1,12 @@
 ---
-title: "Ooh La La! Here Are the Best Red Carpet Dresses of 2014 ..."
-description: "Lupita Nyong'o: Crimson Beauty at the Golden Globes; Lupita Nyong'o: Resplendent in Blue at the Oscars; Blake Lively: Yummy Mummy at the Angel Ball"
+title: "Ooh La La! Here Are the Best Red Carpet Dresses of 2014"
+description: "Ready to take a look at some of the best red carpet dresses of 2014?"
 url: "https://fashion.allwomenstalk.com/ooh-la-la-here-are-the-best-red-carpet-dresses-of/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Ooh La La! Here Are the Best Red Carpet Dresses of 2014 ...
+# Ooh La La! Here Are the Best Red Carpet Dresses of 2014
 
 Ready to take a look at some of the best red carpet dresses of 2014? Barring the odd "Omg what was she thinking" attire (I'm looking at you Lena Dunham), it was a great year for red carpet fashion. Here are some of my favorites:
 
@@ -86,18 +86,18 @@ Told you 2014 was a great year for red carpet fashion! Which of these dresses ma
 
 ## Related Posts
 
-- [bafta 2015 nominations](https://movies.allwomenstalk.com/of-the-top-bafta-nominees-for/)
-- [saffron vera wang dress of michelle williams](https://fashion.allwomenstalk.com/oscar-fashions-weve-absolutely-loved-over-the-years/)
 - [2015 oscar best movie nominees](https://movies.allwomenstalk.com/whos-your-money-on-of-the-top-oscar-nominees/)
-- [jimmy fallon ellen lip sync](https://celebs.allwomenstalk.com/ellen-degeneres-vs-jimmy-fallon-who-won-their-lip-sync-battle/)
-- [teen choice 2015](https://celebs.allwomenstalk.com/the-red-carpet-at-the-teen-choice-awards/)
-- [oscars after party outfits](https://fashion.allwomenstalk.com/oscars-after-party-dresses-you-have-to-see/)
+- [bafta 2015 nominations](https://movies.allwomenstalk.com/of-the-top-bafta-nominees-for/)
 - [kate hudson white dress](https://celebs.allwomenstalk.com/of-kate-hudsons-most-killer-red-carpet-looks/)
-- [best couples of hollywood](https://celebs.allwomenstalk.com/the-best-dressed-hollywood-couples/)
-- [kroes rocks](https://beauty.allwomenstalk.com/these-were-the-best-hair-and-makeup-looks-from-cannes-film-festival/)
+- [saffron vera wang dress of michelle williams](https://fashion.allwomenstalk.com/oscar-fashions-weve-absolutely-loved-over-the-years/)
+- [oscars after party outfits](https://fashion.allwomenstalk.com/oscars-after-party-dresses-you-have-to-see/)
 - [araya couture studio photos](https://celebs.allwomenstalk.com/and-the-best-dressed-celebrities-at-the-cannes-film-festival-were/)
-- [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
-- [8 Iconic Red Carpet Celebrity Looks ...](https://celebs.allwomenstalk.com/iconic-red-carpet-celebrity-looks/)
+- [kroes rocks](https://beauty.allwomenstalk.com/these-were-the-best-hair-and-makeup-looks-from-cannes-film-festival/)
+- [best couples of hollywood](https://celebs.allwomenstalk.com/the-best-dressed-hollywood-couples/)
+- [teen choice 2015](https://celebs.allwomenstalk.com/the-red-carpet-at-the-teen-choice-awards/)
+- [jimmy fallon ellen lip sync](https://celebs.allwomenstalk.com/ellen-degeneres-vs-jimmy-fallon-who-won-their-lip-sync-battle/)
+- [The Best Dressed Women of 2010](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
+- [8 Iconic Red Carpet Celebrity Looks](https://celebs.allwomenstalk.com/iconic-red-carpet-celebrity-looks/)
 
 ## Site Information
 

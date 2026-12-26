@@ -1,9 +1,9 @@
 ---
 title: "Speedy Survey (please, My Grade Depends on It)?"
-description: "Hello, for my AP Govt/Econ. class, we are learning about polls, so as an assignment, we each have to distribute surveys. I thought it would be cool to do an…"
+description: "Hello, for my AP Govt/Econ. class, we are learning about polls, so as an assignment, we each have to distribute surveys."
 url: "https://fashion.allwomenstalk.com/speedy-survey-please-my-grade-depends-on-it/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-11-01"
 ---
 
 # Speedy Survey \(please, My Grade Depends on It\)?
@@ -12,16 +12,16 @@ Hello, for my AP Govt/Econ. class, we are learning about polls, so as an assignm
 
 ## Related Posts
 
+- [Got Question, We Have Answers](https://allwomenstalk.com/got-question-we-have-answers/)
+- [What's Your Val Day Plan?](https://allwomenstalk.com/whats-your-val-day-plan/)
+- [fashion mirror](https://allwomenstalk.com/would-you-trust-a-mirror-for-fashion-advice/)
+- [When Did I Become Such a Geek?](https://allwomenstalk.com/when-did-i-become-such-a-geek/)
 - [What Are You Going to do on This Sunday?](https://allwomenstalk.com/what-are-you-going-to-do-on-this-sunday/)
 - [when a man opens the door for you](https://allwomenstalk.com/when-a-man-opens-a-door-for-you-do-you-slam-it-in-his-face/)
-- [Got Question, We Have Answers](https://allwomenstalk.com/got-question-we-have-answers/)
-- [Does the IPhone Really Need Cleavage to Help Incre...](https://allwomenstalk.com/does-the-iphone-really-need-cleavage-to-help-increase-its-popularity/)
 - [What do You Mean Back up?](https://allwomenstalk.com/what-do-you-mean-back-up/)
-- [fashion mirror](https://allwomenstalk.com/would-you-trust-a-mirror-for-fashion-advice/)
 - [What Did You Watch Last Night?](https://allwomenstalk.com/what-did-you-watch-last-night/)
-- [What's Your Val Day Plan?](https://allwomenstalk.com/whats-your-val-day-plan/)
-- [When Did I Become Such a Geek?](https://allwomenstalk.com/when-did-i-become-such-a-geek/)
 - [Sleepovers Are More Popular than MySpace?](https://allwomenstalk.com/sleepovers-are-more-popular-than-myspace/)
+- [Does the IPhone Really Need Cleavage to Help Increase Its Popularity?](https://allwomenstalk.com/does-the-iphone-really-need-cleavage-to-help-increase-its-popularity/)
 - [Please Help!! Im Confused?!?](https://weightloss.allwomenstalk.com/please-help-im-confused/)
 - [How Good is Good?](https://allwomenstalk.com/how-good-is-good/)
 

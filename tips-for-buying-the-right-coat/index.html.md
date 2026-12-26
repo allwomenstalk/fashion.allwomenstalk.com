@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Buying the Right Coat ..."
-description: "Pick a Purpose; Know Your Body Type; Leave Some Room; What Will You Wear It with?; Check the Sleeves"
+title: "7 Tips for Buying the Right Coat"
+description: "A quality coat will last you year in and year out, so buying the right coat is important."
 url: "https://fashion.allwomenstalk.com/tips-for-buying-the-right-coat/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for Buying the Right Coat ...
+# 7 Tips for Buying the Right Coat
 
 A quality coat will last you year in and year out, so buying the right coat is important. Just like finding the perfect pair of jeans, pants or little black dress, choosing a coat can take time. Unlike most trend-based items, coats tend to be things that last more than one season. It’s okay then to invest a little bit extra into buying the right coat. Take all the hassle out of buying the right coat with these handy hints.
 
@@ -42,18 +42,18 @@ Whether you’re after a timeless coat or something a bit more statement-making,
 
 ## Related Posts
 
-- [8 Interesting and on-Trend Cardigans for Winter .....](https://fashion.allwomenstalk.com/interesting-and-on-trend-cardigans-for-winter/)
-- [7 Style Rules Worth Breaking This Winter ...](https://fashion.allwomenstalk.com/style-rules-worth-breaking-this-winter/)
-- [7 Stylish Long-Sleeved Dresses for Winter ...](https://fashion.allwomenstalk.com/stylish-long-sleeved-dresses-for-winter/)
-- [8 Cute Fall Accessories for Men ...](https://fashion.allwomenstalk.com/cute-fall-accessories-for-men/)
+- [7 Hot Houndstooth Pieces for Fall](https://fashion.allwomenstalk.com/hot-houndstooth-pieces-for-fall/)
+- [9 Absolute Winter Wardrobe Essentials](https://fashion.allwomenstalk.com/absolute-winter-wardrobe-essentials/)
 - [convertible coat](https://fashion.allwomenstalk.com/best-convertible-coats/)
-- [8 Sweet Holiday Themed Sweaters ...](https://fashion.allwomenstalk.com/sweet-holiday-themed-sweaters/)
-- [9 Absolute Winter Wardrobe Essentials ...](https://fashion.allwomenstalk.com/absolute-winter-wardrobe-essentials/)
-- [7 Fabulous Winter Must-Haves for Pregnant Fashioni...](https://fashion.allwomenstalk.com/fabulous-winter-must-haves-for-pregnant-fashionistas/)
-- [7 Fabulous Printed Socks for Fall ...](https://shoes.allwomenstalk.com/fabulous-printed-socks-for-fall/)
-- [7 Hot Houndstooth Pieces for Fall ...](https://fashion.allwomenstalk.com/hot-houndstooth-pieces-for-fall/)
-- [8 Tips to Buying Your Perfect Boots ...](https://shoes.allwomenstalk.com/8-tips-to-buying-your-perfect-boots/)
-- [5 Things to Consider when Buying Baby Winter Outer...](https://parenting.allwomenstalk.com/things-to-consider-when-buying-baby-winter-outerwear/)
+- [7 Style Rules Worth Breaking This Winter](https://fashion.allwomenstalk.com/style-rules-worth-breaking-this-winter/)
+- [8 Interesting and on-Trend Cardigans for Winter](https://fashion.allwomenstalk.com/interesting-and-on-trend-cardigans-for-winter/)
+- [8 Sweet Holiday Themed Sweaters](https://fashion.allwomenstalk.com/sweet-holiday-themed-sweaters/)
+- [7 Fabulous Printed Socks for Fall](https://shoes.allwomenstalk.com/fabulous-printed-socks-for-fall/)
+- [7 Stylish Long-Sleeved Dresses for Winter](https://fashion.allwomenstalk.com/stylish-long-sleeved-dresses-for-winter/)
+- [8 Cute Fall Accessories for Men](https://fashion.allwomenstalk.com/cute-fall-accessories-for-men/)
+- [7 Fabulous Winter Must-Haves for Pregnant Fashionistas](https://fashion.allwomenstalk.com/fabulous-winter-must-haves-for-pregnant-fashionistas/)
+- [8 Tips to Buying Your Perfect Boots](https://shoes.allwomenstalk.com/8-tips-to-buying-your-perfect-boots/)
+- [5 Things to Consider when Buying Baby Winter Outerwear](https://parenting.allwomenstalk.com/things-to-consider-when-buying-baby-winter-outerwear/)
 
 ## Site Information
 

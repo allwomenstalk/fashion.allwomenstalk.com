@@ -1,12 +1,12 @@
 ---
-title: "7 Jewel Tone Coats to Wear This Winter ..."
-description: "Anthropologie - Pansy Corset Trench Coat; Zara – Mid-Length Puffer Anorak; Kensie – Double Breasted Wool Blend Coat with Faux Leather Trim"
+title: "7 Jewel Tone Coats to Wear This Winter"
+description: "Jewel tone colors and coats are two winter essentials, so why not combine them and bundle up in jewel tone coats this season?"
 url: "https://fashion.allwomenstalk.com/jewel-tone-coats-to-wear-this-winter/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Jewel Tone Coats to Wear This Winter ...
+# 7 Jewel Tone Coats to Wear This Winter
 
 Jewel tone colors and coats are two winter essentials, so why not combine them and bundle up in jewel tone coats this season? I love the richness of colors winter tends to bring, so I’m always looking to incorporate jewel tones into my winter wardrobe. Here are my picks for best jewel tone coats at an affordable price for winter 2013-2014.
 
@@ -54,18 +54,18 @@ No matter what your favorite jewel tone is, there is a coat to match! Keeping wa
 
 ## Related Posts
 
-- [pastel winter clothes](https://fashion.allwomenstalk.com/pretty-pastel-coats-to-wear-in-winter/)
-- [faux shearling vest](https://fashion.allwomenstalk.com/best-faux-fur-vests/)
-- [winter street outfits](https://streetstyle.allwomenstalk.com/colourful-winter-street-style-looks-to-brighten-up-your-day/)
-- [umbrellas cute](https://fashion.allwomenstalk.com/cute-umbrellas-that-will-make-you-wish-for-spring-showers/)
-- [cute winter sweater](https://fashion.allwomenstalk.com/comfy-and-cute-sweaters-to-add-to-your-closet-this-winter/)
 - [how to wear cropped sweaters](https://fashion.allwomenstalk.com/cute-cropped-sweaters-that-will-keep-you-warm-in-winter/)
-- [looks to recreate](https://streetstyle.allwomenstalk.com/layered-street-style-looks-to-recreate-in-winter/)
+- [cute winter sweater](https://fashion.allwomenstalk.com/comfy-and-cute-sweaters-to-add-to-your-closet-this-winter/)
+- [faux shearling vest](https://fashion.allwomenstalk.com/best-faux-fur-vests/)
+- [pastel winter clothes](https://fashion.allwomenstalk.com/pretty-pastel-coats-to-wear-in-winter/)
 - [draped look](https://fashion.allwomenstalk.com/draped-clothes-to-soften-your-look-this-season/)
-- [scarves target](https://fashion.allwomenstalk.com/unique-scarves-that-you-must-have-in-your-wardrobe/)
+- [winter street outfits](https://streetstyle.allwomenstalk.com/colourful-winter-street-style-looks-to-brighten-up-your-day/)
+- [looks to recreate](https://streetstyle.allwomenstalk.com/layered-street-style-looks-to-recreate-in-winter/)
 - [cute ways to tie scarves](https://fashion.allwomenstalk.com/cute-ways-to-tie-scarves-this-winter/)
-- [7 Exceptionally Chic and Colourful Statement Coats...](https://fashion.allwomenstalk.com/exceptionally-chic-and-colourful-statement-coats-to-wear-this-winter/)
-- [7 Perfect and Fashionable Winter Coats for the Col...](https://fashion.allwomenstalk.com/perfect-and-fashionable-winter-coats-for-the-coldest-weather/)
+- [umbrellas cute](https://fashion.allwomenstalk.com/cute-umbrellas-that-will-make-you-wish-for-spring-showers/)
+- [scarves target](https://fashion.allwomenstalk.com/unique-scarves-that-you-must-have-in-your-wardrobe/)
+- [7 Exceptionally Chic and Colourful Statement Coats to Wear This Winter](https://fashion.allwomenstalk.com/exceptionally-chic-and-colourful-statement-coats-to-wear-this-winter/)
+- [7 Perfect and Fashionable Winter Coats for the Coldest Weather](https://fashion.allwomenstalk.com/perfect-and-fashionable-winter-coats-for-the-coldest-weather/)
 
 ## Site Information
 

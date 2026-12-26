@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Floral Print Maxis ..."
-description: "Saturday Market Dress; Return of the Maxi Dress; Modern Maiden Dress; Serenity Wow Dress; Floor-al Length Dress"
+title: "7 Gorgeous Floral Print Maxis"
+description: "I adore floral prints, and I love maxi dresses, so when I can find a floral-print maxi dress, I’m in sartorial bliss."
 url: "https://fashion.allwomenstalk.com/gorgeous-floral-print-maxis/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Gorgeous Floral Print Maxis ...
+# 7 Gorgeous Floral Print Maxis
 
 I adore floral prints, and I love maxi dresses, so when I can find a floral-print maxi dress, I’m in sartorial bliss. But they’re not always easy to find, so I did a little searching and put together this helpful one-stop-shop list. Here are 7 gorgeous floral print maxis.
 
@@ -58,17 +58,17 @@ Now I’ve gone from not enough floral print maxis, to floral print maxi overloa
 ## Related Posts
 
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/fashionable-holiday-frocks/)
-- [beach maxi dress for wedding](https://fashion.allwomenstalk.com/maxi-dresses-to-wear-to-a-beach-wedding/)
-- [8 Striped Dresses ...](https://fashion.allwomenstalk.com/striped-dresses/)
-- [5 Best Party Dresses for Autumn/Winter ...](https://fashion.allwomenstalk.com/best-party-dresses-for-autumnwinter/)
-- [designer dresses on sale](https://fashion.allwomenstalk.com/fabulous-designer-dresses-on-sale/)
+- [8 Striped Dresses](https://fashion.allwomenstalk.com/striped-dresses/)
 - [stellar shift](https://fashion.allwomenstalk.com/stellar-shift-dresses/)
-- [riche le stylo eye neon skirt](https://allwomenstalk.com/dress-of-the-day-golden-lace-qi-pao/)
+- [9 Perfect LBDs](https://fashion.allwomenstalk.com/perfect-lbds/)
+- [beach maxi dress for wedding](https://fashion.allwomenstalk.com/maxi-dresses-to-wear-to-a-beach-wedding/)
+- [designer dresses on sale](https://fashion.allwomenstalk.com/fabulous-designer-dresses-on-sale/)
+- [5 Best Party Dresses for Autumn/Winter](https://fashion.allwomenstalk.com/best-party-dresses-for-autumnwinter/)
 - [vintage dress look](https://fashion.allwomenstalk.com/beautiful-vintage-look-dresses/)
-- [9 Perfect LBDs ...](https://fashion.allwomenstalk.com/perfect-lbds/)
+- [riche le stylo eye neon skirt](https://allwomenstalk.com/dress-of-the-day-golden-lace-qi-pao/)
 - [Sale Dresses under $100 at Shopbop - Part 3](https://allwomenstalk.com/sale-dresses-under-100-at-shopbop-part-3/)
-- [6 Adorable Flower Girls and Their Pretty Dresses ....](https://wedding.allwomenstalk.com/6-adorable-flower-girls-and-their-pretty-dresses/)
-- [6 Colorful Bridesmaid Dresses for Spring & Summer ...](https://wedding.allwomenstalk.com/6-colorful-bridesmaid-dresses-for-spring-summer/)
+- [6 Adorable Flower Girls and Their Pretty Dresses](https://wedding.allwomenstalk.com/6-adorable-flower-girls-and-their-pretty-dresses/)
+- [6 Colorful Bridesmaid Dresses for Spring & Summer](https://wedding.allwomenstalk.com/6-colorful-bridesmaid-dresses-for-spring-summer/)
 
 ## Site Information
 

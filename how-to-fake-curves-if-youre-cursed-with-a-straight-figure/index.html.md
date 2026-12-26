@@ -1,12 +1,12 @@
 ---
-title: "Genius Tips to Fake Curves for Girls Stuck Stick Thin ..."
-description: "Wear a Push up Bra; Look for Tops with Ruffles or Ruching; A Fit and Flare Dress is Your Best Friend; Wear Low Rise Jeans; Look for Halter Necklines"
+title: "Genius Tips to Fake Curves for Girls Stuck Stick Thin"
+description: "It can be depressing to not have the curves you want. But don’t despair!"
 url: "https://fashion.allwomenstalk.com/how-to-fake-curves-if-youre-cursed-with-a-straight-figure/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2023-02-21"
 ---
 
-# Genius Tips to Fake Curves for Girls Stuck Stick Thin ...
+# Genius Tips to Fake Curves for Girls Stuck Stick Thin
 
 It can be depressing to not have the curves you want. But don’t despair! There’s lots you can do to fake curves. In fact, no one but you will ever know the difference.
 
@@ -76,16 +76,16 @@ These 10 tips can help you fake the curves you want. Do you have less curves tha
 
 - [kacey musgraves tattoo ideas](https://beauty.allwomenstalk.com/tattoos-to-get-to-boost-your-self-confidence/)
 - [does tan make you look skinnier](https://beauty.allwomenstalk.com/ways-to-make-your-legs-look-slimmer-this-summer/)
-- [how can i make my stomach look flatter in clothes](https://fashion.allwomenstalk.com/guaranteed-fashion-hacks-for-making-your-stomach-always-look-flat/)
 - [how to love your body when you hate it](https://beauty.allwomenstalk.com/heres-how-you-can-turn-your-body-hate-into-body-love/)
-- [how to prevent social media](https://inspiration.allwomenstalk.com/how-to-prevent-social-media-from-damaging-your-self-esteem/)
-- [how to make yourself more attractive to women](https://beauty.allwomenstalk.com/incredible-ways-to-make-yourself-more-attractive-to-others/)
+- [how can i make my stomach look flatter in clothes](https://fashion.allwomenstalk.com/guaranteed-fashion-hacks-for-making-your-stomach-always-look-flat/)
 - [how to not feel insecure about your body](https://fashion.allwomenstalk.com/genius-fashion-tips-for-women-who-feel-insecure-about-their-body/)
 - [contouring video](https://makeup.allwomenstalk.com/how-to-contour-for-girls-who-want-a-slimmer-face/)
+- [how to make yourself more attractive to women](https://beauty.allwomenstalk.com/incredible-ways-to-make-yourself-more-attractive-to-others/)
 - [need a makeover](https://beauty.allwomenstalk.com/how-to-give-yourself-an-affordable-makeover/)
 - [dresser fashion](https://fashion.allwomenstalk.com/how-to-trick-yourself-into-being-a-better-dresser-for-girls-who-suck-at-fashion/)
-- [31 Incredibly Genius Ways for Ladies to Get Killer...](https://weightloss.allwomenstalk.com/ways-to-get-great-abs-if-you-are-a-girl/)
-- [Just Fake It! How to Look Skinny ...](https://allwomenstalk.com/just-fake-it-how-to-look-skinny/)
+- [how to prevent social media](https://inspiration.allwomenstalk.com/how-to-prevent-social-media-from-damaging-your-self-esteem/)
+- [31 Incredibly Genius Ways for Ladies to Get Killer Abs](https://weightloss.allwomenstalk.com/ways-to-get-great-abs-if-you-are-a-girl/)
+- [Just Fake It! How to Look Skinny](https://allwomenstalk.com/just-fake-it-how-to-look-skinny/)
 
 ## Site Information
 

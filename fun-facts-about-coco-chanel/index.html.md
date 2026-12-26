@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Facts about Coco Chanel ..."
-description: "She Made the Tan Popular; She Sprayed Chanel No 5 Throughout Her Home; Her Real Name is Gabrielle; She Was a Licensed Hat Maker"
+title: "7 Fun Facts about Coco Chanel"
+description: "Although many people known the basic story of Coco Chanel and her rise to fame, there are many fun facts about Coco Chanel that most people do not know."
 url: "https://fashion.allwomenstalk.com/fun-facts-about-coco-chanel/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2013-02-20"
 ---
 
-# 7 Fun Facts about Coco Chanel ...
+# 7 Fun Facts about Coco Chanel
 
 Although many people known the basic story of Coco Chanel and her rise to fame, there are many fun facts about Coco Chanel that most people do not know. Her name is still a symbol of high fashion and she changed the game of clothing back in the day. And her perfume is one of the most popular fragrances today, even almost 100 years after it was created. You can always see how her experiences shaped her clothing and accessories. So behold, some fun facts about Coco Chanel. And remember: “A girl should always be two things, classy and fabulous.”
 
@@ -42,18 +42,18 @@ Coco Chanel is still one of the most well known names in fashion to this day. Sh
 
 ## Related Posts
 
-- [honey fun facts](https://health.allwomenstalk.com/interesting-facts-about-honey/)
-- [christian dior information](https://fashion.allwomenstalk.com/interesting-facts-about-christian-dior-you-didnt-know/)
-- [marilyn monroe facts](https://celebs.allwomenstalk.com/fun-facts-about-marilyn-monroe/)
 - [facts about drinking soda](https://health.allwomenstalk.com/startling-facts-about-drinking-soda/)
-- [geographical facts about mount fuji japan](https://travel.allwomenstalk.com/geographical-facts-of-japan/)
-- [interesting fact about yourself example](https://inspiration.allwomenstalk.com/psychological-facts-about-yourself/)
-- [interesting facts about whaling](https://lifestyle.allwomenstalk.com/facts-about-whaling/)
+- [honey fun facts](https://health.allwomenstalk.com/interesting-facts-about-honey/)
 - [ryan gosling candids](https://celebs.allwomenstalk.com/intriguing-facts-about-ryan-gosling/)
+- [geographical facts about mount fuji japan](https://travel.allwomenstalk.com/geographical-facts-of-japan/)
+- [interesting facts about whaling](https://lifestyle.allwomenstalk.com/facts-about-whaling/)
+- [marilyn monroe facts](https://celebs.allwomenstalk.com/fun-facts-about-marilyn-monroe/)
 - [mexican facts funny](https://travel.allwomenstalk.com/geographical-facts-of-mexico/)
+- [interesting fact about yourself example](https://inspiration.allwomenstalk.com/psychological-facts-about-yourself/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/facts-about-bras/)
-- [Fashion Icons - 7 Things You Should Know about Coc...](https://allwomenstalk.com/fashion-icons-ae-7-things-what-you-should-know-about-coco-chanel/)
-- [7 Great Fashion Blogs ...](https://allwomenstalk.com/7-great-fashion-blogs/)
+- [christian dior information](https://fashion.allwomenstalk.com/interesting-facts-about-christian-dior-you-didnt-know/)
+- [Fashion Icons - 7 Things You Should Know about Coco Chanel](https://allwomenstalk.com/fashion-icons-ae-7-things-what-you-should-know-about-coco-chanel/)
+- [7 Great Fashion Blogs](https://allwomenstalk.com/7-great-fashion-blogs/)
 
 ## Site Information
 

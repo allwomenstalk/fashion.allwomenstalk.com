@@ -1,12 +1,12 @@
 ---
-title: "A Grown up Girl's Guide to Building a Work Wardrobe ..."
-description: "Reversible Faux Leather Tote; Onassis Sheath Dress; 'Kookie' Slingback Mary Jane Pointy Toe Pump; Ruffle Sleeve Satin Blouse; Pull-on Pencil Skirt"
+title: "A Grown up Girl's Guide to Building a Work Wardrobe"
+description: "If you've ever tried to build up a substantial work wardrobe then you'll probably know by now how it can be tricky to get right."
 url: "https://fashion.allwomenstalk.com/a-grown-up-girls-guide-to-building-a-work-wardrobe/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# A Grown up Girl's Guide to Building a Work Wardrobe ...
+# A Grown up Girl's Guide to Building a Work Wardrobe
 
 If you've ever tried to build up a substantial work wardrobe then you'll probably know by now how it can be tricky to get right. For one thing, it has to be appropriate for the workplace and that usually calls for clothing more on the modest side. That being said, you also want to have pieces that are still going to be super flattering as well as smart and sophisticated.
 
@@ -132,18 +132,18 @@ Polished pleat-front pants in a classic tapered-leg cut are ready for spring in 
 
 ## Related Posts
 
+- [Fashion Subscription Boxes Stylish Girls Will Love](https://fashion.allwomenstalk.com/fashion-subscription-boxes-stylish-girls-will-love/)
+- [The Best Style Must-Haves under $100 for Trendy Girls on a Budget](https://fashion.allwomenstalk.com/the-best-style-must-haves-under-100-for-trendy-girls-on-a-budget/)
+- [The Slogan Tee is Your Absolute Style Necessity Right Now ⏱](https://fashion.allwomenstalk.com/the-slogan-tee-is-your-absolute-style-necessity-right-now/)
+- [The 7 Best Jeans for Your Wardrobe in 2017](https://fashion.allwomenstalk.com/the-best-jeans-for-your-wardrobe-in/)
+- [17 Spring Fashion Necessities You'll Find Right on Net-a-Porter](https://fashion.allwomenstalk.com/spring-fashion-necessities-youll-find-right-on-net-a-porter/)
+- [6 Unicorn 🦄 Outfit Inspos to Have You Feeling beyond Magical](https://fashion.allwomenstalk.com/unicorn-outfit-inspos-to-have-you-feeling-beyond-magical/)
+- [10 Shopping Secrets from the Ultimate Trendy Girls](https://fashion.allwomenstalk.com/shopping-secrets-from-the-ultimate-trendy-girls/)
 - [riche le stylo eye skirt](https://fashion.allwomenstalk.com/all-white-outfit-inspos-to-have-you-loving-the-plain-look/)
-- [The Best Style Must-Haves under $100 for Trendy Gi...](https://fashion.allwomenstalk.com/the-best-style-must-haves-under-100-for-trendy-girls-on-a-budget/)
 - [what are the best cheap online clothing stores](https://fashion.allwomenstalk.com/the-best-and-cheapest-online-stores-to-get-your-shopping-fix-for-girls-on-a-budget/)
-- [The 7 Best Jeans for Your Wardrobe in 2017 ...](https://fashion.allwomenstalk.com/the-best-jeans-for-your-wardrobe-in/)
-- [The Slogan Tee is Your Absolute Style Necessity Ri...](https://fashion.allwomenstalk.com/the-slogan-tee-is-your-absolute-style-necessity-right-now/)
-- [17 Spring Fashion Necessities You'll Find Right on...](https://fashion.allwomenstalk.com/spring-fashion-necessities-youll-find-right-on-net-a-porter/)
-- [Fashion Subscription Boxes Stylish Girls Will Love...](https://fashion.allwomenstalk.com/fashion-subscription-boxes-stylish-girls-will-love/)
-- [6 Unicorn 🦄 Outfit Inspos to Have You Feeling bey...](https://fashion.allwomenstalk.com/unicorn-outfit-inspos-to-have-you-feeling-beyond-magical/)
-- [The Ultimate Girl's Guide to Creating the Perfect ...](https://fashion.allwomenstalk.com/how-to-create-the-perfect-closet/)
-- [10 Shopping Secrets from the Ultimate Trendy Girls...](https://fashion.allwomenstalk.com/shopping-secrets-from-the-ultimate-trendy-girls/)
-- [7 Wardrobe Essentials for College Girls up North ....](https://fashion.allwomenstalk.com/wardrobe-essentials-for-college-girls-up-north/)
-- [Fast Tips for Creating a Chic Wardrobe with a Smal...](https://fashion.allwomenstalk.com/fast-tips-for-creating-a-chic-wardrobe-with-a-small-budget/)
+- [The Ultimate Girl's Guide to Creating the Perfect Closet](https://fashion.allwomenstalk.com/how-to-create-the-perfect-closet/)
+- [7 Wardrobe Essentials for College Girls up North](https://fashion.allwomenstalk.com/wardrobe-essentials-for-college-girls-up-north/)
+- [Fast Tips for Creating a Chic Wardrobe with a Small Budget](https://fashion.allwomenstalk.com/fast-tips-for-creating-a-chic-wardrobe-with-a-small-budget/)
 
 ## Site Information
 

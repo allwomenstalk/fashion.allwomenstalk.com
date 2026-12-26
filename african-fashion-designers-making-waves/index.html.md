@@ -1,12 +1,12 @@
 ---
-title: "7 African Fashion Designers Making Waves ..."
-description: "Intisaar Mukadam; Sindiso Khumalo; Lisa Folawiyo; Lanre Da Silva Ajayi; Taibo Bacar"
+title: "7 African Fashion Designers Making Waves"
+description: "US, UK, France and Italy … we’re used to designers from Europe and the US dominating the fashion headlines."
 url: "https://fashion.allwomenstalk.com/african-fashion-designers-making-waves/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 African Fashion Designers Making Waves ...
+# 7 African Fashion Designers Making Waves
 
 US, UK, France and Italy … we’re used to designers from Europe and the US dominating the fashion headlines. Talent from other countries doesn’t often get the limelight it deserves. However, sometimes that talent makes a ripple which can grow into a wave. It seems like some of those ripples are starting in Africa and growing into waves that the fashion world is taking notice. Here are some African designers to look out for:
 
@@ -56,18 +56,18 @@ I’d love to hear of other designers we should be keeping an eye on. Who have y
 
 ## Related Posts
 
-- [victoria justice](https://celebs.allwomenstalk.com/steal-the-style-of-victoria-justice/)
-- [celebs in leggings](https://celebs.allwomenstalk.com/pins-on-parade-celebs-giving-lessons-in-leggings/)
-- [paris stylo smoky icon](https://fashion.allwomenstalk.com/which-of-these-fashion-icons-are-you/)
-- [zoe kravitz y penn badgley](https://celebs.allwomenstalk.com/zoe-kravitz-street-style-petite-girls-will-love/)
-- [is gabby douglas married](https://fitness.allwomenstalk.com/this-is-why-gabby-douglas-is-my-fitness-and-fashion-hero/)
-- [do women like jewelry on men](https://jewelry.allwomenstalk.com/its-sexy-to-see-men-wearing-these-pieces-of-jewelry/)
 - [fashion inspos](https://streetstyle.allwomenstalk.com/kate-middletons-street-style-inspos-you-can-copy/)
+- [zoe kravitz y penn badgley](https://celebs.allwomenstalk.com/zoe-kravitz-street-style-petite-girls-will-love/)
 - [mindy kaling fashion](https://celebs.allwomenstalk.com/get-a-little-fashion-inspo-from-mindy-kalings-lookbook/)
-- [elizabeth and james kohl's discontinued](https://fashion.allwomenstalk.com/the-best-celebrity-fashion-lines-out-there/)
+- [celebs in leggings](https://celebs.allwomenstalk.com/pins-on-parade-celebs-giving-lessons-in-leggings/)
+- [victoria justice](https://celebs.allwomenstalk.com/steal-the-style-of-victoria-justice/)
 - [dstyle models](https://streetstyle.allwomenstalk.com/these-models-have-the-best-street-style/)
-- [10 Highly Influential and Most Famous Fashion Desi...](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
-- [7 Successful Celebrity Fashion Lines ...](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
+- [paris stylo smoky icon](https://fashion.allwomenstalk.com/which-of-these-fashion-icons-are-you/)
+- [do women like jewelry on men](https://jewelry.allwomenstalk.com/its-sexy-to-see-men-wearing-these-pieces-of-jewelry/)
+- [is gabby douglas married](https://fitness.allwomenstalk.com/this-is-why-gabby-douglas-is-my-fitness-and-fashion-hero/)
+- [elizabeth and james kohl's discontinued](https://fashion.allwomenstalk.com/the-best-celebrity-fashion-lines-out-there/)
+- [10 Highly Influential and Most Famous Fashion Designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
+- [7 Successful Celebrity Fashion Lines](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
 
 ## Site Information
 

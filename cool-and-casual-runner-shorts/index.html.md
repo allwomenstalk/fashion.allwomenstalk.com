@@ -1,12 +1,12 @@
 ---
-title: "8 Cool and Casual Runner Shorts That You Will Love ..."
-description: "Acid Wash Runner Shorts; Tailored Runner Shorts; Striped Runner Shorts; Silk Runner Shorts; Geometric Print Runner Shorts"
+title: "8 Cool and Casual Runner Shorts That You Will Love"
+description: "Sport-inspired looks are having a moment right now, and this summer you can work the trend by donning a pair of runner shorts."
 url: "https://fashion.allwomenstalk.com/cool-and-casual-runner-shorts/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 8 Cool and Casual Runner Shorts That You Will Love ...
+# 8 Cool and Casual Runner Shorts That You Will Love
 
 Sport-inspired looks are having a moment right now, and this summer you can work the trend by donning a pair of runner shorts. Runner shorts usually have an elastic waistband and dolphin hemline (curved sides), making them look quite sporty. They aren’t just limited to running marathons or going to the gym either. This season you can easily style your runner shorts up to make them look oh so chic. Take a look at these cool and casual runner shorts for summer.
 
@@ -62,18 +62,18 @@ These are just a few different styles of runner shorts available at the moment. 
 
 ## Related Posts
 
-- [7 Amazing Gym Apparel & Accessory Companies to Try...](https://fitene.com/amazing-gym-apparel-accessory-companies-to-try/)
-- [9 Excellent Web Sites for plus Size Clothing ...](https://fashion.allwomenstalk.com/excellent-web-sites-for-plus-size-clothing/)
-- [7 Things Your Clothing Colours Say about You ...](https://fashion.allwomenstalk.com/things-your-clothing-colours-say-about-you/)
-- [clothes to have in your closet](https://fashion.allwomenstalk.com/basic-clothing-items-to-have-in-your-closet/)
-- [7 Styles of Jeans to Put in Your Closet This Fall ...](https://fashion.allwomenstalk.com/styles-of-jeans-to-put-in-your-closet-this-fall/)
-- [7 Fashion Necessities That Help You out when in a ...](https://fashion.allwomenstalk.com/fashion-necessities-that-help-you-out-when-in-a-pinch/)
 - [cool prints clothing](https://fashion.allwomenstalk.com/pants-with-cool-prints-to-rock-this-season/)
-- [7 Fashionable Must-Haves for School That Your Clos...](https://fashion.allwomenstalk.com/fashionable-must-haves-for-school-that-your-closet-is-incomplete-without/)
-- [7 Fashion Staples for plus Size Girls This Fall .....](https://fashion.allwomenstalk.com/fashion-staples-for-plus-size-girls-this-fall/)
+- [clothes to have in your closet](https://fashion.allwomenstalk.com/basic-clothing-items-to-have-in-your-closet/)
+- [7 Amazing Gym Apparel & Accessory Companies to Try](https://fitene.com/amazing-gym-apparel-accessory-companies-to-try/)
+- [7 Fashion Necessities That Help You out when in a Pinch](https://fashion.allwomenstalk.com/fashion-necessities-that-help-you-out-when-in-a-pinch/)
+- [7 Fashionable Must-Haves for School That Your Closet is Incomplete without](https://fashion.allwomenstalk.com/fashionable-must-haves-for-school-that-your-closet-is-incomplete-without/)
+- [7 Styles of Jeans to Put in Your Closet This Fall](https://fashion.allwomenstalk.com/styles-of-jeans-to-put-in-your-closet-this-fall/)
 - [curvy girl meaning](https://fashion.allwomenstalk.com/fashion-myths-every-curvy-girl-should-ignore/)
-- [8 Animal Print Shoes You'll Love ...](https://shoes.allwomenstalk.com/animal-print-shoes-youll-love/)
-- [8 Chic Shorts for the Summer ...](https://allwomenstalk.com/8-chic-shorts-for-the-summer/)
+- [9 Excellent Web Sites for plus Size Clothing](https://fashion.allwomenstalk.com/excellent-web-sites-for-plus-size-clothing/)
+- [7 Fashion Staples for plus Size Girls This Fall](https://fashion.allwomenstalk.com/fashion-staples-for-plus-size-girls-this-fall/)
+- [7 Things Your Clothing Colours Say about You](https://fashion.allwomenstalk.com/things-your-clothing-colours-say-about-you/)
+- [8 Animal Print Shoes You'll Love](https://shoes.allwomenstalk.com/animal-print-shoes-youll-love/)
+- [8 Chic Shorts for the Summer](https://allwomenstalk.com/8-chic-shorts-for-the-summer/)
 
 ## Site Information
 

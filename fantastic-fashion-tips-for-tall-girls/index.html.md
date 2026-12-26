@@ -1,12 +1,12 @@
 ---
-title: "15 Fantastic Fashion Tips for Tall Girls ..."
-description: "Shop Variety; Play Dress up; Head up!; Shirt Sleeves and Neckline; Get a Leg up...pants!"
+title: "15 Fantastic Fashion Tips for Tall Girls"
+description: "As a pretty tall lady, I am always on the lookout for clothes that fit and fashion tips for tall girls that I can use."
 url: "https://fashion.allwomenstalk.com/fantastic-fashion-tips-for-tall-girls/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 15 Fantastic Fashion Tips for Tall Girls ...
+# 15 Fantastic Fashion Tips for Tall Girls
 
 As a pretty tall lady, I am always on the lookout for clothes that fit and fashion tips for tall girls that I can use. If you consider yourself pretty tall, too: raise your stiletto in the air! (You will see why later.) As a tallish (5’10”) woman, I encounter loads of questions and opinions about my height and weight, and clothing options – among other things. One of those many assumptions suggests that finding clothes to fit my frame is easy. Hmmm... Yes and no, not really. Finding clothes that accommodate both my height and size is sometimes tricky. As with any size, it takes time to learn what works best for you without making you look like you raided a children's store. If you need a little direction, I offer you a few fashion tips for tall girls to help you embrace your inches and rock your height…with style!
 
@@ -106,18 +106,18 @@ Hey, my sisters in tallness, being tall is wonderful! Embrace your height from h
 
 ## Related Posts
 
-- [how to make your outfit look better](https://fashion.allwomenstalk.com/simple-ways-to-spice-up-a-boring-outfit/)
-- [backless midriff tank top and royal blue mini skir...](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-a-crop-top/)
-- [how to style a big jacket](https://fashion.allwomenstalk.com/style-tips-for-wearing-the-boxy-jacket-this-season/)
-- [how to dress up boyfriend jeans](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-boyfriend-jeans/)
-- [break in denim jacket](https://fashion.allwomenstalk.com/unique-ways-to-wear-a-denim-jacket-in-the-spring/)
-- [long sweater to wear with leggings](https://fashion.allwomenstalk.com/comfy-and-stylish-ways-to-wear-leggings/)
-- [cher clueless purse](https://fashion.allwomenstalk.com/fashion-musts-to-achieve-chers-style-from-clueless/)
-- [rockit wear](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-layers-and-rock-it/)
 - [what jacket to wear with wide leg jumpsuit](https://streetstyle.allwomenstalk.com/street-style-ways-to-wear-jumpsuits/)
+- [long sweater to wear with leggings](https://fashion.allwomenstalk.com/comfy-and-stylish-ways-to-wear-leggings/)
+- [how to style a big jacket](https://fashion.allwomenstalk.com/style-tips-for-wearing-the-boxy-jacket-this-season/)
+- [how to make your outfit look better](https://fashion.allwomenstalk.com/simple-ways-to-spice-up-a-boring-outfit/)
 - [bun dress](https://hair.allwomenstalk.com/ways-to-dress-up-a-messy-bun/)
-- [15 Stylishly Chic Gift Ideas for Your Fashionista ...](https://fashion.allwomenstalk.com/stylishly-chic-gift-ideas-for-your-fashionista-friends/)
-- [9 Fab Fashion Tips for Winter ...](https://fashion.allwomenstalk.com/fab-fashion-tips-for-winter/)
+- [how to dress up boyfriend jeans](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-boyfriend-jeans/)
+- [cher clueless purse](https://fashion.allwomenstalk.com/fashion-musts-to-achieve-chers-style-from-clueless/)
+- [break in denim jacket](https://fashion.allwomenstalk.com/unique-ways-to-wear-a-denim-jacket-in-the-spring/)
+- [rockit wear](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-layers-and-rock-it/)
+- [backless midriff tank top and royal blue mini skirt](https://streetstyle.allwomenstalk.com/streetstyle-ways-to-wear-a-crop-top/)
+- [15 Stylishly Chic Gift Ideas for Your Fashionista Friends](https://fashion.allwomenstalk.com/stylishly-chic-gift-ideas-for-your-fashionista-friends/)
+- [9 Fab Fashion Tips for Winter](https://fashion.allwomenstalk.com/fab-fashion-tips-for-winter/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Brightly Coloured Sunglasses ..."
-description: "Asos Oversized Floral Cat Eye Sunglasses; Asos Top Flat Visor Sunglasses; Forever21 F0497 Sunglasses; Ray-Ban New Rubber Wayfarer Sunglasses"
+title: "7 Brightly Coloured Sunglasses"
+description: "Summer is all about experimenting with colour. It’s the one season where anything goes - especially when it comes to sunglasses."
 url: "https://fashion.allwomenstalk.com/7-brightly-coloured-sunglasses/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Brightly Coloured Sunglasses ...
+# 7 Brightly Coloured Sunglasses
 
 Summer is all about experimenting with colour. It’s the one season where anything goes - especially when it comes to sunglasses. Black and brown frames can be quite plain. If you’re after a fun way to update an outfit, try adding brightly coloured sunglasses to your outfit. Below are just a few coloured sunglasses you may want to try out.
 
@@ -63,18 +63,18 @@ You can go for bright fluorescents, or sweet pastels. It all depends on your per
 
 ## Related Posts
 
-- [reese's jewelry](https://fashion.allwomenstalk.com/reasons-to-love-rambles-with-reese-jewelry/)
-- [shopplasticland](https://fashion.allwomenstalk.com/gorgeously-chic-and-vivacious-vintage-accessories/)
-- [smokey eye with glasses](https://fashion.allwomenstalk.com/adorable-cat-eye-glasses/)
-- [ring attention](https://fashion.allwomenstalk.com/attention-grabbing-rings/)
 - [tory burch t-print rounded aviator sunglasses](https://fashion.allwomenstalk.com/7-hot-tory-burch-accessories/)
-- [bladewing moth wings](https://fashion.allwomenstalk.com/giveaway-contest-luna-moth-necklace/)
-- [10 Etsy Treasures You Need This Spring ...](https://fashion.allwomenstalk.com/10-etsy-treasures-you-need-this-spring/)
-- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/stunning-waist-belts/)
 - [carmen lucia ruby](https://allwomenstalk.com/jewelry-galore-at-the-national-museum-of-natural-history/)
+- [10 Etsy Treasures You Need This Spring](https://fashion.allwomenstalk.com/10-etsy-treasures-you-need-this-spring/)
+- [ring attention](https://fashion.allwomenstalk.com/attention-grabbing-rings/)
 - [clip on earring attachment](https://fashion.allwomenstalk.com/electric-blue-accessories/)
-- [7 Colourful Swimsuits ...](https://fashion.allwomenstalk.com/colourful-swimsuits/)
-- [7 Cool Sunglasses for Your New Look ...](https://fashion.allwomenstalk.com/cool-sunglasses-for-your-new-look/)
+- [smokey eye with glasses](https://fashion.allwomenstalk.com/adorable-cat-eye-glasses/)
+- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/stunning-waist-belts/)
+- [bladewing moth wings](https://fashion.allwomenstalk.com/giveaway-contest-luna-moth-necklace/)
+- [shopplasticland](https://fashion.allwomenstalk.com/gorgeously-chic-and-vivacious-vintage-accessories/)
+- [reese's jewelry](https://fashion.allwomenstalk.com/reasons-to-love-rambles-with-reese-jewelry/)
+- [7 Colourful Swimsuits](https://fashion.allwomenstalk.com/colourful-swimsuits/)
+- [7 Cool Sunglasses for Your New Look](https://fashion.allwomenstalk.com/cool-sunglasses-for-your-new-look/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Statement Looks from the New Kate Middleton Collection ..."
-description: "The Engagement Dress…; Green Goddess…; Bold Prints…; The Retro Dress…; The Kimono…"
+title: "7 Statement Looks from the New Kate Middleton Collection"
+description: "Have you seen the new Kate Middleton collection?"
 url: "https://fashion.allwomenstalk.com/statement-looks-from-the-new-kate-middleton-collection/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Statement Looks from the New Kate Middleton Collection ...
+# 7 Statement Looks from the New Kate Middleton Collection
 
 Have you seen the new Kate Middleton collection? The Duchess of Cambridge has been responsible for plenty of sell-out outfits since she got married to Prince William, and her style choices seem to be loved by all. It was only a matter of time before someone created a collection modeled on her typical style – and it launches later this year. The Issa x Banana Republic collection is designed to be looks you’d see Kate in, without the huge price tag. So what do you think – Will you be wearing the Kate Middleton collection?!
 
@@ -56,18 +56,18 @@ Most of the dresses in the Banana Republic Kate Middleton collection will cost a
 
 ## Related Posts
 
-- [7 Great Looks from the New Victoria Beckham Collec...](https://fashion.allwomenstalk.com/great-looks-from-the-new-victoria-beckham-collection/)
-- [selena gomez dream out loud clothes](https://fashion.allwomenstalk.com/show-stopping-outfits-worn-by-selena-gomez/)
-- [7 Things Tommy Ton Taught Us about Street Style .....](https://streetstyle.allwomenstalk.com/things-tommy-ton-taught-us-about-street-style/)
-- [7 Celebrities with Successful Clothing Lines That ...](https://fashion.allwomenstalk.com/celebrities-with-successful-clothing-lines-that-every-fashionista-will-love/)
-- [7 Can't-Miss Fashion Photo Ops to Capture This Fal...](https://fashion.allwomenstalk.com/cant-miss-fashion-photo-ops-to-capture-this-fall/)
-- [7 Pointers to Act as Your Guide to African Fashion...](https://fashion.allwomenstalk.com/pointers-to-act-as-your-guide-to-african-fashion/)
-- [most iconic fashion designers](https://fashion.allwomenstalk.com/iconic-fashion-designers-who-made-style-what-it-is-today/)
+- [7 Fashion Designers Who Have a Great Fall 2013 Collection](https://fashion.allwomenstalk.com/fashion-designers-who-have-a-great-fall-collection/)
 - [New York Fashion Week Day 4 round up](https://allwomenstalk.com/new-york-fashion-week-day-4-round-up/)
+- [7 Pointers to Act as Your Guide to African Fashion](https://fashion.allwomenstalk.com/pointers-to-act-as-your-guide-to-african-fashion/)
+- [7 Can't-Miss Fashion Photo Ops to Capture This Fall](https://fashion.allwomenstalk.com/cant-miss-fashion-photo-ops-to-capture-this-fall/)
+- [selena gomez dream out loud clothes](https://fashion.allwomenstalk.com/show-stopping-outfits-worn-by-selena-gomez/)
+- [7 Great Looks from the New Victoria Beckham Collection](https://fashion.allwomenstalk.com/great-looks-from-the-new-victoria-beckham-collection/)
+- [7 Celebrities with Successful Clothing Lines That Every Fashionista Will Love](https://fashion.allwomenstalk.com/celebrities-with-successful-clothing-lines-that-every-fashionista-will-love/)
 - [fashionable celebrities](https://fashion.allwomenstalk.com/most-fashionable-celebrities-with-style-wed-steal/)
-- [7 Fashion Designers Who Have a Great Fall 2013 Col...](https://fashion.allwomenstalk.com/fashion-designers-who-have-a-great-fall-collection/)
-- [7 Designer Bridal Gown Sketches for Kate Middleton...](https://wedding.allwomenstalk.com/7-designer-bridal-gown-sketches-for-kate-middleton/)
-- [9 Vera Wang Gowns from Her New White Collection .....](https://wedding.allwomenstalk.com/9-vera-wang-gowns-from-her-new-white-collection/)
+- [most iconic fashion designers](https://fashion.allwomenstalk.com/iconic-fashion-designers-who-made-style-what-it-is-today/)
+- [7 Things Tommy Ton Taught Us about Street Style](https://streetstyle.allwomenstalk.com/things-tommy-ton-taught-us-about-street-style/)
+- [7 Designer Bridal Gown Sketches for Kate Middleton](https://wedding.allwomenstalk.com/7-designer-bridal-gown-sketches-for-kate-middleton/)
+- [9 Vera Wang Gowns from Her New White Collection](https://wedding.allwomenstalk.com/9-vera-wang-gowns-from-her-new-white-collection/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Prom Dresses for Any Body Shape ..."
-description: "Create Curves…; Enhance Your Bust…; Perfect for Petites…; Retro…; Classic…"
+title: "7 Gorgeous Prom Dresses for Any Body Shape"
+description: "What do your dream prom dresses look like? Would you choose something timeless and understated?"
 url: "https://fashion.allwomenstalk.com/gorgeous-prom-dresses-for-any-body-shape/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Gorgeous Prom Dresses for Any Body Shape ...
+# 7 Gorgeous Prom Dresses for Any Body Shape
 
 What do your dream prom dresses look like? Would you choose something timeless and understated? A gorgeous vintage number? Something short and playful? From the classic to the glitzy and even bold neon, prom dresses come in almost every style known to man, and choosing one can be tough. How do you find something that makes you look and feel great, flatters you and sums up your personality?! This should help: here’s some of the hottest prom dresses right now, and how to make them suit your figure.
 
@@ -56,18 +56,18 @@ Remember to shop for prom dresses relatively close to the date, and to buy somet
 
 ## Related Posts
 
+- [cute spring midi dresses](https://fashion.allwomenstalk.com/stylish-midi-dresses-for-spring/)
+- [vintage bride dresses](https://wedding.allwomenstalk.com/beautiful-vintage-wedding-dresses/)
+- [feminine floral dress](https://fashion.allwomenstalk.com/feminine-floral-dresses-for-spring/)
+- [2013 prom dress](https://fashion.allwomenstalk.com/prom-dress-styles-for/)
+- [what to wear with tunic dress](https://fashion.allwomenstalk.com/easy-to-wear-tunic-dresses/)
+- [gown pastel color](https://wedding.allwomenstalk.com/beautiful-pastel-wedding-gowns/)
 - [slinky silk dress](https://fashion.allwomenstalk.com/slinky-silk-dresses/)
 - [great gatsby pants for ladies](https://fashion.allwomenstalk.com/great-gatsby-inspired-dresses/)
-- [gown pastel color](https://wedding.allwomenstalk.com/beautiful-pastel-wedding-gowns/)
-- [what to wear with tunic dress](https://fashion.allwomenstalk.com/easy-to-wear-tunic-dresses/)
-- [2013 prom dress](https://fashion.allwomenstalk.com/prom-dress-styles-for/)
 - [festival dresses for girl](https://fashion.allwomenstalk.com/fun-festival-dresses/)
 - [monique lhuillier blush rosette backpacks](https://wedding.allwomenstalk.com/beautiful-blush-wedding-dresses/)
-- [feminine floral dress](https://fashion.allwomenstalk.com/feminine-floral-dresses-for-spring/)
-- [vintage bride dresses](https://wedding.allwomenstalk.com/beautiful-vintage-wedding-dresses/)
-- [cute spring midi dresses](https://fashion.allwomenstalk.com/stylish-midi-dresses-for-spring/)
-- [6 Wedding Dresses for Every Bride's Beautiful Body...](https://wedding.allwomenstalk.com/6-wedding-dresses-for-every-brides-beautiful-body/)
-- [7 Gorgeous Dresses for the Mother of the Bride ...](https://wedding.allwomenstalk.com/7-gorgeous-dresses-for-the-mother-of-the-bride/)
+- [6 Wedding Dresses for Every Bride's Beautiful Body](https://wedding.allwomenstalk.com/6-wedding-dresses-for-every-brides-beautiful-body/)
+- [7 Gorgeous Dresses for the Mother of the Bride](https://wedding.allwomenstalk.com/7-gorgeous-dresses-for-the-mother-of-the-bride/)
 
 ## Site Information
 

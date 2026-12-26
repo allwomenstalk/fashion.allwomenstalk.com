@@ -1,12 +1,12 @@
 ---
-title: "7 New Designer Collaborations to Get Excited about ..."
-description: "Marni for H&M; Mary Katrantzou for Topshop; Jason Wu for Target; Manolo Blahnik for J.Crew; Christian Siriano for Payless Fall 2012"
+title: "7 New Designer Collaborations to Get Excited about"
+description: "Designer collaborations with affordable brands are just one way for us mere mortals to add a slice of designer fashion to our wardrobes."
 url: "https://fashion.allwomenstalk.com/new-designer-collaborations-to-get-excited-about/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 New Designer Collaborations to Get Excited about ...
+# 7 New Designer Collaborations to Get Excited about
 
 **Designer collaborations** with affordable brands are just one way for us mere mortals to add a slice of designer fashion to our wardrobes. This is a movement that has really picked up lately, and what was once thought of as slightly taboo is a huge trend and an extremely profitable industry. A designer collaboration can involve anything from trend-based accessories to whole lines of clothing. Have a look at some new designer collaborations for 2012.
 
@@ -40,22 +40,20 @@ Alberta Ferretti is teaming up with Macy’s to create a collection for the stor
 
 A good **designer collaboration** should reflect and respect the brand’s aesthetic. These designer collaborations are ones that are already on the radar, but I’m sure we’ll hear of many more as the year progresses. What are your thoughts on these designer collaborations?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/21985888)
-
 ## Related Posts
 
-- [7 Things to Love about Fashion Today ...](https://fashion.allwomenstalk.com/things-to-love-about-fashion-today/)
-- [8 Top Luxury Fashion Brands ...](https://fashion.allwomenstalk.com/top-luxury-fashion-brands/)
-- [7 Books to Take Fashion Inspiration from ...](https://fashion.allwomenstalk.com/books-to-take-fashion-inspiration-from/)
-- [7 Fab Trendsetting Television Shows Every Fashioni...](https://fashion.allwomenstalk.com/fab-trendsetting-television-shows-every-fashionista-will-love/)
-- [7 Fashion Week Looks You'll Love ...](https://fashion.allwomenstalk.com/fashion-week-looks-youll-love/)
-- [7 Life Lessons We Learnt from Project Runway ...](https://lifestyle.allwomenstalk.com/life-lessons-we-learnt-from-project-runway/)
-- [7 Celebrities with a Questionable Yet Cool Fashion...](https://fashion.allwomenstalk.com/celebrities-with-a-questionable-yet-cool-fashion-sense/)
-- [7 Surprises from New York Fashion Week ...](https://fashion.allwomenstalk.com/surprises-from-new-york-fashion-week/)
-- [7 of Kate Middleton's Best Looks as the Royal Baby...](https://fashion.allwomenstalk.com/of-kate-middletons-best-looks-as-the-royal-baby-is-on-its-way/)
-- [8 Great Gatsby Inspired Fashions ...](https://fashion.allwomenstalk.com/great-gatsby-inspired-fashions/)
-- [7 Classic Designer Shoes to Invest into ...](https://shoes.allwomenstalk.com/classic-designer-shoes-to-invest-into/)
-- [7 Successful Guest Designer Collaborations for H&M...](https://fashion.allwomenstalk.com/successful-guest-designer-collaborations-for-hm/)
+- [8 Top Luxury Fashion Brands](https://fashion.allwomenstalk.com/top-luxury-fashion-brands/)
+- [8 Great Gatsby Inspired Fashions](https://fashion.allwomenstalk.com/great-gatsby-inspired-fashions/)
+- [7 Surprises from New York Fashion Week](https://fashion.allwomenstalk.com/surprises-from-new-york-fashion-week/)
+- [7 Books to Take Fashion Inspiration from](https://fashion.allwomenstalk.com/books-to-take-fashion-inspiration-from/)
+- [7 Fashion Week Looks You'll Love](https://fashion.allwomenstalk.com/fashion-week-looks-youll-love/)
+- [7 Celebrities with a Questionable Yet Cool Fashion Sense](https://fashion.allwomenstalk.com/celebrities-with-a-questionable-yet-cool-fashion-sense/)
+- [7 Things to Love about Fashion Today](https://fashion.allwomenstalk.com/things-to-love-about-fashion-today/)
+- [7 Life Lessons We Learnt from Project Runway](https://lifestyle.allwomenstalk.com/life-lessons-we-learnt-from-project-runway/)
+- [7 Fab Trendsetting Television Shows Every Fashionista Will Love](https://fashion.allwomenstalk.com/fab-trendsetting-television-shows-every-fashionista-will-love/)
+- [7 of Kate Middleton's Best Looks as the Royal Baby is on Its Way](https://fashion.allwomenstalk.com/of-kate-middletons-best-looks-as-the-royal-baby-is-on-its-way/)
+- [7 Classic Designer Shoes to Invest into](https://shoes.allwomenstalk.com/classic-designer-shoes-to-invest-into/)
+- [7 Successful Guest Designer Collaborations for H&M](https://fashion.allwomenstalk.com/successful-guest-designer-collaborations-for-hm/)
 
 ## Site Information
 

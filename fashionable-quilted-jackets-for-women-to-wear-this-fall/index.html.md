@@ -1,12 +1,12 @@
 ---
-title: "8 Fashionable Quilted Jackets for Women to Wear This Fall ..."
-description: "Quilted Leather Biker Jacket; Quilted Fleece Jacket; Quilted Puffer Jacket; Quilted Fur Collar Jacket; Long Quilted Parka"
+title: "8 Fashionable Quilted Jackets for Women to Wear This Fall"
+description: "Quilted jackets for women are a stylish option this fall."
 url: "https://fashion.allwomenstalk.com/fashionable-quilted-jackets-for-women-to-wear-this-fall/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Fashionable Quilted Jackets for Women to Wear This Fall ...
+# 8 Fashionable Quilted Jackets for Women to Wear This Fall
 
 Quilted jackets for women are a stylish option this fall. From leather jackets to more traditional trench coats, quilted details are taking centre stage this season. A quilted jacket can look like anything from on-trend to timeless, depending on the design and how you style it. Check out a few stylish women’s quilted jackets, below.
 
@@ -54,26 +54,26 @@ Bomber jackets are another popular style right now. They easily play into this s
 
 ## 8. Quilted Metallic Jacket
 
-_ Go all out glam in a metallic quilted jacket this season. A metallic jacket is great for sprucing up an evening outfit. You don’t have to spend a lot of money to pull off this trend either, with this particular jacket clocking in at $22.50 from Forever 21. Remember to keep the rest of your outfit fairly minimal to really let the jacket shine.
+![Quilted Metallic Jacket](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/fashion/2012/11/8_quilted-metallic-jacket_328x400.jpg)
+
+Go all out glam in a metallic quilted jacket this season. A metallic jacket is great for sprucing up an evening outfit. You don’t have to spend a lot of money to pull off this trend either, with this particular jacket clocking in at $22.50 from Forever 21. Remember to keep the rest of your outfit fairly minimal to really let the jacket shine.
 
 It could be an all over quilted look, or maybe quilted patches at the shoulders. What we do know is that quilted jackets for women are a fashionable choice for fall. What do you think of these women’s quilted jackets? How would you style them this fall?
 
-Top Image Source: thebestfashionblog.com_
-
 ## Related Posts
 
+- [winter instagram poses](https://fashion.allwomenstalk.com/winter-white-fashions-to-wear-this-season/)
+- [glam coat](https://fashion.allwomenstalk.com/glam-coats-to-get-a-hold-of/)
+- [hats to keep warm](https://fashion.allwomenstalk.com/warm-but-cute-winter-hats/)
+- [wow red winter clothes](https://fashion.allwomenstalk.com/red-winter-clothes-perfect-for-the-holidays/)
+- [embellished coat](https://fashion.allwomenstalk.com/festive-embellished-jackets/)
+- [winter cape coat with hood](https://fashion.allwomenstalk.com/ideas-for-what-to-wear-with-winter-cape-coat/)
+- [winter street style](https://fashion.allwomenstalk.com/inspiring-winter-street-style-looks/)
+- [rainy day festival outfit](https://fashion.allwomenstalk.com/rainy-day-accessories-to-brighten-your-mood/)
 - [accessories](https://fashion.allwomenstalk.com/wonderful-winter-white-accessories/)
 - [modcloth scarf](https://fashion.allwomenstalk.com/adorable-winter-scarves/)
-- [winter street style](https://fashion.allwomenstalk.com/inspiring-winter-street-style-looks/)
-- [hats to keep warm](https://fashion.allwomenstalk.com/warm-but-cute-winter-hats/)
-- [rainy day festival outfit](https://fashion.allwomenstalk.com/rainy-day-accessories-to-brighten-your-mood/)
-- [winter cape coat with hood](https://fashion.allwomenstalk.com/ideas-for-what-to-wear-with-winter-cape-coat/)
-- [winter instagram poses](https://fashion.allwomenstalk.com/winter-white-fashions-to-wear-this-season/)
-- [embellished coat](https://fashion.allwomenstalk.com/festive-embellished-jackets/)
-- [wow red winter clothes](https://fashion.allwomenstalk.com/red-winter-clothes-perfect-for-the-holidays/)
-- [glam coat](https://fashion.allwomenstalk.com/glam-coats-to-get-a-hold-of/)
-- [8 Statement Winter Coats for Fabulous Women ...](https://fashion.allwomenstalk.com/statement-winter-coats-for-fabulous-women/)
-- [10 Fashionable Finds for Winter ...](https://allwomenstalk.com/10-fashionable-finds-for-winter/)
+- [8 Statement Winter Coats for Fabulous Women](https://fashion.allwomenstalk.com/statement-winter-coats-for-fabulous-women/)
+- [10 Fashionable Finds for Winter](https://allwomenstalk.com/10-fashionable-finds-for-winter/)
 
 ## Site Information
 

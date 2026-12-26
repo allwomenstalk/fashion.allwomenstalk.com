@@ -1,12 +1,12 @@
 ---
-title: "35 Fabulous Quotes from Fashion Icons ..."
-description: "The Difference between Fashion and Style; The Perfect Little Black Dress; Fashion is Everywhere; Anything is Possible with the Right Shoes"
+title: "35 Fabulous Quotes from Fashion Icons"
+description: "Because sometimes you just need a bunch of fabulous quotes from a bunch of fabulous people!"
 url: "https://fashion.allwomenstalk.com/fabulous-quotes-from-fashion-icons/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2015-03-21"
 ---
 
-# 35 Fabulous Quotes from Fashion Icons ...
+# 35 Fabulous Quotes from Fashion Icons
 
 Because sometimes you just need a bunch of fabulous quotes from a bunch of fabulous people!
 
@@ -153,17 +153,17 @@ Because sometimes you just need a bunch of fabulous quotes from a bunch of fabul
 ## Related Posts
 
 - [fashion classy audrey hepburn](https://fashion.allwomenstalk.com/audrey-hepburns-greatest-looks-to-give-you-some-fashion-inspiration/)
-- [shoes for college girls](https://fashion.allwomenstalk.com/college-girls-show-their-fashion-class/)
-- [audrey hepburn styles](https://fashion.allwomenstalk.com/look-like-a-lady-styles-to-steal-from-the-flawless-audrey-hepburn/)
 - [takingittall](https://lifestyle.allwomenstalk.com/the-eggstraordinary-millinery-creations-of-the-new-york-easter-parade/)
-- [fashion models with tattoos](https://fashion.allwomenstalk.com/inked-and-fabulous-models-and-their-tattoos/)
-- [mens rugged style](https://fashion.allwomenstalk.com/sexy-and-stylish-mens-street-style-snaps/)
 - [old cool photos](https://fashion.allwomenstalk.com/old-school-is-cool-check-out-these-amazing-vintage-fashion-photos/)
-- [rain street style](https://fashion.allwomenstalk.com/its-pouring-style-rainy-day-street-style-photos/)
+- [mens rugged style](https://fashion.allwomenstalk.com/sexy-and-stylish-mens-street-style-snaps/)
+- [fashion models with tattoos](https://fashion.allwomenstalk.com/inked-and-fabulous-models-and-their-tattoos/)
+- [shoes for college girls](https://fashion.allwomenstalk.com/college-girls-show-their-fashion-class/)
 - [olivia palermo summer style](https://celebs.allwomenstalk.com/times-we-wanted-to-copy-olivia-palermos-street-style/)
+- [rain street style](https://fashion.allwomenstalk.com/its-pouring-style-rainy-day-street-style-photos/)
 - [grey haired male model](https://fashion.allwomenstalk.com/wait-till-you-see-these-hot-male-models/)
-- [15 Style Inspirations: Straight from the Runway, R...](https://fashion.allwomenstalk.com/style-inspirations-straight-from-the-runway-red-carpet-tv-and-lookbooks/)
-- [10 Highly Influential and Most Famous Fashion Desi...](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
+- [audrey hepburn styles](https://fashion.allwomenstalk.com/look-like-a-lady-styles-to-steal-from-the-flawless-audrey-hepburn/)
+- [15 Style Inspirations: Straight from the Runway, Red Carpet, TV, and Lookbooks](https://fashion.allwomenstalk.com/style-inspirations-straight-from-the-runway-red-carpet-tv-and-lookbooks/)
+- [10 Highly Influential and Most Famous Fashion Designers](https://fashion.allwomenstalk.com/highly-influential-and-most-famous-fashion-designers/)
 
 ## Site Information
 

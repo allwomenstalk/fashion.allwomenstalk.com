@@ -1,12 +1,12 @@
 ---
-title: "5 Menswear Trends for Fall from StylePilot.com ..."
-description: "Double Breasted Suits and Jackets...; Rich Tones of Orange, Red, Mustard and Blue...; Oversized Coats...; Plaid Jackets, Shirts and Trousers...; Brogues..."
+title: "5 Menswear Trends for Fall from StylePilot.com"
+description: "\"Is this what you're wearing?\" or \"No, not this shirt again!.\""
 url: "https://fashion.allwomenstalk.com/menswear-trends-for-fall-from-stylepilot-com/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 5 Menswear Trends for Fall from StylePilot.com ...
+# 5 Menswear Trends for Fall from StylePilot.com
 
 "Is this what you're wearing?" or "No, not this shirt again!." What woman has never had this dialogue with **men** in her life? Women's struggle to get men to dress better is universal. Unlike you, they won't get excited about picking out a new outfit, trying a new **trend** or figuring out what suits their physique. However, help is at hand from [Style Pilot](https://stylepilot.com/).
 Get your guy on trend with Stylepilot.com...
@@ -51,18 +51,18 @@ Special thanks to Robert at [Style Pilot](https://stylepilot.com/)for this great
 
 ## Related Posts
 
-- [7 Latest Fashion Trends to Try out ...](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
-- [Top 7 Winter 2011 Fashion Essentials ...](https://fashion.allwomenstalk.com/top-winter-fashion-essentials/)
-- [2007 fashion trends](https://allwomenstalk.com/top-trends/)
-- [9 Fashion Trends That Only Women ‘Get' ...](https://fashion.allwomenstalk.com/fashion-trends-that-only-women-get/)
-- [8 Fashion Colors for Fall 2011 ...](https://fashion.allwomenstalk.com/fashion-colors-for-fall/)
-- [trends 2012](https://fashion.allwomenstalk.com/of-the-biggest-fashion-trends-of/)
-- [17 Top Spring-Summer Fashion Trends for 2012 ...](https://fashion.allwomenstalk.com/top-spring-summer-fashion-trends-for/)
-- [13 Fashion Resolutions for the New Year ...](https://fashion.allwomenstalk.com/fashion-resolutions-for-the-new-year/)
-- [site:allwomenstalk.com](https://allwomenstalk.com/top-fashion-must-haves-of/)
+- [7 Latest Fashion Trends to Try out](https://fashion.allwomenstalk.com/latest-fashion-trends-to-try-out/)
+- [Top 7 Winter 2011 Fashion Essentials](https://fashion.allwomenstalk.com/top-winter-fashion-essentials/)
+- [8 Fashion Colors for Fall 2011](https://fashion.allwomenstalk.com/fashion-colors-for-fall/)
+- [13 Fashion Resolutions for the New Year](https://fashion.allwomenstalk.com/fashion-resolutions-for-the-new-year/)
+- [9 Fashion Trends That Only Women ‘Get'](https://fashion.allwomenstalk.com/fashion-trends-that-only-women-get/)
+- [17 Top Spring-Summer Fashion Trends for 2012](https://fashion.allwomenstalk.com/top-spring-summer-fashion-trends-for/)
 - [fashion trends for 2011](https://fashion.allwomenstalk.com/fashion-trends-for-winter/)
-- [7 Hot Fall Fashion Trend for Fall 2011 ...](https://fashion.allwomenstalk.com/hot-fall-fashion-trend-for-fall/)
-- [10 Fashion Trends for the Fall 2011 ...](https://fashion.allwomenstalk.com/fashion-trends-for-the-fall/)
+- [trends 2012](https://fashion.allwomenstalk.com/of-the-biggest-fashion-trends-of/)
+- [site:allwomenstalk.com](https://allwomenstalk.com/top-fashion-must-haves-of/)
+- [2007 fashion trends](https://allwomenstalk.com/top-trends/)
+- [7 Hot Fall Fashion Trend for Fall 2011](https://fashion.allwomenstalk.com/hot-fall-fashion-trend-for-fall/)
+- [10 Fashion Trends for the Fall 2011](https://fashion.allwomenstalk.com/fashion-trends-for-the-fall/)
 
 ## Site Information
 

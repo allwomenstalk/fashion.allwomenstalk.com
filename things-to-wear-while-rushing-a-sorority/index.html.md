@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Wear While Rushing a Sorority ..."
-description: "Vince Camuto ‘Evora’ Sandal; ‘Calhoun’ Cotton Lace Fit & Flare Dress; Jack Rogers Thong Sandal; MARC by MARC JACOBS ‘Classic Q – Karlie’ Crossbody Flap Bag"
+title: "7 Things to Wear While Rushing a Sorority"
+description: "Are you planning on rushing a sorority and worried about what things to wear while rushing? No worries!"
 url: "https://fashion.allwomenstalk.com/things-to-wear-while-rushing-a-sorority/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Things to Wear While Rushing a Sorority ...
+# 7 Things to Wear While Rushing a Sorority
 
 Are you planning on rushing a sorority and worried about what things to wear while rushing? No worries! I went through the same situation, and honestly, the key is to wear something that you are comfortable and confident in. However, I advise against super casual outfits, like jeans and a t-shirt. Think of sorority recruitment as speed dating: you only meet sisters from each sorority for a certain amount of time. You want to make the best first impression, and a lot of that is appearance. Plus, recruitment counselors usually tell you what to wear, so don’t be too worried! If I were to rush again, here are some things to wear while rushing:
 
@@ -56,18 +56,18 @@ Sorority sisters put so much effort into dressing nicely for rush, so you should
 
 ## Related Posts
 
-- [fruit print shorts](https://fashion.allwomenstalk.com/fruit-inspired-fashions-youll-want-to-serve-up-with-your-outfits/)
-- [reason not to worry](https://fashion.allwomenstalk.com/reasons-not-to-worry-about-fashion/)
-- [camo day outfit ideas](https://streetstyle.allwomenstalk.com/awesome-street-style-camo-outfits-to-recreate/)
-- [teenage wardrobe](https://fashion.allwomenstalk.com/clothing-items-every-teen-should-have-in-her-closet/)
-- [pregnancy clothes must haves](https://fashion.allwomenstalk.com/must-have-basic-clothing-pieces-for-pregnant-women/)
-- [appliqud](https://fashion.allwomenstalk.com/stylish-appliqued-clothes-to-wear-with-your-everyday-outfits/)
-- [gorgeous tops](https://fashion.allwomenstalk.com/gorgeous-tops-for-spring-that-anyone-will-love/)
 - [sweater over button up](https://streetstyle.allwomenstalk.com/street-style-ways-to-wear-a-collared-shirt-this-spring/)
-- [free people accessories](https://fashion.allwomenstalk.com/free-people-fashions-and-accessories-for-spring/)
+- [gorgeous tops](https://fashion.allwomenstalk.com/gorgeous-tops-for-spring-that-anyone-will-love/)
+- [appliqud](https://fashion.allwomenstalk.com/stylish-appliqued-clothes-to-wear-with-your-everyday-outfits/)
 - [why does zooey deschanel always wear dresses](https://fashion.allwomenstalk.com/articles-of-clothing-that-are-inspired-by-zooey-deschanel/)
-- [7 Tips on Dressing up for a Holiday Party ...](https://fashion.allwomenstalk.com/tips-on-dressing-up-for-a-holiday-party/)
-- [7 Ways to Wear Frills ...](https://allwomenstalk.com/7-ways-to-wear-frills/)
+- [free people accessories](https://fashion.allwomenstalk.com/free-people-fashions-and-accessories-for-spring/)
+- [camo day outfit ideas](https://streetstyle.allwomenstalk.com/awesome-street-style-camo-outfits-to-recreate/)
+- [reason not to worry](https://fashion.allwomenstalk.com/reasons-not-to-worry-about-fashion/)
+- [fruit print shorts](https://fashion.allwomenstalk.com/fruit-inspired-fashions-youll-want-to-serve-up-with-your-outfits/)
+- [pregnancy clothes must haves](https://fashion.allwomenstalk.com/must-have-basic-clothing-pieces-for-pregnant-women/)
+- [teenage wardrobe](https://fashion.allwomenstalk.com/clothing-items-every-teen-should-have-in-her-closet/)
+- [7 Tips on Dressing up for a Holiday Party](https://fashion.allwomenstalk.com/tips-on-dressing-up-for-a-holiday-party/)
+- [7 Ways to Wear Frills](https://allwomenstalk.com/7-ways-to-wear-frills/)
 
 ## Site Information
 

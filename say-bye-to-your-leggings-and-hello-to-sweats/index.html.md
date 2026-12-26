@@ -1,12 +1,12 @@
 ---
-title: "Say Bye to Your Leggings and Hello to Sweats ..."
-description: "#1; #2; #3; #4; #5"
+title: "Say Bye to Your Leggings and Hello to Sweats"
+description: "Move over sweats. Street style is shifting and the next biggest legging trend is here."
 url: "https://fashion.allwomenstalk.com/say-bye-to-your-leggings-and-hello-to-sweats/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# Say Bye to Your Leggings and Hello to Sweats ...
+# Say Bye to Your Leggings and Hello to Sweats
 
 Move over sweats. Street style is shifting and the next biggest legging trend is here. Athleisure expert and Bandier founder, Jennifer Bandier recently said “The next big trend in leggings is actually sweats. We’re seeing customers swap leggings for sweats, especially for dance classes." In other words, think slim-fitting sweats and opt for a laid-back legging look. We've found the hottest styles on the market for you. So what are you waiting for?! See what's next in the world of athleisure.
 
@@ -153,18 +153,18 @@ $60.00 at [shop.nordstrom.com](http://shop.nordstrom.com?ref=allwomenstalk.com)
 
 ## Related Posts
 
-- [The Slogan Tee is Your Absolute Style Necessity Ri...](https://fashion.allwomenstalk.com/the-slogan-tee-is-your-absolute-style-necessity-right-now/)
-- [A Grown up Girl's Guide to Building a Work Wardrob...](https://fashion.allwomenstalk.com/a-grown-up-girls-guide-to-building-a-work-wardrobe/)
-- [14 Clothing Items That'll Have You Add More Pink t...](https://fashion.allwomenstalk.com/clothing-items-thatll-have-you-add-more-pink-to-your-wardrobe/)
-- [Fashion Subscription Boxes Stylish Girls Will Love...](https://fashion.allwomenstalk.com/fashion-subscription-boxes-stylish-girls-will-love/)
-- [21 Hottest H&M Styles on Sale for Girls Who Really...](https://fashion.allwomenstalk.com/hottest-hm-styles-on-sale-for-girls-who-really-love-fashion/)
-- [12 Outfit Ideas to Copy from Instagram This Week ....](https://fashion.allwomenstalk.com/outfit-ideas-to-copy-from-instagram-this-week/)
-- [17 Spring Fashion Necessities You'll Find Right on...](https://fashion.allwomenstalk.com/spring-fashion-necessities-youll-find-right-on-net-a-porter/)
-- [The 7 Best Jeans for Your Wardrobe in 2017 ...](https://fashion.allwomenstalk.com/the-best-jeans-for-your-wardrobe-in/)
-- [16 Trendiest Denim Pieces That Will Kill It on You...](https://fashion.allwomenstalk.com/trendiest-denim-pieces-that-will-kill-it-on-your-ig/)
-- [The Best Style Must-Haves under $100 for Trendy Gi...](https://fashion.allwomenstalk.com/the-best-style-must-haves-under-100-for-trendy-girls-on-a-budget/)
-- [Just Say No to Short Sleeve Jackets ...](https://allwomenstalk.com/just-say-no-to-short-sleeve-jackets/)
-- [Dear Fashion Kitty: the Skinny on Leggings ...](https://allwomenstalk.com/dear-fashion-kitty-the-skinny-on-leggings/)
+- [16 Trendiest Denim Pieces That Will Kill It on Your IG](https://fashion.allwomenstalk.com/trendiest-denim-pieces-that-will-kill-it-on-your-ig/)
+- [12 Outfit Ideas to Copy from Instagram This Week](https://fashion.allwomenstalk.com/outfit-ideas-to-copy-from-instagram-this-week/)
+- [21 Hottest H&M Styles on Sale for Girls Who Really Love Fashion](https://fashion.allwomenstalk.com/hottest-hm-styles-on-sale-for-girls-who-really-love-fashion/)
+- [14 Clothing Items That'll Have You Add More Pink to Your Wardrobe](https://fashion.allwomenstalk.com/clothing-items-thatll-have-you-add-more-pink-to-your-wardrobe/)
+- [A Grown up Girl's Guide to Building a Work Wardrobe](https://fashion.allwomenstalk.com/a-grown-up-girls-guide-to-building-a-work-wardrobe/)
+- [Fashion Subscription Boxes Stylish Girls Will Love](https://fashion.allwomenstalk.com/fashion-subscription-boxes-stylish-girls-will-love/)
+- [The Best Style Must-Haves under $100 for Trendy Girls on a Budget](https://fashion.allwomenstalk.com/the-best-style-must-haves-under-100-for-trendy-girls-on-a-budget/)
+- [The Slogan Tee is Your Absolute Style Necessity Right Now ⏱](https://fashion.allwomenstalk.com/the-slogan-tee-is-your-absolute-style-necessity-right-now/)
+- [The 7 Best Jeans for Your Wardrobe in 2017](https://fashion.allwomenstalk.com/the-best-jeans-for-your-wardrobe-in/)
+- [17 Spring Fashion Necessities You'll Find Right on Net-a-Porter](https://fashion.allwomenstalk.com/spring-fashion-necessities-youll-find-right-on-net-a-porter/)
+- [Just Say No to Short Sleeve Jackets](https://allwomenstalk.com/just-say-no-to-short-sleeve-jackets/)
+- [Dear Fashion Kitty: the Skinny on Leggings](https://allwomenstalk.com/dear-fashion-kitty-the-skinny-on-leggings/)
 
 ## Site Information
 

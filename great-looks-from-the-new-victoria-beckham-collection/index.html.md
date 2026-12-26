@@ -1,12 +1,12 @@
 ---
-title: "7 Great Looks from the New Victoria Beckham Collection ..."
-description: "Space Style; Classic White; Polka Prints; Sequins; The Tux"
+title: "7 Great Looks from the New Victoria Beckham Collection"
+description: "Have you seen the new Victoria Beckham collection? She’s just released her Autumn/Winter 2013 clothing online, and I’ve been totally blown away."
 url: "https://fashion.allwomenstalk.com/great-looks-from-the-new-victoria-beckham-collection/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Great Looks from the New Victoria Beckham Collection ...
+# 7 Great Looks from the New Victoria Beckham Collection
 
 Have you seen the new Victoria Beckham collection? She’s just released her Autumn/Winter 2013 clothing online, and I’ve been totally blown away. It seems VB is still embracing the androgynous style that she’s been rocking for the past few months, and her new collection features plenty of sharp tailoring and simple shapes, too. Here are my first thoughts on the new Victoria Beckham collection…
 
@@ -56,18 +56,18 @@ While the prices in the Victoria Beckham collection might be a little out of rea
 
 ## Related Posts
 
-- [7 Celebrities with Successful Clothing Lines That ...](https://fashion.allwomenstalk.com/celebrities-with-successful-clothing-lines-that-every-fashionista-will-love/)
+- [7 Celebrities with Successful Clothing Lines That Every Fashionista Will Love](https://fashion.allwomenstalk.com/celebrities-with-successful-clothing-lines-that-every-fashionista-will-love/)
 - [fashionable celebrities](https://fashion.allwomenstalk.com/most-fashionable-celebrities-with-style-wed-steal/)
-- [9 Spring Fashion Collections We Absolutely Love .....](https://fashion.allwomenstalk.com/spring-fashion-collections-we-absolutely-love/)
 - [most iconic fashion designers](https://fashion.allwomenstalk.com/iconic-fashion-designers-who-made-style-what-it-is-today/)
-- [riche le stylo eye hollywood icon](https://celebs.allwomenstalk.com/best-celebrity-designers-who-will-blow-your-mind/)
+- [7 Things Tommy Ton Taught Us about Street Style](https://streetstyle.allwomenstalk.com/things-tommy-ton-taught-us-about-street-style/)
 - [cecilia cassini clothing line](https://fashion.allwomenstalk.com/fabulous-young-designers-who-rock/)
-- [7 Amazing Street Style Looks from LFW ...](https://streetstyle.allwomenstalk.com/amazing-street-style-looks-from-lfw/)
+- [riche le stylo eye hollywood icon](https://celebs.allwomenstalk.com/best-celebrity-designers-who-will-blow-your-mind/)
 - [paris riche stylo icon](https://celebs.allwomenstalk.com/fashion-icons-and-where-you-should-shop-to-look-like-them/)
-- [7 Things Tommy Ton Taught Us about Street Style .....](https://streetstyle.allwomenstalk.com/things-tommy-ton-taught-us-about-street-style/)
+- [7 Amazing Street Style Looks from LFW](https://streetstyle.allwomenstalk.com/amazing-street-style-looks-from-lfw/)
 - [celebrities at fashion week](https://celebs.allwomenstalk.com/celebrities-at-fashion-week-who-looked-amazing/)
-- [7 Adorable Clothes from Little Marc Jacobs ...](https://parenting.allwomenstalk.com/7-adorable-clothes-from-little-marc-jacobs/)
-- [7 New Maxi Dresses I Love ...](https://fashion.allwomenstalk.com/new-maxi-dresses-i-love/)
+- [9 Spring Fashion Collections We Absolutely Love](https://fashion.allwomenstalk.com/spring-fashion-collections-we-absolutely-love/)
+- [7 Adorable Clothes from Little Marc Jacobs](https://parenting.allwomenstalk.com/7-adorable-clothes-from-little-marc-jacobs/)
+- [7 New Maxi Dresses I Love](https://fashion.allwomenstalk.com/new-maxi-dresses-i-love/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Most Fashionable First Ladies ..."
-description: "Jackie Kennedy-Onassis; Michelle Obama; Martha Washington; Eleanor Roosevelt; Dolley Madison"
+title: "7 Most Fashionable First Ladies"
+description: "Throughout history, people all over the world have closely scrutinized the First Ladies of the United States."
 url: "https://fashion.allwomenstalk.com/7-most-fashionable-first-ladies/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 7 Most Fashionable First Ladies ...
+# 7 Most Fashionable First Ladies
 
 Throughout history, people all over the world have closely scrutinized the First Ladies of the United States. Their husbands represent some of the most powerful men in history, and as their wives, people looked to them to epitomize grace, beauty, and style. Some have done so better than others, some have become icons even during their own times. Here's my opinion about the 7 most fashionable First Ladies in the United States.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [The U.S. Army](https://www.flickr.com/photos/soldiersmediacen
 
 ## Related Posts
 
-- [Designers Want Models Ugly](https://allwomenstalk.com/designers-want-models-ugly-kiss-me-stace/)
+- [Fall 2007 Fashion Week Countdown](https://allwomenstalk.com/fall-fashion-week-countdown/)
 - [fashion 2007](https://allwomenstalk.com/spring-fashion-it-list-they-say/)
+- [Designers Want Models Ugly](https://allwomenstalk.com/designers-want-models-ugly-kiss-me-stace/)
 - [Silk Dresses: See by Chloe Vs River Island](https://allwomenstalk.com/silk-dresses-see-by-chloe-vs-river-island/)
-- [Designers Want Models Ugly](https://allwomenstalk.com/designers-want-models-ugly/)
-- [Fall 2007 Fashion Week Countdown ...](https://allwomenstalk.com/fall-fashion-week-countdown/)
 - [trend setter fashion](https://fashion.allwomenstalk.com/victoria-beckham-trend-setter/)
-- [Mom Stakes Her Claim in the Fashion Industry ...](https://allwomenstalk.com/mom-stakes-her-claim-in-the-fashion-industry/)
-- [7 Fashionable Holiday Frocks ...](https://fashion.allwomenstalk.com/fashionable-holiday-frocks/)
-- [7 Successful Celebrity Fashion Lines ...](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
-- [6 Best Dressed Celebrities ...](https://allwomenstalk.com/6-best-dressed-celebrities/)
-- [7 Best Fashion Blogs ...](https://allwomenstalk.com/7-best-fashion-blogs/)
-- [7 Great Fashion Blogs ...](https://allwomenstalk.com/7-great-fashion-blogs/)
+- [Mom Stakes Her Claim in the Fashion Industry](https://allwomenstalk.com/mom-stakes-her-claim-in-the-fashion-industry/)
+- [Designers Want Models Ugly](https://allwomenstalk.com/designers-want-models-ugly/)
+- [7 Fashionable Holiday Frocks](https://fashion.allwomenstalk.com/fashionable-holiday-frocks/)
+- [7 Successful Celebrity Fashion Lines](https://fashion.allwomenstalk.com/successful-celebrity-fashion-lines/)
+- [6 Best Dressed Celebrities](https://allwomenstalk.com/6-best-dressed-celebrities/)
+- [7 Best Fashion Blogs](https://allwomenstalk.com/7-best-fashion-blogs/)
+- [7 Great Fashion Blogs](https://allwomenstalk.com/7-great-fashion-blogs/)
 
 ## Site Information
 

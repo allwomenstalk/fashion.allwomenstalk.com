@@ -1,12 +1,12 @@
 ---
-title: "8 Trends from the AW13 Shows ..."
-description: "Capes; Pyjamas; Punk; Fur; Colour"
+title: "8 Trends from the AW13 Shows"
+description: "I’m not sure how time has gone by so quickly, but it was that time of the year again already last month, as the world’s fashion houses showed us what the…"
 url: "https://fashion.allwomenstalk.com/trends-from-the-aw13-shows/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Trends from the AW13 Shows ...
+# 8 Trends from the AW13 Shows
 
 I’m not sure how time has gone by so quickly, but it was that time of the year again already last month, as the world’s [fashion houses](https://fashion.allwomenstalk.com/top-fashion-houses-and-how-to-tell-them-apart/) showed us what the trends from AW13 are going to be. It always seems absurd to me that we should be thinking about what we’re going to be wearing next winter, whilst the first tentative rays of sunshine haven’t even peeked out from behind the clouds yet – but that’s the way it works. So, if you like to be ahead of the curve – really far ahead – here are eight trends from AW13 that will be all the rage…in about eight months from now.
 
@@ -46,18 +46,18 @@ You may not have started thinking about summer yet – let alone next winter –
 
 ## Related Posts
 
-- [8 Hottest Summer Streetstyle Trends ...](https://streetstyle.allwomenstalk.com/hottest-summer-streetstyle-trends/)
-- [8 Best Streetstyle Accessories for Spring ...](https://streetstyle.allwomenstalk.com/best-streetstyle-accessories-for-spring/)
-- [7 Easy to Pull off Autumn Trends You'll Definitely...](https://fashion.allwomenstalk.com/easy-to-pull-off-autumn-trends-youll-definitely-love/)
+- [13 Trends to Stop Wearing Now](https://fashion.allwomenstalk.com/trends-to-stop-wearing-now/)
+- [8 Best Streetstyle Accessories for Spring](https://streetstyle.allwomenstalk.com/best-streetstyle-accessories-for-spring/)
+- [8 Hottest Summer Streetstyle Trends](https://streetstyle.allwomenstalk.com/hottest-summer-streetstyle-trends/)
+- [7 Trends I Find a Bit over the Top](https://fashion.allwomenstalk.com/trends-i-find-a-bit-over-the-top/)
+- [11 Fabulous Trends from the 90's That Won't Fade](https://fashion.allwomenstalk.com/fabulous-trends-from-the-90s-that-wont-fade/)
+- [7 Most Surprising Fashion Trends You Probably Didn't Know about](https://fashion.allwomenstalk.com/most-surprising-fashion-trends-you-probably-didnt-know-about/)
+- [7 Lovely Summer Trends That Transition into Fall](https://fashion.allwomenstalk.com/lovely-summer-trends-that-transition-into-fall/)
+- [7 Fall/Winter Fashion Prints to Take Interest in](https://fashion.allwomenstalk.com/fallwinter-fashion-prints-to-take-interest-in/)
 - [2013 fall outfits](https://fashion.allwomenstalk.com/chic-fall-fashion-trends-of-to-add-to-your-wardrobe/)
-- [7 Fall/Winter Fashion Prints to Take Interest in ....](https://fashion.allwomenstalk.com/fallwinter-fashion-prints-to-take-interest-in/)
-- [11 Fabulous Trends from the 90's That Won't Fade ....](https://fashion.allwomenstalk.com/fabulous-trends-from-the-90s-that-wont-fade/)
-- [7 Most Surprising Fashion Trends You Probably Didn...](https://fashion.allwomenstalk.com/most-surprising-fashion-trends-you-probably-didnt-know-about/)
-- [7 Lovely Summer Trends That Transition into Fall ....](https://fashion.allwomenstalk.com/lovely-summer-trends-that-transition-into-fall/)
-- [13 Trends to Stop Wearing Now ...](https://fashion.allwomenstalk.com/trends-to-stop-wearing-now/)
-- [7 Trends I Find a Bit over the Top ...](https://fashion.allwomenstalk.com/trends-i-find-a-bit-over-the-top/)
-- [10 of the Biggest Fashion Trends of 2012 ...](https://fashion.allwomenstalk.com/of-the-biggest-fashion-trends-of/)
-- [20 Glamour Marchesa Dresses from NY Fashion Week ....](https://allwomenstalk.com/glamour-fairy-princess-style-marchesa-dresses-from-ny-fashion-week/)
+- [7 Easy to Pull off Autumn Trends You'll Definitely Love](https://fashion.allwomenstalk.com/easy-to-pull-off-autumn-trends-youll-definitely-love/)
+- [10 of the Biggest Fashion Trends of 2012](https://fashion.allwomenstalk.com/of-the-biggest-fashion-trends-of/)
+- [20 Glamour Marchesa Dresses from NY Fashion Week](https://allwomenstalk.com/glamour-fairy-princess-style-marchesa-dresses-from-ny-fashion-week/)
 
 ## Site Information
 

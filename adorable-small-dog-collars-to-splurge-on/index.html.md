@@ -1,12 +1,12 @@
 ---
-title: "8 Adorable Small Dog Collars to Splurge on ..."
-description: "Pink Rhinestones; Plaid & Silver; Leopard Print Small Dog Collars; Fifth Avenue Small Dog Collar; Hippy Puppy"
+title: "8 Adorable Small Dog Collars to Splurge on"
+description: "Small dog collars are wicked (I live in Boston, everything is wicked!) popular nowadays because who doesn't want to glam up their pooch?"
 url: "https://fashion.allwomenstalk.com/adorable-small-dog-collars-to-splurge-on/"
 category: "fashion"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 8 Adorable Small Dog Collars to Splurge on ...
+# 8 Adorable Small Dog Collars to Splurge on
 
 Small dog collars are wicked (I live in Boston, everything is wicked!) popular nowadays because who doesn't want to glam up their pooch? I actually have a miniature dachshund and while he is a boy, I still make sure that he is decked out in the finest rhinestones I can find! My little puppy is actually what inspired this post on small dog collars! So in dedication to my pup, let's move onto 8 Adorable Small Dog Collars that are worth a little extra cash!
 
@@ -70,18 +70,18 @@ While we might not all be as rich as Paris Hilton and be able to deck our dogs o
 
 ## Related Posts
 
-- [cats for girls](https://allwomenstalk.com/10-reasons-why-cats-are-a-girls-best-friend/)
-- [christmas photo with pets](https://allwomenstalk.com/pictures-of-the-cutest-christmas-pets/)
+- [Urgent News: Domestic Dogs Becoming 'Faux' Fur?](https://allwomenstalk.com/urgent-news-domestic-dogs-becoming-faux-fur/)
+- [pets with disabilities](https://allwomenstalk.com/pets-with-disabilities-rescue/)
+- [goldenbleu handbags](https://allwomenstalk.com/my-lovely-goldenbleu-humps/)
 - [cutest youtube videos](https://allwomenstalk.com/10-cutest-animal-videos-on-youtube/)
-- [cutest pet pictures](https://allwomenstalk.com/make-your-day-cutest-pets-ever/)
+- [christmas photo with pets](https://allwomenstalk.com/pictures-of-the-cutest-christmas-pets/)
 - [wild animal portraits](https://allwomenstalk.com/10-amazing-portraits-of-wild-animals/)
 - [shaved cat photos](https://allwomenstalk.com/shaved-pussies/)
-- [goldenbleu handbags](https://allwomenstalk.com/my-lovely-goldenbleu-humps/)
-- [pets with disabilities](https://allwomenstalk.com/pets-with-disabilities-rescue/)
-- [Urgent News: Domestic Dogs Becoming 'Faux' Fur?](https://allwomenstalk.com/urgent-news-domestic-dogs-becoming-faux-fur/)
 - [show me a picture of cute dogs](https://allwomenstalk.com/30-pictures-of-the-cutest-dogs-ever/)
-- [8 Adorable Weekend Bags ...](https://bags.allwomenstalk.com/adorable-weekend-bags/)
-- [8 Adorable Cat Breeds ...](https://lifestyle.allwomenstalk.com/adorable-cat-breeds/)
+- [cutest pet pictures](https://allwomenstalk.com/make-your-day-cutest-pets-ever/)
+- [cats for girls](https://allwomenstalk.com/10-reasons-why-cats-are-a-girls-best-friend/)
+- [8 Adorable Weekend Bags](https://bags.allwomenstalk.com/adorable-weekend-bags/)
+- [8 Adorable Cat Breeds](https://lifestyle.allwomenstalk.com/adorable-cat-breeds/)
 
 ## Site Information
 
