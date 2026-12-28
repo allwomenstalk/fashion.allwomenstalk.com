@@ -3,7 +3,7 @@ title: "How Your Workout Clothes Are Ruining Your Workout"
 description: "You don't want your workout clothes to sabotage your workout."
 url: "https://fashion.allwomenstalk.com/how-your-workout-clothes-are-ruining-your-workout/"
 category: "fashion"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # How Your Workout Clothes Are Ruining Your Workout
@@ -36,7 +36,8 @@ You don't need to look perfect at the gym. Your makeup will end up getting messe
 
 ## 5. BAGGY SWEATPANTS
 
-[https://media.giphy.com/media/6kyZGZ7UEsnjG/giphy.gif](https://media.giphy.com/media/6kyZGZ7UEsnjG/giphy.gif)
+![BAGGY SWEATPANTS](https://media.giphy.com/media/6kyZGZ7UEsnjG/giphy.gif)
+
 If your sweatpants are too baggy, they could get caught in the gym equipment. If that happens, then you could end up injured. That's why you should sick to wearing pants that fit.
 
 ## 6. JEWELRY
