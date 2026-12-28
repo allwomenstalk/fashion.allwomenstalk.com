@@ -14,6 +14,10 @@ I’d start with a single piece of aqua against a darker color. A short silk sca
 
 [The timing of the announcement](#announcement) matters here. An earlier version of this article covered the reports about the likely choice before the reveal. Pantone has now confirmed the shade, and the rest of the question is how to wear it. Try [the pairing guide](#pairings) or start with [a New Year’s Eve manicure](#nails).
 
+![Aqua Splash, Pantone 14-4812 TCX, shown as a pale blue-green. Approximate screen color #85CED1.](https://img.allw.mn/uploads/pantone-2027-aqua-splash-1798477798520_1500x990.png)
+
+_The swatches use [Color Name’s digital approximation](https://www.color-name.com/aqua-splash.color) of Aqua Splash. The shade may vary by screen._
+
 ## When did Pantone announce Aqua Splash?
 
 The news arrived on December 1, 2026, according to [NPR’s report via KUOW](https://www.kuow.org/npr-news/2026-12-01/pantone-waves-in-aqua-splash-as-color-of-the-year-2027). [Pantone’s own Color of the Year page](https://www.pantone.com/na/en-us/color-of-the-year) identifies Aqua Splash by name and number. The December 3 event in Miami was the first of the celebrations Pantone listed, with events in Shanghai, Seoul and Mumbai following.
@@ -42,6 +46,8 @@ For makeup, I’d put the color along the outer third of the upper lash line and
 
 These are our styling picks. Start with a combination you can make from your own closet.
 
+![Aqua Splash paired with navy, white and charcoal.](https://img.allw.mn/uploads/pantone-2027-cool-neutrals-1798477800932_1500x990.png)
+
 Pairing
 What to wear
 
@@ -62,6 +68,8 @@ A soft grey coat over an aqua sweater. Try it first with the coat open.
 
 Sand
 A pale blue-green shirt with a tan skirt or linen trousers for spring.
+
+![Aqua Splash paired with gold, coral and sand.](https://img.allw.mn/uploads/pantone-2027-warm-accents-1798477802806_1500x990.png)
 
 If you’re hesitant about the color near your face, try a bag or a pair of shoes first. If you’re choosing between two tops, look at them in daylight and again in the room where you’ll be wearing them. A soft wash of aqua can look much paler under warm evening lights.
 
@@ -88,6 +96,8 @@ _Cover illustration generated with AI._
 - [Pantone waves in Aqua Splash](https://www.kuow.org/npr-news/2026-12-01/pantone-waves-in-aqua-splash-as-color-of-the-year-2027). Ella Mitchell, NPR via KUOW, December 1, 2026.
 
 - [Color of the Year 2027](https://www.pantone.com/na/en-us/color-of-the-year). Pantone. Official shade and event calendar.
+
+- [Aqua Splash color values](https://www.color-name.com/aqua-splash.color). Color Name. Digital approximation for the illustrations.
 
 - [Aqua Splash was everywhere this summer](https://abc7.com/story/aqua-splash-pantones-2027-color-year-was-everywhere-summer/20107308/). CNN via ABC7, December 1, 2026. Runway and red-carpet examples.
 
