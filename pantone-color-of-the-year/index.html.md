@@ -14,7 +14,7 @@ I’d start with a single piece of aqua against a darker color. A short silk sca
 
 [The timing of the announcement](#announcement) matters here. An earlier version of this article covered the reports about the likely choice before the reveal. Pantone has now confirmed the shade, and the rest of the question is how to wear it. Try [the pairing guide](#pairings) or start with [a New Year’s Eve manicure](#nails).
 
-![Aqua Splash, Pantone 14-4812 TCX, shown as a pale blue-green. Approximate screen color #85CED1.](https://img.allw.mn/uploads/pantone-2027-aqua-splash-1798477798520_1500x990.png)
+![Aqua Splash, Pantone 14-4812 TCX, shown as a pale blue-green. Approximate screen color #85CED1.](https://img.allw.mn/uploads/pantone-2027-branded-aqua-splash-1798479100608_1500x990.png)
 
 _The swatches use [Color Name’s digital approximation](https://www.color-name.com/aqua-splash.color) of Aqua Splash. The shade may vary by screen._
 
@@ -46,7 +46,7 @@ For makeup, I’d put the color along the outer third of the upper lash line and
 
 These are our styling picks. Start with a combination you can make from your own closet.
 
-![Aqua Splash paired with navy, white and charcoal.](https://img.allw.mn/uploads/pantone-2027-cool-neutrals-1798477800932_1500x990.png)
+![Aqua Splash paired with navy, white and charcoal.](https://img.allw.mn/uploads/pantone-2027-branded-cool-neutrals-1798479102279_1500x990.png)
 
 Pairing
 What to wear
@@ -69,7 +69,7 @@ A soft grey coat over an aqua sweater. Try it first with the coat open.
 Sand
 A pale blue-green shirt with a tan skirt or linen trousers for spring.
 
-![Aqua Splash paired with gold, coral and sand.](https://img.allw.mn/uploads/pantone-2027-warm-accents-1798477802806_1500x990.png)
+![Aqua Splash paired with gold, coral and sand.](https://img.allw.mn/uploads/pantone-2027-branded-warm-accents-1798479103711_1500x990.png)
 
 If you’re hesitant about the color near your face, try a bag or a pair of shoes first. If you’re choosing between two tops, look at them in daylight and again in the room where you’ll be wearing them. A soft wash of aqua can look much paler under warm evening lights.
 
